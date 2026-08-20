@@ -1,0 +1,197 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
+
+export function Hero() {
+  const [phase, setPhase] = useState<0 | 1 | 2>(0);
+
+  useEffect(() => {
+    // Phase 0: White screen for a split second, then line appears.
+    const t1 = setTimeout(() => setPhase(1), 500);
+    
+    // Phase 1: Preloader finishes, line extends, transition to Hero (Phase 2)
+    const t2 = setTimeout(() => setPhase(2), 3200);
+
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(t2);
+    };
+  }, []);
+
+  useEffect(() => {
+    // Lock scrolling while preloader is active
+    if (phase < 2) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [phase]);
+
+  return (
+    <div className="relative w-full h-[100dvh] bg-vhan-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
+      
+      {/* 
+        PRELOADER FULLSCREEN TAKEOVER
+        This completely obscures the Navbar and Footer during Phase 0 & 1
+      */}
+      <AnimatePresence>
+        {phase < 2 && (
+          <motion.div 
+            className="fixed inset-0 z-[100] bg-vhan-bg"
+            exit={{ opacity: 0 }}
+            transition={{ duration: 1, ease: "easeInOut" }}
+          />
+        )}
+      </AnimatePresence>
+      
+      {/* 
+        PRELOADER HORIZONTAL LINE 
+        Starts in the middle, then moves to become the top structural border of the Hero
+      */}
+      <motion.div 
+        className="fixed left-0 w-full h-px bg-vhan-steel/20 z-[101]"
+        initial={{ scaleX: 0, originX: 0, top: "50%" }}
+        animate={
+          phase === 0 ? { scaleX: 0, top: "50%" } : 
+          phase === 1 ? { scaleX: 1, top: "50%" } : 
+          { scaleX: 1, top: "6rem", opacity: 0 } // Fades out as the actual border of the hero takes over
+        }
+        transition={{ 
+          scaleX: { duration: 1.5, ease: [0.25, 1, 0.5, 1] },
+          top: { duration: 1.2, ease: [0.25, 1, 0.5, 1], delay: 0.2 },
+          opacity: { duration: 0.5, delay: 1.2 }
+        }}
+      />
+
+      {/* The Traveling Electric Point (Preloader Only) */}
+      <AnimatePresence>
+        {phase < 2 && (
+          <motion.div 
+            className="fixed top-[50%] -translate-y-1/2 w-1.5 h-1.5 bg-vhan-accent rounded-full z-[102] shadow-[0_0_8px_rgba(22,119,255,0.6)]"
+            initial={{ left: "0%" }}
+            animate={{ left: phase >= 1 ? "100%" : "0%" }}
+            transition={{ duration: 2, ease: [0.25, 1, 0.5, 1], delay: 0.2 }}
+            exit={{ opacity: 0 }}
+          />
+        )}
+      </AnimatePresence>
+
+      {/* Preloader Composition (VHAN Wordmark) */}
+      <AnimatePresence>
+        {phase === 1 && (
+          <motion.div 
+            className="fixed inset-0 flex flex-col items-center justify-center z-[101] pointer-events-none mt-[-5%]"
+            exit={{ opacity: 0, y: -20, transition: { duration: 0.8, ease: "easeOut" } }}
+          >
+            <div className="overflow-hidden pb-4">
+              <motion.h1 
+                className="text-7xl md:text-9xl font-bold text-vhan-navy tracking-[0.2em] ml-[0.2em]"
+                initial={{ y: "100%" }}
+                animate={{ y: "0%" }}
+                transition={{ duration: 1, ease: [0.25, 1, 0.5, 1], delay: 0.7 }}
+              >
+                VHAN
+              </motion.h1>
+            </div>
+            
+            <div className="overflow-hidden mt-6">
+              <motion.p 
+                className="text-sm md:text-base text-vhan-steel tracking-[0.3em] font-medium uppercase"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.8, delay: 1.2 }}
+              >
+                Energy Technology & Solutions
+              </motion.p>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* 
+        HERO COMPOSITION (Phase 2) 
+      */}
+      <AnimatePresence>
+        {phase === 2 && (
+          <motion.div 
+            className="relative z-10 w-full max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col h-full mt-8"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 1, delay: 0.2 }}
+          >
+            
+            <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 h-full flex-1 min-h-0">
+              
+              {/* Left Column: Typography */}
+              <div className="flex flex-col justify-center flex-1 py-4">
+                
+                <motion.h1 
+                  className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6"
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 1, ease: [0.25, 1, 0.5, 1], delay: 0.4 }}
+                >
+                  WE ENGINEER <br />
+                  WHAT POWERS <br />
+                  PROGRESS.
+                </motion.h1>
+
+                <motion.p 
+                  className="text-sm md:text-base text-[#17212B] leading-relaxed max-w-lg mb-8"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.8, delay: 0.8 }}
+                >
+                  VHAN designs and delivers integrated energy infrastructure across energy generation, EV mobility, storage and intelligent energy management — engineered around the way modern businesses operate.
+                </motion.p>
+
+                <motion.div 
+                  className="flex flex-wrap gap-4"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.8, delay: 1 }}
+                >
+                  <button className="px-6 py-3 bg-vhan-navy text-white text-xs md:text-sm font-semibold tracking-wide hover:bg-vhan-accent transition-colors duration-300">
+                    EXPLORE SOLUTIONS
+                  </button>
+                  <button className="px-6 py-3 border border-vhan-steel/30 text-vhan-navy text-xs md:text-sm font-semibold tracking-wide hover:border-vhan-navy transition-colors duration-300">
+                    START A CONVERSATION
+                  </button>
+                </motion.div>
+              </div>
+
+              {/* Right Column: Cinematic Visual */}
+              <motion.div 
+                className="flex-1 relative h-full rounded-sm overflow-hidden"
+                initial={{ opacity: 0, scale: 0.98 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 1.5, ease: "easeOut", delay: 0.6 }}
+              >
+                <Image 
+                  src="/infrastructure-v2.jpg" 
+                  alt="Industrial Energy Infrastructure" 
+                  fill 
+                  className="object-cover"
+                  priority
+                />
+
+                {/* Dark structural overlay to make edges soft */}
+                <div className="absolute inset-0 bg-gradient-to-t from-vhan-navy/20 via-transparent to-transparent mix-blend-multiply" />
+
+              </motion.div>
+
+            </div>
+
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+    </div>
+  );
+}
