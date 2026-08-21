@@ -10,7 +10,7 @@ const PANELS = [
     title: "ENERGY",
     subtitle: "Solar & Renewable Systems",
     meta: "ON-GRID / OFF-GRID / HYBRID",
-    image: "https://images.unsplash.com/photo-1509391366360-12009a508f73?q=80&w=2000&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?q=80&w=2000&auto=format&fit=crop"
   },
   {
     id: "02",
@@ -77,9 +77,6 @@ export function Solutions() {
     return (
       <section className="bg-[#F7F9FA] py-24 px-6 flex flex-col gap-16 relative z-40">
         <div className="mb-4">
-          <span className="text-xs font-bold tracking-widest text-[#55738F] uppercase mb-6 block">
-            03 / SOLUTIONS
-          </span>
           <h2 className="text-4xl font-bold text-[#0B1F33] tracking-tight leading-[1.1] mb-6">
             BUILT AROUND<br/>HOW ENERGY<br/>IS USED.
           </h2>
@@ -132,31 +129,14 @@ export function Solutions() {
       <div className="sticky top-0 w-full h-[100dvh] flex overflow-hidden">
         
         {/* LEFT COLUMN (35%) */}
-        <div className="w-[35%] h-full flex flex-col justify-between py-24 pl-12 pr-16 shrink-0 relative z-20 bg-[#F7F9FA] shadow-[30px_0_40px_rgba(247,249,250,0.8)] border-r border-[#DCE3E8]/50">
+        <div className="w-[35%] h-full flex flex-col justify-center py-24 pl-12 pr-16 shrink-0 relative z-20 bg-[#F7F9FA] shadow-[30px_0_40px_rgba(247,249,250,0.8)] border-r border-[#DCE3E8]/50">
           <div>
-            <span className="text-xs font-bold tracking-widest text-[#55738F] uppercase mb-12 block">
-              03 / SOLUTIONS
-            </span>
             <h2 className="text-5xl 2xl:text-[4.5rem] font-bold text-[#0B1F33] tracking-tight leading-[1.1] mb-8">
               BUILT AROUND<br/>HOW ENERGY<br/>IS USED.
             </h2>
             <p className="text-base text-[#55738F] leading-relaxed max-w-md font-medium">
               ETS delivers engineered energy systems designed around real operational requirements — from generation and mobility to intelligent energy management.
             </p>
-          </div>
-
-          {/* Progress Indicator */}
-          <div className="flex items-center gap-4 text-xs font-mono font-bold text-[#55738F]">
-            <span>01</span>
-            <div className="h-[1px] w-48 bg-[#DCE3E8] relative flex-1">
-              <motion.div 
-                className="absolute top-[-2px] w-[5px] h-[5px] bg-[#0B1F33] rounded-full transition-none"
-                style={{ 
-                  left: useTransform(smoothProgress, [0, 1], ["0%", "100%"]) 
-                }}
-              />
-            </div>
-            <span>04</span>
           </div>
         </div>
 
