@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -40,7 +41,7 @@ export function Footer() {
           
           <div className="flex flex-col gap-6 max-w-sm">
             <p className="text-vhan-steel text-sm leading-relaxed">
-              Talk to VHAN about engineering smarter energy infrastructure.
+              Talk to ETS about engineering smarter energy infrastructure.
             </p>
             <Link 
               href="/contact"
@@ -56,8 +57,8 @@ export function Footer() {
           
           {/* Brand Column */}
           <div className="col-span-2 md:col-span-3 lg:col-span-2">
-            <Link href="/" className="text-3xl font-bold tracking-widest text-white mb-2 block">
-              VHAN
+            <Link href="/" className="mb-4 block">
+              <Image src="/logo.png" alt="ETS" width={160} height={40} className="w-auto h-10 object-contain brightness-0 invert" />
             </Link>
             <p className="text-xs text-vhan-steel font-medium tracking-[0.2em] uppercase">
               Energy Technology & Solutions
@@ -88,7 +89,7 @@ export function Footer() {
 
           <div className="flex flex-col gap-4">
             <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2">Company</h4>
-            {["About VHAN", "Our Approach", "Projects", "Contact"].map(link => (
+            {["About ETS", "Our Approach", "Projects", "Contact"].map(link => (
               <Link key={link} href="#" className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link}</Link>
             ))}
             
@@ -102,7 +103,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-vhan-steel/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium tracking-wide text-vhan-steel">
-          <p>© 2026 VHAN Energy</p>
+          <p>© {new Date().getFullYear()} ETS Energy Technology Solutions</p>
           <div className="flex gap-8">
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link>

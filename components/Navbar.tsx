@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -30,8 +31,8 @@ export function Navbar() {
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex justify-between items-center">
           
           {/* Logo */}
-          <Link href="/" className="text-2xl font-bold tracking-widest text-vhan-navy z-50 relative">
-            VHAN
+          <Link href="/" className="z-50 relative flex items-center">
+            <Image src="/logo.png" alt="ETS" width={120} height={32} className="w-auto h-8 md:h-10 object-contain" />
           </Link>
 
           {/* Desktop Navigation */}
@@ -160,7 +161,7 @@ export function Navbar() {
               className="absolute top-full left-0 w-full bg-vhan-bg border-b border-[#DCE3E8] shadow-sm"
             >
               <div className="max-w-[1600px] mx-auto px-6 md:px-12 py-12 flex gap-12">
-                {["VHAN", "Our Approach", "Projects", "Contact"].map(ab => (
+                {["ETS", "Our Approach", "Projects", "Contact"].map(ab => (
                   <Link href="#" key={ab} className="text-sm font-semibold tracking-wide text-vhan-navy hover:text-vhan-accent transition-colors">
                     {ab}
                   </Link>

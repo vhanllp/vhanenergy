@@ -90,14 +90,13 @@ export function Hero() {
             exit={{ opacity: 0, y: -20, transition: { duration: 0.8, ease: "easeOut" } }}
           >
             <div className="overflow-hidden pb-4">
-              <motion.h1 
-                className="text-7xl md:text-9xl font-bold text-vhan-navy tracking-[0.2em] ml-[0.2em]"
+              <motion.div 
                 initial={{ y: "100%" }}
                 animate={{ y: "0%" }}
                 transition={{ duration: 1, ease: [0.25, 1, 0.5, 1], delay: 0.7 }}
               >
-                VHAN
-              </motion.h1>
+                <Image src="/logo.png" alt="ETS" width={400} height={120} className="w-auto h-20 md:h-32 object-contain" priority />
+              </motion.div>
             </div>
             
             <div className="overflow-hidden mt-6">
@@ -148,7 +147,7 @@ export function Hero() {
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.8 }}
                 >
-                  VHAN designs and delivers integrated energy infrastructure across energy generation, EV mobility, storage and intelligent energy management — engineered around the way modern businesses operate.
+                  ETS designs and delivers integrated energy infrastructure across energy generation, EV mobility, storage and intelligent energy management — engineered around the way modern businesses operate.
                 </motion.p>
 
                 <motion.div 
