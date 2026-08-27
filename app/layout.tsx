@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "ETS | Energy Technology Solutions",
+  title: "ETS | Energy Tech Solutions",
   description: "ETS (A VHAN Company) brings energy, technology and engineering together to create smarter infrastructure for the real world.",
 };
 

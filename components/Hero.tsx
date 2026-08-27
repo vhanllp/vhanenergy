@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 
 export function Hero() {
   const [phase, setPhase] = useState<0 | 1 | 2>(0);
@@ -106,7 +107,7 @@ export function Hero() {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.8, delay: 1.2 }}
               >
-                Energy Technology & Solutions
+                Energy Tech Solutions
               </motion.p>
             </div>
           </motion.div>
@@ -156,12 +157,12 @@ export function Hero() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 1 }}
                 >
-                  <button className="px-6 py-3 bg-vhan-navy text-white text-xs md:text-sm font-semibold tracking-wide hover:bg-vhan-accent transition-colors duration-300">
+                  <Link href="/solutions" className="px-6 py-3 bg-vhan-navy text-white text-xs md:text-sm font-semibold tracking-wide hover:bg-vhan-accent transition-colors duration-300 inline-block text-center">
                     EXPLORE SOLUTIONS
-                  </button>
-                  <button className="px-6 py-3 border border-vhan-steel/30 text-vhan-navy text-xs md:text-sm font-semibold tracking-wide hover:border-vhan-navy transition-colors duration-300">
+                  </Link>
+                  <Link href="/contact" className="px-6 py-3 border border-vhan-steel/30 text-vhan-navy text-xs md:text-sm font-semibold tracking-wide hover:border-vhan-navy transition-colors duration-300 inline-block text-center">
                     START A CONVERSATION
-                  </button>
+                  </Link>
                 </motion.div>
               </div>
 

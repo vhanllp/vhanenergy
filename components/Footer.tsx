@@ -61,7 +61,7 @@ export function Footer() {
               <Image src="/logo.png" alt="ETS" width={160} height={40} className="w-auto h-10 object-contain brightness-0 invert" />
             </Link>
             <p className="text-xs text-vhan-steel font-medium tracking-[0.2em] uppercase">
-              Energy Technology & Solutions
+              Energy Tech Solutions
             </p>
           </div>
 
@@ -103,7 +103,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-vhan-steel/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium tracking-wide text-vhan-steel">
-          <p>© {new Date().getFullYear()} ETS Energy Technology Solutions</p>
+          <p>© {new Date().getFullYear()} ETS Energy Tech Solutions</p>
           <div className="flex gap-8">
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link>

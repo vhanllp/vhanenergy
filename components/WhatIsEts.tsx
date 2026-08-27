@@ -1,16 +1,11 @@
 "use client";
 
-import { useRef, useEffect, useState } from "react";
+import { useRef } from "react";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 
 export function WhatIsEts() {
   const containerRef = useRef<HTMLDivElement>(null);
   
-  // Video References
-  const vid1Ref = useRef<HTMLVideoElement>(null);
-  const vid2Ref = useRef<HTMLVideoElement>(null);
-  const vid3Ref = useRef<HTMLVideoElement>(null);
-
   // Track raw scroll progress through the 400vh container
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -24,25 +19,10 @@ export function WhatIsEts() {
     restDelta: 0.001
   });
 
-  // Map overall progress to specific chapter progress (0 to 1)
-  const p1 = useTransform(smoothProgress, [0, 0.25], [0, 1]); // 0-100vh
-  const p2 = useTransform(smoothProgress, [0.25, 0.5], [0, 1]); // 100-200vh
-  const p3 = useTransform(smoothProgress, [0.5, 0.75], [0, 1]); // 200-300vh
-
-  // Video Opacities (Smoother Crossfading)
+  // Typography Visibility (Smoother Crossfading)
   const v1Opacity = useTransform(smoothProgress, [0, 0.20, 0.33], [1, 1, 0]);
   const v2Opacity = useTransform(smoothProgress, [0.20, 0.33, 0.53, 0.66], [0, 1, 1, 0]);
   const v3Opacity = useTransform(smoothProgress, [0.53, 0.66, 0.86, 0.95], [0, 1, 1, 0]);
-
-  // Cinematic Video Scale (slowly zooming in)
-  const v1Scale = useTransform(smoothProgress, [0, 0.33], [1, 1.1]);
-  const v2Scale = useTransform(smoothProgress, [0.20, 0.66], [1, 1.1]);
-  const v3Scale = useTransform(smoothProgress, [0.53, 1], [1, 1.1]);
-
-  // Cinematic Video Blur on transition
-  const v1Blur = useTransform(smoothProgress, [0.20, 0.33], ["blur(0px)", "blur(10px)"]);
-  const v2Blur = useTransform(smoothProgress, [0.20, 0.33, 0.53, 0.66], ["blur(10px)", "blur(0px)", "blur(0px)", "blur(10px)"]);
-  const v3Blur = useTransform(smoothProgress, [0.53, 0.66], ["blur(10px)", "blur(0px)"]);
 
   // Typography Y Parallax & Scale
   const t1Y = useTransform(smoothProgress, [0, 0.33], ["0vh", "-20vh"]);
@@ -58,63 +38,101 @@ export function WhatIsEts() {
   const finalOpacity = useTransform(smoothProgress, [0.85, 0.95], [0, 1]);
   const finalY = useTransform(smoothProgress, [0.85, 0.95], [50, 0]);
 
+  // Background Animations based on progress
+  const bgScale = useTransform(smoothProgress, [0, 1], [1, 1.5]);
+  const bgRotate = useTransform(smoothProgress, [0, 1], [0, 45]);
+  const bgOpacity1 = useTransform(smoothProgress, [0, 0.33, 0.66, 1], [1, 0.5, 0.2, 0]);
+  const bgOpacity2 = useTransform(smoothProgress, [0, 0.33, 0.66, 1], [0, 1, 0.5, 0]);
+  const bgOpacity3 = useTransform(smoothProgress, [0, 0.33, 0.66, 1], [0, 0, 1, 0]);
+
   return (
-    <section ref={containerRef} className="relative w-full h-[400vh] bg-vhan-bg">
+    <section ref={containerRef} className="relative w-full h-[400vh] bg-[#050B14]">
       <div className="sticky top-0 w-full h-[100dvh] overflow-hidden flex flex-col">
         
         {/* Cinematic Viewport */}
-        <div className="flex-1 w-full relative flex items-center justify-center">
+        <div className="flex-1 w-full relative flex items-center justify-center bg-[#050B14]">
           
-          {/* ----- VIDEOS ----- */}
-          <div className="absolute inset-0 z-10 pointer-events-none bg-black">
-            <motion.video 
-              ref={vid1Ref} src="/Energy.mp4" 
-              className="absolute w-full h-full object-cover" 
-              style={{ opacity: v1Opacity, scale: v1Scale, filter: v1Blur }} autoPlay loop muted playsInline preload="auto" 
+          {/* ----- CREATIVE BACKGROUND (No Videos) ----- */}
+          <div className="absolute inset-0 z-10 pointer-events-none overflow-hidden flex items-center justify-center">
+            
+            {/* Base Grid */}
+            <div 
+              className="absolute inset-0 opacity-20"
+              style={{
+                backgroundImage: 'linear-gradient(rgba(22, 119, 255, 0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(22, 119, 255, 0.2) 1px, transparent 1px)',
+                backgroundSize: '40px 40px'
+              }}
             />
-            <motion.video 
-              ref={vid2Ref} src="/Technology.mp4" 
-              className="absolute w-full h-full object-cover" 
-              style={{ opacity: v2Opacity, scale: v2Scale, filter: v2Blur }} autoPlay loop muted playsInline preload="auto" 
+
+            {/* Stage 1: Energy (Warm Glows) */}
+            <motion.div 
+              className="absolute w-[800px] h-[800px] rounded-full bg-[radial-gradient(circle,rgba(255,165,0,0.15)_0%,transparent_70%)] blur-3xl"
+              style={{ opacity: bgOpacity1, scale: bgScale }}
             />
-            <motion.video 
-              ref={vid3Ref} src="/Engineering.mp4" 
-              className="absolute w-full h-full object-cover" 
-              style={{ opacity: v3Opacity, scale: v3Scale, filter: v3Blur }} autoPlay loop muted playsInline preload="auto" 
-            />
-            {/* Extremely subtle dark gradient to protect text, leaving video fully visible */}
-            <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-vhan-bg" />
+            
+            {/* Stage 2: Tech (Electric Blue Patterns) */}
+            <motion.div 
+              className="absolute w-[100vw] h-[100vh] flex items-center justify-center"
+              style={{ opacity: bgOpacity2, rotate: bgRotate, scale: bgScale }}
+            >
+               <div className="w-[120%] md:w-[80vw] aspect-square border-[1px] border-vhan-accent/30 rounded-full border-dashed animate-[spin_30s_linear_infinite]" />
+               <div className="absolute w-[80%] md:w-[60vw] aspect-square border-[2px] border-vhan-accent/20 rounded-full border-dotted animate-[spin_20s_linear_infinite_reverse]" />
+            </motion.div>
+
+            {/* Stage 3: Engineering (Structural Geometry) */}
+            <motion.div 
+              className="absolute w-full h-full flex items-center justify-center"
+              style={{ opacity: bgOpacity3, scale: bgScale }}
+            >
+              <svg width="100%" height="100%" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" fill="none" className="opacity-40">
+                <path d="M0,500 L1000,500 M500,0 L500,1000" stroke="#1677FF" strokeWidth="2" strokeDasharray="10 10" />
+                <rect x="250" y="250" width="500" height="500" stroke="#1677FF" strokeWidth="1" fill="none" />
+                <circle cx="500" cy="500" r="350" stroke="#1677FF" strokeWidth="1" fill="none" />
+              </svg>
+            </motion.div>
+
+            {/* Subtly darkened overlay to ensure text readability */}
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#050B14]/50 to-[#050B14]" />
           </div>
 
           {/* ----- TYPOGRAPHY ----- */}
           {/* ENERGY */}
           <motion.div 
-            className="absolute top-[10%] left-6 md:left-24 z-20 pointer-events-none drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)]"
+            className="absolute top-[20%] left-6 md:left-24 z-20 pointer-events-none drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)] max-w-xl"
             style={{ opacity: v1Opacity, y: t1Y, scale: t1Scale }}
           >
-            <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-bold text-white tracking-tighter leading-none">
+            <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-bold text-white tracking-tighter leading-none mb-4">
               ENERGY
             </h2>
+            <p className="text-lg md:text-xl text-white/70 font-medium leading-relaxed">
+              We architect high-capacity renewable infrastructure—from commercial solar arrays to advanced energy storage—designed specifically for industrial demands.
+            </p>
           </motion.div>
 
-          {/* TECHNOLOGY */}
+          {/* TECH */}
           <motion.div 
-            className="absolute top-[30%] right-6 md:right-24 z-20 pointer-events-none text-right drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)]"
+            className="absolute top-[40%] right-6 md:right-24 z-20 pointer-events-none text-right drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)] max-w-xl flex flex-col items-end"
             style={{ opacity: v2Opacity, y: t2Y, scale: t2Scale }}
           >
-            <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-bold text-white tracking-tighter leading-none">
-              TECHNOLOGY
+            <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-bold text-white tracking-tighter leading-none mb-4">
+              TECH
             </h2>
+            <p className="text-lg md:text-xl text-white/70 font-medium leading-relaxed text-right">
+              Hardware is only half the solution. We build the intelligent software layer that monitors, analyzes, and optimizes your entire energy ecosystem in real-time.
+            </p>
           </motion.div>
 
           {/* ENGINEERING */}
           <motion.div 
-            className="absolute top-[50%] left-6 md:left-24 z-20 pointer-events-none drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)]"
+            className="absolute top-[60%] left-6 md:left-24 z-20 pointer-events-none drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)] max-w-xl"
             style={{ opacity: v3Opacity, y: t3Y, scale: t3Scale }}
           >
-            <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-bold text-white tracking-tighter leading-none">
+            <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-bold text-white tracking-tighter leading-none mb-4">
               ENGINEERING
             </h2>
+            <p className="text-lg md:text-xl text-white/70 font-medium leading-relaxed">
+              We don't just supply parts. We seamlessly integrate generation, mobility, and storage into a unified system engineered around how your business operates.
+            </p>
           </motion.div>
 
           {/* ----- FINAL REVEAL ----- */}
@@ -126,11 +144,11 @@ export function WhatIsEts() {
               ETS
             </h2>
             <h3 className="text-sm md:text-base font-bold tracking-[0.2em] text-vhan-steel uppercase mb-12">
-              Energy Technology Solutions
+              Energy Tech Solutions
             </h3>
             
             <p className="text-base md:text-xl text-vhan-navy max-w-2xl font-medium leading-relaxed">
-              ETS brings energy, technology and engineering together to create smarter infrastructure for the real world.
+              ETS brings energy, tech and engineering together to create smarter infrastructure for the real world.
             </p>
           </motion.div>
 
