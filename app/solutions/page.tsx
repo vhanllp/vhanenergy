@@ -30,32 +30,35 @@ export default function SolutionsPage() {
       </section>
 
       {/* Content Section */}
-      <section className="py-24 md:py-32">
-        <div className="max-w-[1600px] mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-24">
-            {solutionsData.map((solution) => (
-              <Link href={`/solutions/${solution.slug}`} key={solution.slug} className="group flex flex-col h-full bg-white rounded-sm shadow-md border border-[#DCE3E8]/50 overflow-hidden hover:border-vhan-accent/50 transition-colors">
-                <div className="relative w-full aspect-[16/9] overflow-hidden">
-                  <Image src={solution.image} alt={solution.title} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" unoptimized />
-                  <div className="absolute inset-0 bg-vhan-navy/10 group-hover:bg-transparent transition-colors" />
-                </div>
-                
-                <div className="p-8 md:p-12 flex flex-col flex-1">
-                  <span className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-3">{solution.subtitle}</span>
-                  <h2 className="text-3xl font-bold text-vhan-navy tracking-tight mb-4 group-hover:text-vhan-accent transition-colors">
-                    {solution.title}
-                  </h2>
-                  <p className="text-base text-[#55738F] leading-relaxed font-medium mb-8 line-clamp-3">
-                    {solution.challenge}
-                  </p>
-                  
-                  <div className="mt-auto flex items-center gap-2 text-sm font-bold tracking-widest text-vhan-accent uppercase group-hover:text-vhan-navy transition-colors">
-                    Explore Solution <span className="text-lg">→</span>
-                  </div>
+      <section className="py-24 md:py-32 bg-[#F7F9FA]">
+        <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col gap-24">
+          {solutionsData.map((solution, index) => (
+            <div key={solution.slug} className={`flex flex-col ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}>
+              
+              <Link href={`/solutions/${solution.slug}`} className="flex-1 relative w-full aspect-[16/10] md:aspect-[21/9] lg:aspect-[16/10] overflow-hidden rounded-sm group shadow-xl border border-[#DCE3E8]/50 block">
+                <Image src={solution.image} alt={solution.title} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" unoptimized />
+                <div className="absolute inset-0 bg-vhan-navy/20 mix-blend-multiply group-hover:bg-transparent transition-colors duration-500" />
+                <div className="absolute bottom-6 right-6 bg-vhan-navy text-white px-6 py-3 font-bold text-xs tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  Explore →
                 </div>
               </Link>
-            ))}
-          </div>
+              
+              <div className="flex-1 flex flex-col justify-center">
+                <span className="text-sm font-bold tracking-widest text-vhan-steel uppercase mb-4 block border-l-2 border-vhan-accent pl-4">{solution.subtitle}</span>
+                <h2 className="text-4xl md:text-5xl font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
+                  {solution.title}
+                </h2>
+                <p className="text-lg text-[#55738F] leading-relaxed font-medium mb-8">
+                  {solution.challenge}
+                </p>
+                
+                <Link href={`/solutions/${solution.slug}`} className="inline-flex items-center gap-3 text-sm font-bold tracking-widest text-vhan-navy uppercase hover:text-vhan-accent transition-colors">
+                  Explore Solution <span className="text-xl">→</span>
+                </Link>
+              </div>
+              
+            </div>
+          ))}
         </div>
       </section>
 

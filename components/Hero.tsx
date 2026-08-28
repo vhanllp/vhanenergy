@@ -35,7 +35,7 @@ export function Hero() {
   }, [phase]);
 
   return (
-    <div className="relative w-full h-[100dvh] bg-vhan-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
+    <div className="relative w-full min-h-[100dvh] bg-vhan-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
       
       {/* 
         PRELOADER FULLSCREEN TAKEOVER

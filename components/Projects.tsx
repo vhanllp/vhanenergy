@@ -32,7 +32,7 @@ const projects = [
 
 export function Projects() {
   return (
-    <section className="bg-white relative z-30 min-h-screen flex flex-col justify-center py-24 md:py-32 border-t border-[#DCE3E8]">
+    <section className="bg-white relative z-30 flex flex-col justify-center py-24 md:py-32 border-t border-[#DCE3E8]">
       <div className="w-full">
       {/* BY THE NUMBERS SECTION */}
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 mb-20 lg:mb-32">

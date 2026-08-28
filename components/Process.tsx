@@ -25,7 +25,7 @@ const steps = [
 
 export function Process() {
   return (
-    <section className="relative w-full bg-vhan-bg min-h-screen flex flex-col justify-center py-24 md:py-32">
+    <section className="relative w-full bg-vhan-bg flex flex-col justify-center py-24 md:py-32">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full">
         
         {/* Header */}

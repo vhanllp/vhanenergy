@@ -28,7 +28,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 2: VHAN Enterprises LLP (Parent Company) */}
-      <section className="py-16 md:py-32 border-b border-[#DCE3E8] min-h-screen flex flex-col justify-center">
+      <section className="py-16 md:py-32 border-b border-[#DCE3E8] flex flex-col justify-center">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row gap-16 lg:gap-32 items-start">
             
@@ -76,7 +76,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 3: Core Competencies Grid */}
-      <section className="py-16 md:py-32 min-h-screen flex flex-col justify-center">
+      <section className="py-16 md:py-32 flex flex-col justify-center">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           <div className="mb-16">
             <h2 className="text-4xl font-bold tracking-tight mb-4 text-vhan-navy">OUR ENGINEERING PHILOSOPHY</h2>

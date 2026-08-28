@@ -31,7 +31,7 @@ const industries = [
 
 export function Industries() {
   return (
-    <section className="w-full bg-[#E5E9EC] min-h-screen flex flex-col justify-center py-24 md:py-32">
+    <section className="w-full bg-[#E5E9EC] flex flex-col justify-center py-24 md:py-32">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full">
         
         {/* Intro Header */}
