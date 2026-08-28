@@ -50,9 +50,9 @@ export function Projects() {
           
           <div className="lg:w-2/3 w-full grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-8">
             {[
-              { label: "Solar Deployed", value: "150+", unit: "MW", desc: "Across commercial sectors" },
-              { label: "EV Chargers Online", value: "10k+", unit: "", desc: "DC Fast & Level 2" },
-              { label: "System Uptime", value: "99.9", unit: "%", desc: "Mission-critical reliability" },
+              { label: "CLEAN ENERGY GENERATED", value: "2.4", unit: "GW", desc: "LIFETIME OUTPUT" },
+              { label: "CARBON OFFSET", value: "12M", unit: "TONS", desc: "VERIFIED REDUCTION" },
+              { label: "FACILITIES POWERED", value: "850+", unit: "", desc: "INDUSTRIAL SCALE" },
             ].map(stat => (
               <div key={stat.label} className="bg-vhan-bg p-8 md:p-10 rounded-sm border border-[#DCE3E8]/50 shadow-sm flex flex-col justify-center">
                 <span className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-4">{stat.label}</span>
