@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-[#F7F9FA] text-vhan-navy">
+    <main className="min-h-screen bg-vhan-bg text-vhan-navy">
       {/* Hero Section */}
       <section className="relative w-full h-[40vh] min-h-[400px] flex items-end pb-16 border-b border-[#DCE3E8]">
         <div className="absolute inset-0 bg-white z-0">
@@ -28,7 +28,7 @@ export default function PrivacyPage() {
         <div className="max-w-[800px] mx-auto px-6 md:px-12 bg-white p-12 md:p-16 shadow-lg border border-[#DCE3E8]/50 rounded-sm">
           <p className="text-sm text-vhan-steel font-bold tracking-widest uppercase mb-12">Last Updated: August 2026</p>
         
-        <div className="space-y-8 text-[#55738F] font-medium leading-relaxed">
+        <div className="space-y-8 text-vhan-steel font-medium leading-relaxed">
           <section>
             <h2 className="text-2xl font-bold text-vhan-navy tracking-tight mb-4">1. Introduction</h2>
             <p>

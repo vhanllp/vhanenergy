@@ -23,14 +23,14 @@ export default function IndustriesPage() {
             ENGINEERED FOR<br />
             <span className="text-vhan-accent">EVERY SECTOR.</span>
           </h1>
-          <p className="text-lg text-[#55738F] font-medium max-w-2xl mt-6 leading-relaxed">
+          <p className="text-lg text-vhan-steel font-medium max-w-2xl mt-6 leading-relaxed">
             ETS energy systems are purpose-built to solve the unique operational challenges and extreme demands of the world&apos;s most critical industries.
           </p>
         </div>
       </section>
 
       {/* Content Section */}
-      <section className="py-24 md:py-32 bg-[#F7F9FA]">
+      <section className="py-24 md:py-32 bg-vhan-bg">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col gap-24">
           {industriesData.map((industry, index) => (
             <div key={industry.slug} className={`flex flex-col ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}>
@@ -48,7 +48,7 @@ export default function IndustriesPage() {
                 <h2 className="text-4xl md:text-5xl font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
                   {industry.title}
                 </h2>
-                <p className="text-lg text-[#55738F] leading-relaxed font-medium mb-8">
+                <p className="text-lg text-vhan-steel leading-relaxed font-medium mb-8">
                   {industry.challenge}
                 </p>
                 

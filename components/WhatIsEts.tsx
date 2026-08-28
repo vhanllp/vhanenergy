@@ -41,11 +41,11 @@ export function WhatIsEts() {
               <h2 className="text-6xl md:text-8xl lg:text-[9rem] font-bold text-vhan-navy tracking-tighter leading-none mb-8">
                 ENERGY.
               </h2>
-              <p className="text-xl md:text-2xl text-[#55738F] font-medium leading-relaxed max-w-xl">
+              <p className="text-xl md:text-2xl text-vhan-steel font-medium leading-relaxed max-w-xl">
                 We architect high-capacity renewable infrastructure—from commercial solar arrays to advanced energy storage—designed strictly for industrial scale.
               </p>
             </div>
-            <div className="flex-1 relative w-full aspect-square md:aspect-[4/3] bg-[#F7F9FA] rounded-sm overflow-hidden border border-[#DCE3E8]/50 shadow-2xl">
+            <div className="flex-1 relative w-full aspect-square md:aspect-[4/3] bg-vhan-bg rounded-sm overflow-hidden border border-[#DCE3E8]/50 shadow-2xl">
               <Image src="https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?q=80&w=2000&auto=format&fit=crop" alt="Energy Infrastructure" fill className="object-cover mix-blend-multiply opacity-90" unoptimized />
             </div>
           </div>
@@ -53,7 +53,7 @@ export function WhatIsEts() {
 
         {/* SECTION 2: TECH */}
         <motion.div 
-          className="absolute inset-0 z-20 flex flex-col md:flex-row items-center justify-center p-6 md:p-12 bg-[#F7F9FA]"
+          className="absolute inset-0 z-20 flex flex-col md:flex-row items-center justify-center p-6 md:p-12 bg-vhan-bg"
           style={{ y: section2Y }}
         >
           <div className="w-full max-w-[1600px] flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-24">
@@ -62,7 +62,7 @@ export function WhatIsEts() {
               <h2 className="text-6xl md:text-8xl lg:text-[9rem] font-bold text-vhan-navy tracking-tighter leading-none mb-8">
                 TECH.
               </h2>
-              <p className="text-xl md:text-2xl text-[#55738F] font-medium leading-relaxed max-w-xl">
+              <p className="text-xl md:text-2xl text-vhan-steel font-medium leading-relaxed max-w-xl">
                 Hardware is only half the solution. We build the intelligent software layer that monitors, analyzes, and optimizes your entire energy ecosystem in real-time.
               </p>
             </div>

@@ -75,12 +75,12 @@ export function Solutions() {
   // MOBILE FALLBACK
   if (isMobile) {
     return (
-      <section className="bg-[#F7F9FA] py-24 px-6 flex flex-col gap-16 relative z-40">
+      <section className="bg-vhan-bg py-24 px-6 flex flex-col gap-16 relative z-40">
         <div className="mb-4">
-          <h2 className="text-4xl font-bold text-[#0B1F33] tracking-tight leading-[1.1] mb-6">
+          <h2 className="text-4xl font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
             BUILT AROUND<br/>HOW ENERGY<br/>IS USED.
           </h2>
-          <p className="text-sm text-[#0B1F33] leading-relaxed max-w-sm">
+          <p className="text-sm text-vhan-navy leading-relaxed max-w-sm">
             ETS delivers engineered energy systems designed around real operational requirements — from generation and mobility to intelligent energy management.
           </p>
         </div>
@@ -95,24 +95,24 @@ export function Solutions() {
                 className="object-cover" 
                 unoptimized
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F33]/80 via-transparent to-transparent mix-blend-multiply" />
+              <div className="absolute inset-0 bg-gradient-to-t from-vhan-navy/80 via-transparent to-transparent mix-blend-multiply" />
               <div className="absolute bottom-6 left-6 text-white z-10 flex flex-col">
                 <span className="text-xs font-mono tracking-widest mb-2 opacity-80">{panel.id}</span>
                 <h3 className="text-4xl font-bold tracking-tighter leading-none relative inline-block">
                   {panel.title}
-                  <div className="absolute -bottom-2 left-0 h-[2px] bg-[#1677FF] w-full" />
+                  <div className="absolute -bottom-2 left-0 h-[2px] bg-vhan-accent w-full" />
                 </h3>
               </div>
             </div>
             <div>
               <div className="flex justify-between items-start gap-4 mb-4">
-                <div className="text-lg font-bold text-[#0B1F33]">{panel.subtitle}</div>
+                <div className="text-lg font-bold text-vhan-navy">{panel.subtitle}</div>
               </div>
-              <div className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#1677FF]">
+              <div className="text-[10px] font-bold tracking-[0.2em] uppercase text-vhan-accent">
                 {panel.meta}
               </div>
               {panel.conclusion && (
-                <div className="mt-8 text-xl font-bold text-[#0B1F33] tracking-tight whitespace-pre-line">
+                <div className="mt-8 text-xl font-bold text-vhan-navy tracking-tight whitespace-pre-line">
                   {panel.conclusion}
                 </div>
               )}
@@ -125,23 +125,23 @@ export function Solutions() {
 
   // DESKTOP SPLIT-SCREEN
   return (
-    <section ref={containerRef} className="relative w-full h-[400vh] bg-[#F7F9FA] z-40">
+    <section ref={containerRef} className="relative w-full h-[400vh] bg-vhan-bg z-40">
       <div className="sticky top-0 w-full h-[100dvh] flex overflow-hidden">
         
         {/* LEFT COLUMN (35%) */}
-        <div className="w-[35%] h-full flex flex-col justify-center py-24 pl-12 pr-16 shrink-0 relative z-20 bg-[#F7F9FA] shadow-[30px_0_40px_rgba(247,249,250,0.8)] border-r border-[#DCE3E8]/50">
+        <div className="w-[35%] h-full flex flex-col justify-center py-24 pl-12 pr-16 shrink-0 relative z-20 bg-vhan-bg shadow-[30px_0_40px_rgba(247,249,250,0.8)] border-r border-[#DCE3E8]/50">
           <div>
-            <h2 className="text-5xl 2xl:text-[4.5rem] font-bold text-[#0B1F33] tracking-tight leading-[1.1] mb-8">
+            <h2 className="text-5xl 2xl:text-[4.5rem] font-bold text-vhan-navy tracking-tight leading-[1.1] mb-8">
               BUILT AROUND<br/>HOW ENERGY<br/>IS USED.
             </h2>
-            <p className="text-base text-[#55738F] leading-relaxed max-w-md font-medium">
+            <p className="text-base text-vhan-steel leading-relaxed max-w-md font-medium">
               ETS delivers engineered energy systems designed around real operational requirements — from generation and mobility to intelligent energy management.
             </p>
           </div>
         </div>
 
         {/* RIGHT COLUMN (65%) */}
-        <div className="w-[65%] h-full relative overflow-hidden bg-[#F7F9FA]">
+        <div className="w-[65%] h-full relative overflow-hidden bg-vhan-bg">
           <motion.div 
             className="flex h-full py-12 pl-12 w-max"
             style={{ x }}
@@ -175,7 +175,7 @@ export function Solutions() {
                       />
                     </motion.div>
                     
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F33]/80 via-transparent to-transparent mix-blend-multiply" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-vhan-navy/80 via-transparent to-transparent mix-blend-multiply" />
                     
                     {/* Typography overlaid on image */}
                     <div className="absolute bottom-10 left-10 text-white z-10 flex flex-col">
@@ -184,7 +184,7 @@ export function Solutions() {
                         {panel.title}
                         {/* Electric Blue Line Interaction */}
                         <motion.div 
-                          className="absolute -bottom-4 left-0 h-[3px] bg-[#1677FF]"
+                          className="absolute -bottom-4 left-0 h-[3px] bg-vhan-accent"
                           initial={{ width: 0 }}
                           animate={{ width: isActive ? "100%" : "0%" }}
                           transition={{ duration: 0.6, ease: "easeInOut" }}
@@ -209,8 +209,8 @@ export function Solutions() {
 
                   {/* Metadata below the image */}
                   <div className="flex justify-between items-start h-20 px-2">
-                    <div className="text-2xl font-bold text-[#0B1F33]">{panel.subtitle}</div>
-                    <div className="text-xs font-bold tracking-[0.2em] text-[#55738F] uppercase text-right max-w-[200px]">
+                    <div className="text-2xl font-bold text-vhan-navy">{panel.subtitle}</div>
+                    <div className="text-xs font-bold tracking-[0.2em] text-vhan-steel uppercase text-right max-w-[200px]">
                       {panel.meta}
                     </div>
                   </div>

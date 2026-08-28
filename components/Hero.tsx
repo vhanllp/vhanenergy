@@ -144,7 +144,7 @@ export function Hero() {
                 </motion.h1>
 
                 <motion.p 
-                  className="text-base md:text-lg text-[#55738F] font-medium leading-relaxed max-w-xl mb-10"
+                  className="text-base md:text-lg text-vhan-steel font-medium leading-relaxed max-w-xl mb-10"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.8 }}

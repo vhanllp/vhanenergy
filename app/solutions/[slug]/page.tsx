@@ -32,7 +32,7 @@ export default function SolutionPage({ params }: { params: { slug: string } }) {
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] max-w-4xl text-vhan-navy">
             {data.title.toUpperCase()}
           </h1>
-          <p className="text-lg text-[#55738F] font-medium max-w-2xl mt-6 leading-relaxed">
+          <p className="text-lg text-vhan-steel font-medium max-w-2xl mt-6 leading-relaxed">
             {data.subtitle}
           </p>
         </div>
@@ -52,11 +52,11 @@ export default function SolutionPage({ params }: { params: { slug: string } }) {
             
             <div className="flex flex-col gap-6">
               <span className="text-xs font-bold tracking-widest text-vhan-accent uppercase border-b border-[#DCE3E8] pb-4">The ETS Solution</span>
-              <p className="text-lg text-[#55738F] font-medium leading-relaxed">
+              <p className="text-lg text-vhan-steel font-medium leading-relaxed">
                 {data.solution}
               </p>
               
-              <div className="mt-12 bg-[#F7F9FA] p-8 border border-[#DCE3E8]/50 rounded-sm">
+              <div className="mt-12 bg-vhan-bg p-8 border border-[#DCE3E8]/50 rounded-sm">
                 <span className="text-xs font-bold tracking-widest text-vhan-navy uppercase mb-6 block">Key Capabilities</span>
                 <ul className="flex flex-col gap-4">
                   {data.metrics.map((metric, i) => (

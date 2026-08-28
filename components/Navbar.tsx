@@ -105,13 +105,13 @@ export function Navbar() {
                   <div className="grid grid-cols-4 gap-8">
                     {solutionsData.map((item) => (
                       <Link href={`/solutions/${item.slug}`} key={item.slug} className="group flex flex-col gap-4" onClick={() => setActiveDropdown(null)}>
-                        <div className="relative w-full aspect-video rounded-sm overflow-hidden bg-[#F7F9FA]">
+                        <div className="relative w-full aspect-video rounded-sm overflow-hidden bg-vhan-bg">
                           <Image src={item.image} alt={item.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" unoptimized />
                           <div className="absolute inset-0 bg-vhan-navy/10 group-hover:bg-transparent transition-colors" />
                         </div>
                         <div>
                           <h4 className="text-lg font-bold text-vhan-navy group-hover:text-vhan-accent transition-colors">{item.title}</h4>
-                          <p className="text-xs text-[#55738F] font-medium mt-1 line-clamp-2">{item.subtitle}</p>
+                          <p className="text-xs text-vhan-steel font-medium mt-1 line-clamp-2">{item.subtitle}</p>
                         </div>
                       </Link>
                     ))}
@@ -122,13 +122,13 @@ export function Navbar() {
                   <div className="grid grid-cols-4 gap-8">
                     {industriesData.map((item) => (
                       <Link href={`/industries/${item.slug}`} key={item.slug} className="group flex flex-col gap-4" onClick={() => setActiveDropdown(null)}>
-                        <div className="relative w-full aspect-video rounded-sm overflow-hidden bg-[#F7F9FA]">
+                        <div className="relative w-full aspect-video rounded-sm overflow-hidden bg-vhan-bg">
                           <Image src={item.image} alt={item.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" unoptimized />
                           <div className="absolute inset-0 bg-vhan-navy/10 group-hover:bg-transparent transition-colors" />
                         </div>
                         <div>
                           <h4 className="text-lg font-bold text-vhan-navy group-hover:text-vhan-accent transition-colors">{item.title}</h4>
-                          <p className="text-xs text-[#55738F] font-medium mt-1 line-clamp-2">{item.subtitle}</p>
+                          <p className="text-xs text-vhan-steel font-medium mt-1 line-clamp-2">{item.subtitle}</p>
                         </div>
                       </Link>
                     ))}
@@ -158,7 +158,7 @@ export function Navbar() {
                 <Link href="/solutions" className="text-3xl font-bold tracking-tight text-vhan-navy" onClick={() => setMobileMenuOpen(false)}>SOLUTIONS</Link>
                 <div className="flex flex-col gap-3 pl-4 border-l-2 border-[#DCE3E8]">
                   {solutionsData.map(item => (
-                    <Link key={item.slug} href={`/solutions/${item.slug}`} className="text-base font-bold text-[#55738F]" onClick={() => setMobileMenuOpen(false)}>
+                    <Link key={item.slug} href={`/solutions/${item.slug}`} className="text-base font-bold text-vhan-steel" onClick={() => setMobileMenuOpen(false)}>
                       {item.title}
                     </Link>
                   ))}
@@ -169,7 +169,7 @@ export function Navbar() {
                 <Link href="/industries" className="text-3xl font-bold tracking-tight text-vhan-navy" onClick={() => setMobileMenuOpen(false)}>INDUSTRIES</Link>
                 <div className="flex flex-col gap-3 pl-4 border-l-2 border-[#DCE3E8]">
                   {industriesData.map(item => (
-                    <Link key={item.slug} href={`/industries/${item.slug}`} className="text-base font-bold text-[#55738F]" onClick={() => setMobileMenuOpen(false)}>
+                    <Link key={item.slug} href={`/industries/${item.slug}`} className="text-base font-bold text-vhan-steel" onClick={() => setMobileMenuOpen(false)}>
                       {item.title}
                     </Link>
                   ))}

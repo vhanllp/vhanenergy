@@ -33,7 +33,7 @@ const projects = [
 
 export default function ProjectsPage() {
   return (
-    <main className="min-h-screen bg-[#F7F9FA] pt-24 text-vhan-navy">
+    <main className="min-h-screen bg-vhan-bg pt-24 text-vhan-navy">
       {/* Header */}
       <section className="py-24 md:py-32 bg-white border-b border-[#DCE3E8]">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 text-center">
@@ -42,7 +42,7 @@ export default function ProjectsPage() {
             PROVEN AT <br />
             <span className="text-vhan-accent">SCALE.</span>
           </h1>
-          <p className="text-lg text-[#55738F] font-medium max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg text-vhan-steel font-medium max-w-2xl mx-auto leading-relaxed">
             A selection of our most complex engineering deployments across heavy industry, logistics, and mission-critical infrastructure.
           </p>
         </div>
@@ -65,7 +65,7 @@ export default function ProjectsPage() {
                 </div>
                 
                 <div className="p-8 flex flex-col flex-1">
-                  <p className="text-base text-[#55738F] leading-relaxed font-medium mb-8">
+                  <p className="text-base text-vhan-steel leading-relaxed font-medium mb-8">
                     {project.desc}
                   </p>
                   

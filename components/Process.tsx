@@ -34,7 +34,7 @@ export function Process() {
             HOW WE WORK. <br />
             <span className="text-vhan-steel">THE ETS ADVANTAGE.</span>
           </h2>
-          <p className="text-base md:text-lg text-[#55738F] max-w-2xl leading-relaxed font-medium">
+          <p className="text-base md:text-lg text-vhan-steel max-w-2xl leading-relaxed font-medium">
             We believe true energy transformation requires more than just installing hardware. It requires a holistic, engineered approach to how energy is generated, stored, and consumed.
           </p>
         </div>
@@ -63,7 +63,7 @@ export function Process() {
                 <h3 className="text-2xl lg:text-3xl font-bold text-vhan-navy tracking-tight leading-[1.1] mb-4 group-hover:text-vhan-accent transition-colors">
                   {step.title}
                 </h3>
-                <p className="text-sm md:text-base text-[#55738F] leading-relaxed font-medium mt-auto">
+                <p className="text-sm md:text-base text-vhan-steel leading-relaxed font-medium mt-auto">
                   {step.description}
                 </p>
               </div>

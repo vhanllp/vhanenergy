@@ -43,7 +43,7 @@ export function Projects() {
             <h2 className="text-5xl md:text-6xl font-bold text-vhan-navy tracking-tighter leading-[1.05] mb-6">
               PROVEN AT <br/><span className="text-vhan-accent">SCALE.</span>
             </h2>
-            <p className="text-[#55738F] text-lg font-medium leading-relaxed">
+            <p className="text-vhan-steel text-lg font-medium leading-relaxed">
               We engineer and deploy critical energy infrastructure for the world&apos;s most demanding industrial operators.
             </p>
           </div>
@@ -54,13 +54,13 @@ export function Projects() {
               { label: "EV Chargers Online", value: "10k+", unit: "", desc: "DC Fast & Level 2" },
               { label: "System Uptime", value: "99.9", unit: "%", desc: "Mission-critical reliability" },
             ].map(stat => (
-              <div key={stat.label} className="bg-[#F7F9FA] p-8 md:p-10 rounded-sm border border-[#DCE3E8]/50 shadow-sm flex flex-col justify-center">
-                <span className="text-xs font-bold tracking-widest text-[#55738F] uppercase mb-4">{stat.label}</span>
+              <div key={stat.label} className="bg-vhan-bg p-8 md:p-10 rounded-sm border border-[#DCE3E8]/50 shadow-sm flex flex-col justify-center">
+                <span className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-4">{stat.label}</span>
                 <div className="flex items-baseline gap-1 mb-2">
                   <span className="text-5xl md:text-6xl font-bold text-vhan-navy tracking-tighter">{stat.value}</span>
                   <span className="text-xl font-bold text-vhan-accent">{stat.unit}</span>
                 </div>
-                <span className="text-sm text-[#55738F] font-medium">{stat.desc}</span>
+                <span className="text-sm text-vhan-steel font-medium">{stat.desc}</span>
               </div>
             ))}
           </div>

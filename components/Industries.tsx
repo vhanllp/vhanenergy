@@ -40,7 +40,7 @@ export function Industries() {
             ENGINEERED FOR <br />
             <span className="text-vhan-accent">EVERY APPLICATION.</span>
           </h2>
-          <p className="text-base md:text-lg text-[#55738F] font-medium max-w-xl">
+          <p className="text-base md:text-lg text-vhan-steel font-medium max-w-xl">
             ETS energy systems are designed to solve the unique operational challenges of the world&apos;s most demanding sectors.
           </p>
         </div>
