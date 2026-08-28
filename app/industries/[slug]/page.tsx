@@ -61,7 +61,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* 3. The Solution & Capabilities Grid */}
-      <section className="py-24 md:py-32 bg-vhan-bg">
+      <section className="py-24 md:py-32 bg-vhan-bg border-b border-[#DCE3E8]">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           
           <div className="mb-20 max-w-4xl">
@@ -86,8 +86,63 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         </div>
       </section>
 
-      {/* 4. Integration & CTA Section */}
-      <section className="py-24 md:py-32 bg-vhan-navy text-white text-center relative overflow-hidden">
+      {/* 4. Technical Architecture (NEW) */}
+      <section className="bg-vhan-navy text-white py-24 md:py-32 border-b border-vhan-steel/20">
+        <div className="max-w-[1600px] mx-auto px-6 md:px-12">
+          <div className="max-w-xl mb-16">
+            <span className="text-xs font-bold tracking-widest text-vhan-accent uppercase mb-4 block">Engineered Features</span>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">TECHNICAL ARCHITECTURE.</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {data.features?.map((feature, i) => (
+              <div key={i} className="p-8 md:p-10 border border-vhan-steel/30 bg-[#0B1F33] hover:border-vhan-accent transition-colors flex flex-col justify-between rounded-sm">
+                <div>
+                  <h4 className="text-xl font-bold mb-4 tracking-tight">{feature.title}</h4>
+                  <p className="text-sm text-[#DCE3E8] leading-relaxed font-medium">
+                    {feature.desc}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Specific Case Study (NEW) */}
+      <section className="bg-white py-24 md:py-32">
+        <div className="max-w-[1600px] mx-auto px-6 md:px-12">
+          <div className="w-full relative aspect-square md:aspect-[21/9] rounded-sm overflow-hidden group shadow-2xl border border-[#DCE3E8]/50">
+            <Image 
+              src={data.caseStudy?.image || data.image} 
+              alt="Case Study" 
+              fill 
+              className="object-cover transition-transform duration-1000 group-hover:scale-105" 
+              unoptimized 
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-vhan-navy via-vhan-navy/60 to-transparent mix-blend-multiply" />
+            
+            <div className="absolute bottom-0 left-0 w-full p-8 md:p-16 flex flex-col justify-end z-10 h-full">
+              <span className="text-xs font-bold tracking-widest text-vhan-accent uppercase mb-4 block">Proven Deployment</span>
+              <h3 className="text-4xl md:text-6xl font-bold text-white tracking-tight mb-4 max-w-3xl">
+                {data.caseStudy?.client}
+              </h3>
+              <p className="text-lg md:text-xl text-[#DCE3E8] font-medium max-w-3xl leading-relaxed mb-8">
+                {data.caseStudy?.desc}
+              </p>
+              
+              <div className="pt-8 border-t border-white/20 inline-block w-max pr-12">
+                <span className="text-[10px] font-bold tracking-widest text-[#DCE3E8] uppercase block mb-2">KEY OUTCOME</span>
+                <span className="text-3xl md:text-4xl font-bold text-vhan-accent">
+                  {data.caseStudy?.result}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Integration & CTA Section */}
+      <section className="py-24 md:py-32 bg-vhan-navy text-white text-center relative overflow-hidden border-t border-vhan-steel/20">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col items-center relative z-10">
           <h2 className="text-4xl md:text-6xl font-bold tracking-tight leading-[1.1] max-w-3xl mb-8">
             READY TO ENGINEER YOUR NEXT INFRASTRUCTURE PROJECT?
