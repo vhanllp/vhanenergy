@@ -9,7 +9,7 @@ const projects = [
     title: "Apex Logistics Hub",
     metric: "12MW Solar + Storage",
     desc: "Complete energy independence for a 2M sq-ft automated distribution center.",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8ed7c83a7f?q=80&w=1600&auto=format&fit=crop",
     size: "large"
   },
   {
@@ -36,31 +36,35 @@ export function Projects() {
       <div className="w-full">
       {/* BY THE NUMBERS SECTION */}
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 mb-20 lg:mb-32">
-        <div className="flex flex-col lg:flex-row justify-between items-start gap-16">
-          <div className="max-w-xl">
-            <h2 className="text-4xl md:text-6xl font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
+        <div className="flex flex-col lg:flex-row gap-16 lg:gap-24 items-center">
+          
+          <div className="lg:w-1/3 w-full">
+            <span className="text-sm font-bold tracking-widest text-vhan-navy uppercase mb-4 block border-l-2 border-vhan-accent pl-4">Performance Metrics</span>
+            <h2 className="text-5xl md:text-6xl font-bold text-vhan-navy tracking-tighter leading-[1.05] mb-6">
               PROVEN AT <br/><span className="text-vhan-accent">SCALE.</span>
             </h2>
             <p className="text-[#55738F] text-lg font-medium leading-relaxed">
-              We have successfully engineered and deployed critical energy infrastructure for some of the most demanding industrial operators in the world.
+              We engineer and deploy critical energy infrastructure for the world&apos;s most demanding industrial operators.
             </p>
           </div>
           
-          <div className="flex-1 grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-8 w-full mt-4 lg:mt-0">
+          <div className="lg:w-2/3 w-full grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-8">
             {[
-              { label: "SOLAR DEPLOYED", value: "150+", unit: "MW" },
-              { label: "EV CHARGERS ONLINE", value: "10,000+", unit: "" },
-              { label: "SYSTEM UPTIME", value: "99.9", unit: "%" },
+              { label: "Solar Deployed", value: "150+", unit: "MW", desc: "Across commercial sectors" },
+              { label: "EV Chargers Online", value: "10k+", unit: "", desc: "DC Fast & Level 2" },
+              { label: "System Uptime", value: "99.9", unit: "%", desc: "Mission-critical reliability" },
             ].map(stat => (
-              <div key={stat.label} className="flex flex-col border-l-2 border-vhan-accent/30 pl-6">
-                <span className="text-xs font-bold tracking-widest text-[#55738F] uppercase mb-2">{stat.label}</span>
-                <div className="flex items-baseline gap-1">
-                  <span className="text-5xl lg:text-7xl font-bold text-vhan-navy tracking-tighter">{stat.value}</span>
-                  <span className="text-2xl font-bold text-vhan-accent">{stat.unit}</span>
+              <div key={stat.label} className="bg-[#F7F9FA] p-8 md:p-10 rounded-sm border border-[#DCE3E8]/50 shadow-sm flex flex-col justify-center">
+                <span className="text-xs font-bold tracking-widest text-[#55738F] uppercase mb-4">{stat.label}</span>
+                <div className="flex items-baseline gap-1 mb-2">
+                  <span className="text-5xl md:text-6xl font-bold text-vhan-navy tracking-tighter">{stat.value}</span>
+                  <span className="text-xl font-bold text-vhan-accent">{stat.unit}</span>
                 </div>
+                <span className="text-sm text-[#55738F] font-medium">{stat.desc}</span>
               </div>
             ))}
           </div>
+
         </div>
       </div>
 

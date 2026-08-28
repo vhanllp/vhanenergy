@@ -1,15 +1,38 @@
+import Image from "next/image";
+
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-[#F7F9FA] pt-32 pb-24 text-vhan-navy">
-      <div className="max-w-[800px] mx-auto px-6 md:px-12 bg-white p-12 md:p-16 shadow-lg border border-[#DCE3E8]/50 rounded-sm">
-        <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">Privacy Policy</h1>
-        <p className="text-sm text-vhan-steel font-bold tracking-widest uppercase mb-12">Last Updated: August 2026</p>
+    <main className="min-h-screen bg-[#F7F9FA] text-vhan-navy">
+      {/* Hero Section */}
+      <section className="relative w-full h-[40vh] min-h-[400px] flex items-end pb-16 border-b border-[#DCE3E8]">
+        <div className="absolute inset-0 bg-white z-0">
+          <Image 
+            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=2000&auto=format&fit=crop" 
+            alt="Privacy Policy" 
+            fill 
+            className="object-cover opacity-30 mix-blend-luminosity"
+            unoptimized
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-vhan-bg via-transparent to-transparent" />
+        </div>
+        <div className="relative z-10 max-w-[800px] mx-auto w-full px-6 md:px-12 text-center">
+          <span className="text-sm font-bold tracking-widest text-vhan-navy uppercase mb-4 block">Corporate Governance</span>
+          <h1 className="text-5xl font-bold tracking-tight leading-[1.1] text-vhan-navy">
+            PRIVACY POLICY
+          </h1>
+        </div>
+      </section>
+
+      {/* Content Section */}
+      <div className="py-24">
+        <div className="max-w-[800px] mx-auto px-6 md:px-12 bg-white p-12 md:p-16 shadow-lg border border-[#DCE3E8]/50 rounded-sm">
+          <p className="text-sm text-vhan-steel font-bold tracking-widest uppercase mb-12">Last Updated: August 2026</p>
         
         <div className="space-y-8 text-[#55738F] font-medium leading-relaxed">
           <section>
             <h2 className="text-2xl font-bold text-vhan-navy tracking-tight mb-4">1. Introduction</h2>
             <p>
-              VHAN Enterprises LLP ("we," "our," or "us") operates the Energy Tech Solutions ("ETS") website and related industrial engineering services. This Privacy Policy outlines how we collect, use, and protect your enterprise data. We are committed to maintaining the highest standards of data security, reflecting the rigorous safety protocols we apply to our physical engineering projects.
+              VHAN Enterprises LLP (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) operates the Energy Tech Solutions (&quot;ETS&quot;) website and related industrial engineering services. This Privacy Policy outlines how we collect, use, and protect your enterprise data. We are committed to maintaining the highest standards of data security, reflecting the rigorous safety protocols we apply to our physical engineering projects.
             </p>
           </section>
 
@@ -45,6 +68,7 @@ export default function PrivacyPage() {
             </p>
           </section>
         </div>
+      </div>
       </div>
     </main>
   );
