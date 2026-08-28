@@ -1,14 +1,13 @@
 import Link from "next/link";
 import Image from "next/image";
+import { solutionsData } from "@/lib/data/solutions";
+import { industriesData } from "@/lib/data/industries";
 
 export function Footer() {
   return (
     <footer className="relative bg-vhan-navy text-white overflow-hidden pt-24 pb-8 border-t border-vhan-steel/20">
       
-      {/* 
-        Abstract Blueprint Watermark (Brand Continuity)
-        This is the conceptual final destination of the preloader's electric-blue line. 
-      */}
+      {/* Abstract Blueprint Watermark */}
       <div className="absolute right-0 bottom-0 w-full max-w-[800px] h-full pointer-events-none opacity-20">
         <svg width="100%" height="100%" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M 600 100 L 600 300 L 400 300 L 400 500" stroke="#1677FF" strokeWidth="1" strokeDasharray="4 4" />
@@ -67,35 +66,39 @@ export function Footer() {
 
           {/* Links Columns */}
           <div className="flex flex-col gap-4">
-            <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2">Solutions</h4>
-            {["Energy Generation", "EV Infrastructure", "Energy Storage", "Energy Management", "Integrated Solutions"].map(link => (
-              <Link key={link} href="#" className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link}</Link>
+            <Link href="/solutions" className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2 hover:text-vhan-accent transition-colors">Solutions</Link>
+            {solutionsData.map(solution => (
+              <Link key={solution.slug} href={`/solutions/${solution.slug}`} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{solution.title}</Link>
             ))}
           </div>
 
           <div className="flex flex-col gap-4">
-            <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2">Industries</h4>
-            {["Industrial", "Commercial", "Infrastructure", "Mobility"].map(link => (
-              <Link key={link} href="#" className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link}</Link>
+            <Link href="/industries" className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2 hover:text-vhan-accent transition-colors">Industries</Link>
+            {industriesData.map(industry => (
+              <Link key={industry.slug} href={`/industries/${industry.slug}`} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{industry.title}</Link>
             ))}
           </div>
 
           <div className="flex flex-col gap-4">
             <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2">Capabilities</h4>
-            {["Engineering & Design", "System Integration", "Energy Intelligence", "Project Deployment", "Operations & Optimisation"].map(link => (
-              <Link key={link} href="#" className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link}</Link>
+            {[
+              { label: "Engineering & Design", href: "/about" },
+              { label: "System Integration", href: "/solutions/integration" },
+              { label: "Energy Intelligence", href: "/solutions/intelligence" },
+              { label: "Project Deployment", href: "/projects" }
+            ].map(link => (
+              <Link key={link.label} href={link.href} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link.label}</Link>
             ))}
           </div>
 
           <div className="flex flex-col gap-4">
             <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2">Company</h4>
-            {["About ETS", "Our Approach", "Projects", "Contact"].map(link => (
-              <Link key={link} href="#" className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link}</Link>
-            ))}
-            
-            <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mt-4 mb-2">Connect</h4>
-            {["LinkedIn", "Email", "Phone"].map(link => (
-              <Link key={link} href="#" className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link}</Link>
+            {[
+              { label: "About ETS", href: "/about" },
+              { label: "Our Work", href: "/projects" },
+              { label: "Contact Us", href: "/contact" }
+            ].map(link => (
+              <Link key={link.label} href={link.href} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link.label}</Link>
             ))}
           </div>
 

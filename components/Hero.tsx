@@ -129,26 +129,27 @@ export function Hero() {
             <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 h-full flex-1 min-h-0">
               
               {/* Left Column: Typography */}
-              <div className="flex flex-col justify-center flex-1 py-4">
+              <div className="flex flex-col justify-center flex-1 py-4 lg:pr-12">
+                <span className="text-sm font-bold tracking-widest text-vhan-navy uppercase mb-6 block border-l-2 border-vhan-accent pl-4">Industrial Grade Architecture</span>
                 
                 <motion.h1 
-                  className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6"
+                  className="text-5xl md:text-6xl lg:text-[5rem] font-bold text-vhan-navy tracking-tighter leading-[1.05] mb-8"
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 1, ease: [0.25, 1, 0.5, 1], delay: 0.4 }}
                 >
                   WE ENGINEER <br />
                   WHAT POWERS <br />
-                  PROGRESS.
+                  <span className="text-vhan-accent">PROGRESS.</span>
                 </motion.h1>
 
                 <motion.p 
-                  className="text-sm md:text-base text-[#17212B] leading-relaxed max-w-lg mb-8"
+                  className="text-base md:text-lg text-[#55738F] font-medium leading-relaxed max-w-xl mb-10"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.8 }}
                 >
-                  ETS designs and delivers integrated energy infrastructure across energy generation, EV mobility, storage and intelligent energy management — engineered around the way modern businesses operate.
+                  ETS designs and delivers integrated energy infrastructure across high-capacity generation, EV mobility, storage and intelligent energy management — engineered specifically around the operational demands of modern enterprise.
                 </motion.p>
 
                 <motion.div 
@@ -157,11 +158,11 @@ export function Hero() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 1 }}
                 >
-                  <Link href="/solutions" className="px-6 py-3 bg-vhan-navy text-white text-xs md:text-sm font-semibold tracking-wide hover:bg-vhan-accent transition-colors duration-300 inline-block text-center">
-                    EXPLORE SOLUTIONS
+                  <Link href="/solutions" className="px-8 py-4 bg-vhan-navy text-white text-xs md:text-sm font-bold tracking-widest hover:bg-vhan-accent transition-colors duration-300 inline-block text-center shadow-lg uppercase">
+                    Explore Capabilities
                   </Link>
-                  <Link href="/contact" className="px-6 py-3 border border-vhan-steel/30 text-vhan-navy text-xs md:text-sm font-semibold tracking-wide hover:border-vhan-navy transition-colors duration-300 inline-block text-center">
-                    START A CONVERSATION
+                  <Link href="/contact" className="px-8 py-4 border-2 border-vhan-navy/10 text-vhan-navy text-xs md:text-sm font-bold tracking-widest hover:border-vhan-navy transition-colors duration-300 inline-block text-center uppercase">
+                    Start a Conversation
                   </Link>
                 </motion.div>
               </div>

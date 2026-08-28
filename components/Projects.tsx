@@ -9,7 +9,7 @@ const projects = [
     title: "Apex Logistics Hub",
     metric: "12MW Solar + Storage",
     desc: "Complete energy independence for a 2M sq-ft automated distribution center.",
-    image: "https://images.unsplash.com/photo-1565604116223-9edbf8581eeb?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1600&auto=format&fit=crop",
     size: "large"
   },
   {
@@ -32,10 +32,10 @@ const projects = [
 
 export function Projects() {
   return (
-    <section className="bg-white relative z-30 py-32 border-t border-[#DCE3E8]">
-      
+    <section className="bg-white relative z-30 min-h-screen flex flex-col justify-center py-24 md:py-32 border-t border-[#DCE3E8]">
+      <div className="w-full">
       {/* BY THE NUMBERS SECTION */}
-      <div className="max-w-[1600px] mx-auto px-6 md:px-12 mb-32">
+      <div className="max-w-[1600px] mx-auto px-6 md:px-12 mb-20 lg:mb-32">
         <div className="flex flex-col lg:flex-row justify-between items-start gap-16">
           <div className="max-w-xl">
             <h2 className="text-4xl md:text-6xl font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
@@ -94,7 +94,7 @@ export function Projects() {
 
           {/* 2 Small Projects (Stacked vertically in 1 column) */}
           <div className="flex flex-col gap-6 lg:h-[600px]">
-            {projects.slice(1).map((project, i) => (
+            {projects.slice(1).map((project) => (
               <div key={project.id} className="relative flex-1 aspect-[4/3] lg:aspect-auto rounded-sm overflow-hidden group shadow-lg border border-[#DCE3E8]/50">
                 <Image src={project.image} alt={project.title} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" unoptimized />
                 <div className="absolute inset-0 bg-gradient-to-t from-vhan-navy/90 via-vhan-navy/30 to-transparent" />
@@ -114,7 +114,7 @@ export function Projects() {
           </div>
         </div>
       </div>
-      
+      </div>
     </section>
   );
 }

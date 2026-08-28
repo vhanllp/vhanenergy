@@ -85,7 +85,7 @@ export function Solutions() {
           </p>
         </div>
 
-        {PANELS.map((panel, i) => (
+        {PANELS.map((panel) => (
           <div key={panel.id} className="flex flex-col gap-6">
             <div className="relative w-full aspect-square rounded-sm overflow-hidden bg-[#DCE3E8]">
               <Image 
@@ -146,8 +146,8 @@ export function Solutions() {
             className="flex h-full py-12 pl-12 w-max"
             style={{ x }}
           >
-            {PANELS.map((panel, i) => {
-              const isActive = activeIndex === i;
+            {PANELS.map((panel, index) => {
+              const isActive = activeIndex === index;
               return (
                 <div 
                   key={panel.id} 

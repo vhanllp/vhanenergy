@@ -31,8 +31,8 @@ const industries = [
 
 export function Industries() {
   return (
-    <section className="w-full bg-[#E5E9EC] py-32">
-      <div className="max-w-[1600px] mx-auto px-6 md:px-12">
+    <section className="w-full bg-[#E5E9EC] min-h-screen flex flex-col justify-center py-24 md:py-32">
+      <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full">
         
         {/* Intro Header */}
         <div className="mb-20">
@@ -41,7 +41,7 @@ export function Industries() {
             <span className="text-vhan-accent">EVERY APPLICATION.</span>
           </h2>
           <p className="text-base md:text-lg text-[#55738F] font-medium max-w-xl">
-            ETS energy systems are designed to solve the unique operational challenges of the world's most demanding sectors.
+            ETS energy systems are designed to solve the unique operational challenges of the world&apos;s most demanding sectors.
           </p>
         </div>
 
