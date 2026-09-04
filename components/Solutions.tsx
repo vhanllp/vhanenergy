@@ -10,28 +10,28 @@ const PANELS = [
     title: "ENERGY",
     subtitle: "Solar & Renewable Systems",
     meta: "ON-GRID / OFF-GRID / HYBRID",
-    image: "/indian_ev_hub.jpg"
+    image: "/indian_residential_solar.jpg"
   },
   {
     id: "02",
     title: "MOBILITY",
     subtitle: "EV Charging Infrastructure",
     meta: "AC / DC / FLEET",
-    image: "/indian_solar_farm.jpg"
+    image: "/indian_battery_storage.jpg"
   },
   {
     id: "03",
     title: "INTELLIGENCE",
     subtitle: "Energy Management",
     meta: "MONITOR / ANALYSE / OPTIMISE",
-    image: "/indian_logistics.jpg"
+    image: "/indian_solar_farm.jpg"
   },
   {
     id: "04",
     title: "INTEGRATION",
     subtitle: "Integrated Energy Systems",
     meta: "DESIGN / INTEGRATE / DEPLOY",
-    image: "/indian_energy_audit.jpg",
+    image: "/hero_indian_infra.jpg",
     conclusion: "ONE SYSTEM.\nENGINEERED TO WORK TOGETHER."
   }
 ];

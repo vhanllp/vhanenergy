@@ -8,7 +8,7 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakart
 
 export const metadata: Metadata = {
   title: "ETS | Energy Tech Solutions",
-  description: "ETS (A ETS Company) brings energy, technology and engineering together to create smarter infrastructure for the real world.",
+  description: "ETS (A VHAN Enterprises Company) brings energy, technology and engineering together to create smarter infrastructure for the real world.",
 };
 
 export default function RootLayout({

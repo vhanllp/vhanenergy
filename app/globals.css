@@ -1,18 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-vhan-bg: #FCFDFD;
-  --color-vhan-navy: #081421;
-  --color-vhan-steel: #334C66;
-  --color-vhan-accent: #0F5BE8;
+  --color-ets-bg: #FCFDFD;
+  --color-ets-navy: #081421;
+  --color-ets-steel: #334C66;
+  --color-ets-accent: #0F5BE8;
   
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
   body {
-    background-color: var(--color-vhan-bg);
-    color: var(--color-vhan-navy);
+    background-color: var(--color-ets-bg);
+    color: var(--color-ets-navy);
   }
 }
-

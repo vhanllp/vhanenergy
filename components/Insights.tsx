@@ -5,19 +5,19 @@ const articles = [
     category: "CASE STUDY",
     title: "100% Offset of Pumping Costs for Agricultural Hubs",
     desc: "An engineering breakdown of how a Madurai farm eliminated irrigation electricity costs with a 150kW ground-mount solar array.",
-    image: "/indian_solar_farm.jpg"
+    image: "/indian_ev_fleet.jpg"
   },
   {
     category: "RESEARCH",
     title: "The ROI of Fleet Electrification in Tamil Nadu",
     desc: "How regional logistics centers are achieving rapid ROI by integrating scalable DC fast charging and dynamic load balancing.",
-    image: "/indian_logistics.jpg"
+    image: "/indian_battery_storage.jpg"
   },
   {
     category: "MARKET INSIGHT",
     title: "Navigating TANGEDCO Net-Metering Approvals",
     desc: "A comprehensive guide on streamlining the paperwork and regulatory hurdles for commercial and residential solar installations.",
-    image: "/indian_corporate.jpg"
+    image: "/hero_indian_infra.jpg"
   }
 ];
 

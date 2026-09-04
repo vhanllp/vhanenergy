@@ -60,8 +60,15 @@ export function Footer() {
               <Image src="/logo.png" alt="ETS" width={160} height={40} className="w-auto h-10 object-contain brightness-0 invert" />
             </Link>
             <p className="text-xs text-ets-steel font-medium tracking-[0.2em] uppercase">
-              Energy Tech Solutions
+              VHAN Enterprises
             </p>
+            <div className="mt-4 text-sm text-[#DCE3E8] flex flex-col gap-1">
+              <p>Plot No. 203, Star Luxor Home,</p>
+              <p>Ammapatti, Kalikappan,</p>
+              <p>Madurai - 625 020</p>
+              <p className="mt-2 text-ets-accent">08069645443</p>
+              <p className="text-ets-accent">ets@vhanllp.com</p>
+            </div>
           </div>
 
           {/* Links Columns */}
@@ -106,7 +113,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-ets-steel/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium tracking-wide text-ets-steel">
-          <p>© {new Date().getFullYear()} ETS Energy Tech Solutions</p>
+          <p>© {new Date().getFullYear()} VHAN Enterprises. All rights reserved. Precision in Sustainable Technology.</p>
           <div className="flex gap-8">
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link>

@@ -7,7 +7,7 @@ export default function AboutPage() {
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-end pb-24 border-b border-[#DCE3E8]">
         <div className="absolute inset-0 bg-white z-0">
           <Image 
-            src="/indian_ev_hub.jpg" 
+            src="/indian_energy_audit.jpg" 
             alt="About Hero" 
             fill 
             className="object-cover opacity-30 mix-blend-luminosity"
@@ -36,18 +36,20 @@ export default function AboutPage() {
               <span className="text-xs font-bold tracking-widest text-ets-steel uppercase mb-4 block">Corporate Structure</span>
               <h2 className="text-4xl font-bold tracking-tight mb-6 text-ets-navy">BACKED BY ETS ENTERPRISES</h2>
               <p className="text-lg text-ets-steel leading-relaxed font-medium mb-6">
-                Energy Tech Solutions operates as the primary infrastructure and engineering division of <strong>ETS Enterprises LLP</strong>.
+                VHAN Enterprises LLP is dedicated to driving transition toward sustainable power and mobility. We bring together innovative technologies across three core pillars: Clean Energy, the EV Future, and Digital Sustainability.
+              </p>
+              <p className="text-base text-ets-steel leading-relaxed font-medium mb-4">
+                Our vision is to build a greener and smarter future by empowering homes, businesses, and industries with reliable and intelligent clean energy technologies.
               </p>
               <p className="text-base text-ets-steel leading-relaxed font-medium mb-8">
-                Headquartered in Madurai, Tamil Nadu, ETS Enterprises is a dynamic corporate entity focused exclusively on driving the transition to sustainable power, mobility, and energy solutions across India and global markets.
+                We combine innovation and reliability to ensure our clients meet their environmental and financial goals. Our systems are built for the future, helping organisations reduce their carbon footprints through measurable CO₂ reduction strategies and intelligent energy management.
               </p>
               
               <div className="bg-white p-8 border border-[#DCE3E8]/50 rounded-sm shadow-sm">
                 <span className="text-xs font-bold tracking-widest text-ets-navy uppercase mb-4 block border-b border-[#DCE3E8] pb-4">Corporate Data</span>
                 <ul className="space-y-4 text-sm font-medium text-ets-steel">
-                  <li className="flex justify-between"><span className="text-ets-navy font-bold">Entity</span> <span>ETS Enterprises LLP</span></li>
+                  <li className="flex justify-between"><span className="text-ets-navy font-bold">Entity</span> <span>VHAN Enterprises LLP</span></li>
                   <li className="flex justify-between"><span className="text-ets-navy font-bold">Headquarters</span> <span>Madurai, Tamil Nadu, India</span></li>
-                  <li className="flex justify-between"><span className="text-ets-navy font-bold">Key Leadership</span> <span>Arunkumar Natarajan, Natarajan Lakshmi</span></li>
                   <li className="flex justify-between"><span className="text-ets-navy font-bold">Incorporation Status</span> <span className="text-ets-accent">Active</span></li>
                 </ul>
               </div>

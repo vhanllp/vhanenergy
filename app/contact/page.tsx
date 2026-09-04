@@ -22,7 +22,7 @@ export default function ContactPage() {
             {/* Architectural Image */}
             <div className="relative w-full aspect-video md:aspect-[4/3] lg:aspect-[16/10] rounded-sm overflow-hidden shadow-lg border border-[#DCE3E8]/50">
               <Image 
-                src="/indian_ev_hub.jpg" 
+                src="/indian_energy_audit.jpg" 
                 alt="ETS Enterprises Office" 
                 fill 
                 className="object-cover"
@@ -34,18 +34,18 @@ export default function ContactPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 border-t border-[#DCE3E8] pt-12">
               <div>
                 <span className="text-xs font-bold tracking-widest text-ets-steel uppercase block mb-3">Global Headquarters</span>
-                <p className="text-base font-bold text-ets-navy">ETS Enterprises LLP</p>
-                <p className="text-sm font-medium text-ets-steel leading-relaxed mt-1">Madurai North<br />Madurai, Tamil Nadu<br />India</p>
+                <p className="text-base font-bold text-ets-navy">VHAN Enterprises LLP</p>
+                <p className="text-sm font-medium text-ets-steel leading-relaxed mt-1">Plot No. 203, Star Luxor Home,<br />Ammapatti, Kalikappan,<br />Madurai - 625 020</p>
               </div>
               
               <div className="flex flex-col gap-6">
                 <div>
                   <span className="text-xs font-bold tracking-widest text-ets-steel uppercase block mb-2">Email</span>
-                  <a href="mailto:solutions@vhanenergy.com" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors">solutions@vhanenergy.com</a>
+                  <a href="mailto:ets@vhanllp.com" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors">ets@vhanllp.com</a>
                 </div>
                 <div>
                   <span className="text-xs font-bold tracking-widest text-ets-steel uppercase block mb-2">Phone</span>
-                  <p className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors cursor-pointer">+91 (800) 555-0199</p>
+                  <p className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors cursor-pointer">08069645443</p>
                 </div>
               </div>
             </div>

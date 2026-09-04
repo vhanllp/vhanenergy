@@ -7,19 +7,19 @@ const steps = [
     id: "01",
     title: "CONSULT & ARCHITECT",
     description: "We don't just supply equipment. We analyze your operational requirements and design a custom energy blueprint suited for the Indian landscape.",
-    image: "/indian_energy_audit.jpg"
+    image: "/indian_corporate.jpg"
   },
   {
     id: "02",
     title: "ENGINEER & INTEGRATE",
     description: "Seamlessly connecting solar generation, EV infrastructure, and storage into a single unified system, with full regulatory compliance.",
-    image: "/indian_solar_farm.jpg"
+    image: "/indian_ev_fleet.jpg"
   },
   {
     id: "03",
     title: "DEPLOY & OPTIMISE",
     description: "Turnkey delivery followed by intelligent, data-driven monitoring to ensure maximum ROI and zero downtime.",
-    image: "/indian_ev_hub.jpg"
+    image: "/indian_smart_grid.jpg"
   }
 ];
 
