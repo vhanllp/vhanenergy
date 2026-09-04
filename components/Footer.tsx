@@ -44,7 +44,7 @@ export function Footer() {
             </p>
             <Link 
               href="/contact"
-              className="inline-flex justify-center items-center gap-2 bg-ets-accent text-white px-8 py-4 rounded-[4px] text-xs font-semibold tracking-widest uppercase hover:bg-[#105ECC] transition-colors"
+              className="shimmer inline-flex justify-center items-center gap-2 bg-ets-accent text-white px-8 py-4 rounded-[4px] text-xs font-semibold tracking-widest uppercase hover:bg-[#105ECC] transition-colors"
             >
               START A CONVERSATION →
             </Link>

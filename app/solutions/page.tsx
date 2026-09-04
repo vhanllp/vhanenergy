@@ -1,5 +1,7 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
+import { motion } from "framer-motion";
 import { solutionsData } from "@/lib/data/solutions";
 
 export default function SolutionsPage() {
@@ -33,12 +35,21 @@ export default function SolutionsPage() {
       <section className="py-24 md:py-32 bg-ets-bg">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col gap-24">
           {solutionsData.map((solution, index) => (
-            <div key={solution.slug} className={`flex flex-col ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}>
+            <motion.div
+              key={solution.slug}
+              className={`flex flex-col ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7, ease: [0.25, 1, 0.5, 1] }}
+            >
               
-              <Link href={`/solutions/${solution.slug}`} className="flex-1 relative w-full aspect-[16/10] md:aspect-[21/9] lg:aspect-[16/10] overflow-hidden rounded-sm group shadow-xl border border-[#DCE3E8]/50 block">
+              <Link href={`/solutions/${solution.slug}`} className="flex-1 relative w-full aspect-[16/10] md:aspect-[21/9] lg:aspect-[16/10] overflow-hidden rounded-sm group shadow-xl border border-[#DCE3E8]/50 block hover:shadow-2xl transition-shadow duration-500">
                 <Image src={solution.image} alt={solution.title} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" unoptimized />
                 <div className="absolute inset-0 bg-ets-navy/20 mix-blend-multiply group-hover:bg-transparent transition-colors duration-500" />
-                <div className="absolute bottom-6 right-6 bg-ets-navy text-white px-6 py-3 font-bold text-xs tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                {/* Top accent bar */}
+                <div className="absolute top-0 left-0 w-0 h-[3px] bg-ets-accent group-hover:w-full transition-all duration-500 ease-out" />
+                <div className="absolute bottom-6 right-6 bg-ets-navy text-white px-6 py-3 font-bold text-xs tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity duration-300 shimmer">
                   Explore →
                 </div>
               </Link>
@@ -52,12 +63,12 @@ export default function SolutionsPage() {
                   {solution.challenge}
                 </p>
                 
-                <Link href={`/solutions/${solution.slug}`} className="inline-flex items-center gap-3 text-sm font-bold tracking-widest text-ets-navy uppercase hover:text-ets-accent transition-colors">
-                  Explore Solution <span className="text-xl">→</span>
+                <Link href={`/solutions/${solution.slug}`} className="group/link inline-flex items-center gap-3 text-sm font-bold tracking-widest text-ets-navy uppercase hover:text-ets-accent transition-colors underline-grow">
+                  Explore Solution <span className="text-xl group-hover/link:translate-x-1 transition-transform inline-block">→</span>
                 </Link>
               </div>
               
-            </div>
+            </motion.div>
           ))}
         </div>
       </section>

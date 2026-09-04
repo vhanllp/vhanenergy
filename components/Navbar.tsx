@@ -73,7 +73,7 @@ export function Navbar() {
           <div className="flex items-center gap-6 z-50 relative">
             <Link 
               href="/contact"
-              className="hidden lg:inline-flex items-center gap-2 bg-ets-accent text-white px-6 py-3 rounded-[4px] text-xs font-semibold tracking-widest uppercase hover:bg-[#105ECC] transition-colors"
+              className="shimmer hidden lg:inline-flex items-center gap-2 bg-ets-accent text-white px-6 py-3 rounded-[4px] text-xs font-semibold tracking-widest uppercase hover:bg-[#105ECC] transition-colors"
             >
               Start a Conversation →
             </Link>
