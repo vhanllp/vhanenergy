@@ -9,7 +9,7 @@ const projects = [
     title: "Apex Logistics Hub",
     metric: "12MW Solar + Storage",
     desc: "Complete energy independence for a 2M sq-ft automated distribution center.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8ed7c83a7f?q=80&w=1600&auto=format&fit=crop",
+    image: "/indian_ev_hub.jpg",
     size: "large"
   },
   {
@@ -17,7 +17,7 @@ const projects = [
     title: "Nexus Data Campus",
     metric: "99.999% Uptime",
     desc: "Mission-critical microgrid integration with advanced real-time failover.",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1600&auto=format&fit=crop",
+    image: "/indian_solar_farm.jpg",
     size: "small"
   },
   {
@@ -25,7 +25,7 @@ const projects = [
     title: "Metro Transit Fleet",
     desc: "Scalable DC fast-charging infrastructure supporting 500+ commercial EVs.",
     metric: "400+ Charge Points",
-    image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?q=80&w=1600&auto=format&fit=crop",
+    image: "/indian_solar_farm.jpg",
     size: "small"
   }
 ];

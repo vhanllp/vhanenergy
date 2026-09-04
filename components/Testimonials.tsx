@@ -1,23 +1,18 @@
-import Image from "next/image";
-
 const testimonials = [
   {
-    quote: "ETS completely transformed our manufacturing facility. Their solar and storage microgrid integration reduced our energy overhead by 40% while maintaining 99.99% uptime.",
-    author: "David Chen",
-    role: "VP of Operations, Orion Manufacturing",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=400&auto=format&fit=crop"
+    quote: "VHAN Energy completely transformed our manufacturing facility in Madurai. Their solar integration reduced our energy overhead by 40% while handling TANGEDCO paperwork seamlessly.",
+    author: "Karthik R.",
+    role: "VP of Operations, Kovai Textiles",
   },
   {
-    quote: "The speed and scale at which they deployed our commercial EV charging infrastructure was unprecedented. True engineering professionals.",
-    author: "Sarah Jenkins",
+    quote: "The speed and scale at which they deployed our commercial EV charging infrastructure in Chennai was unprecedented. True engineering professionals.",
+    author: "Priya S.",
     role: "Director of Fleet Logistics, Metro Transit",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop"
   },
   {
-    quote: "Their digital energy management platform finally gave us the real-time visibility we needed to hit our enterprise net-zero carbon targets.",
-    author: "Michael Roberts",
-    role: "Chief Sustainability Officer, Nexus Data",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop"
+    quote: "Their digital energy management platform finally gave us the real-time visibility we needed to hit our enterprise net-zero carbon targets across our tech parks.",
+    author: "Arun M.",
+    role: "Chief Sustainability Officer, Nexus Data Park",
   }
 ];
 
@@ -41,8 +36,8 @@ export function Testimonials() {
                 &quot;{testimonial.quote}&quot;
               </p>
               <div className="flex items-center gap-4 mt-auto">
-                <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#DCE3E8]">
-                  <Image src={testimonial.image} alt={testimonial.author} fill className="object-cover" unoptimized />
+                <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#DCE3E8] bg-vhan-navy flex items-center justify-center">
+                  <span className="text-white font-bold">{testimonial.author.charAt(0)}</span>
                 </div>
                 <div>
                   <h4 className="text-sm font-bold text-vhan-navy">{testimonial.author}</h4>

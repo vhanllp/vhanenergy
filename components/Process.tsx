@@ -6,20 +6,20 @@ const steps = [
   {
     id: "01",
     title: "CONSULT & ARCHITECT",
-    description: "We don't just supply equipment. We analyze your operational requirements and design a custom energy blueprint.",
-    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=1200&auto=format&fit=crop"
+    description: "We don't just supply equipment. We analyze your operational requirements and design a custom energy blueprint suited for the Indian landscape.",
+    image: "/indian_energy_audit.jpg"
   },
   {
     id: "02",
     title: "ENGINEER & INTEGRATE",
-    description: "Seamlessly connecting solar generation, EV infrastructure, and storage into a single unified system.",
-    image: "https://images.unsplash.com/photo-1581092335397-9583eb92d232?q=80&w=1200&auto=format&fit=crop"
+    description: "Seamlessly connecting solar generation, EV infrastructure, and storage into a single unified system, with full regulatory compliance.",
+    image: "/indian_solar_farm.jpg"
   },
   {
     id: "03",
     title: "DEPLOY & OPTIMISE",
     description: "Turnkey delivery followed by intelligent, data-driven monitoring to ensure maximum ROI and zero downtime.",
-    image: "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?q=80&w=1200&auto=format&fit=crop"
+    image: "/indian_ev_hub.jpg"
   }
 ];
 
@@ -32,7 +32,7 @@ export function Process() {
         <div className="mb-20">
           <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
             HOW WE WORK. <br />
-            <span className="text-vhan-steel">THE ETS ADVANTAGE.</span>
+            <span className="text-vhan-steel">THE VHAN ADVANTAGE.</span>
           </h2>
           <p className="text-base md:text-lg text-vhan-steel max-w-2xl leading-relaxed font-medium">
             We believe true energy transformation requires more than just installing hardware. It requires a holistic, engineered approach to how energy is generated, stored, and consumed.

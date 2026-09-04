@@ -7,7 +7,7 @@ export default function AboutPage() {
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-end pb-24 border-b border-[#DCE3E8]">
         <div className="absolute inset-0 bg-white z-0">
           <Image 
-            src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=2000&auto=format&fit=crop" 
+            src="/indian_ev_hub.jpg" 
             alt="About Hero" 
             fill 
             className="object-cover opacity-30 mix-blend-luminosity"

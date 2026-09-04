@@ -7,25 +7,25 @@ const industries = [
     id: "01",
     title: "HEAVY INDUSTRY & MANUFACTURING",
     desc: "Robust power systems designed for high-load operations and maximum uptime.",
-    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=1200&auto=format&fit=crop"
+    image: "/indian_energy_audit.jpg"
   },
   {
     id: "02",
     title: "LOGISTICS & FLEET OPERATIONS",
     desc: "Scalable EV charging infrastructure engineered for heavy-duty commercial fleets.",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1200&auto=format&fit=crop"
+    image: "/indian_solar_farm.jpg"
   },
   {
     id: "03",
     title: "COMMERCIAL REAL ESTATE",
     desc: "Integrated solar and storage solutions to modernize building energy profiles.",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop"
+    image: "/indian_logistics.jpg"
   },
   {
     id: "04",
     title: "DATA CENTERS & TECH",
     desc: "Uninterruptible, clean power architectures for mission-critical infrastructure.",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1200&auto=format&fit=crop"
+    image: "/indian_corporate.jpg"
   }
 ];
 

@@ -1,98 +1,98 @@
 export const industriesData = [
   {
-    slug: "heavy-industry",
-    title: "Heavy Industry & Manufacturing",
-    subtitle: "Robust power systems designed for high-load operations",
-    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2000&auto=format&fit=crop",
-    challenge: "Heavy manufacturing environments demand enormous, consistent power loads. Unplanned outages or voltage sags don't just delay production—they can damage expensive machinery and ruin entire production batches, costing millions.",
-    solution: "We design high-capacity, ruggedized energy architectures capable of absorbing massive industrial loads and providing instant failover. By integrating robust solar generation with industrial-grade flow batteries, we decouple your production lines from grid volatility.",
+    slug: "agriculture",
+    title: "Agriculture & Farms",
+    subtitle: "Sustainable power for high-yield farming",
+    image: "/indian_solar_farm.jpg",
+    challenge: "Farms rely heavily on electricity for irrigation pumps, processing equipment, and cold storage. Fluctuating grid prices and unexpected outages can severely impact operational costs and crop yields.",
+    solution: "We deploy high-efficiency ground-mount and rooftop solar solutions tailored for agricultural lands. By offsetting heavy pumping loads with clean energy, farms can drastically lower their operational expenses while securing a reliable power source.",
     metrics: [
-      { label: "Design Load", value: "Up to 100MW" },
-      { label: "Failover Time", value: "< 50 Milliseconds" },
-      { label: "Environment", value: "NEMA 4X Rated" }
+      { label: "Cost Reduction", value: "Up to 100% Offset" },
+      { label: "Installation", value: "Ground-Mount Experts" },
+      { label: "Support", value: "TANGEDCO Approvals" }
     ],
     features: [
-      { title: "Inductive Load Buffering", desc: "Advanced inverters specifically designed to handle massive inrush currents from heavy motor startups without sagging voltage." },
-      { title: "Industrial-Grade Enclosures", desc: "NEMA 4X rated microgrid controllers and battery housings designed to withstand dust, extreme heat, and corrosive environments." },
-      { title: "Process-Integrated Islanding", desc: "Failover systems tied directly into SCADA networks to prioritize power to the most critical manufacturing processes during an outage." }
+      { title: "Irrigation Pump Offsetting", desc: "Solar arrays specifically sized to handle the heavy energy requirements of high-capacity water pumps." },
+      { title: "Durable Ground Mounts", desc: "Ruggedized mounting systems designed to thrive in open farmland environments and withstand harsh weather." },
+      { title: "Turnkey Regulatory Support", desc: "We manage all local net-metering applications and grid connectivity paperwork on your behalf." }
     ],
     caseStudy: {
-      client: "Global Steel Foundry",
-      result: "$2.4M Annual Savings",
-      desc: "By buffering their massive electric arc furnaces with an industrial-scale flow battery, we eliminated peak demand penalties and provided 15 minutes of ride-through power to prevent batch ruin during grid dips.",
-      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=1600&auto=format&fit=crop"
-    }
-  },
-  {
-    slug: "logistics",
-    title: "Logistics & Fleet Operations",
-    subtitle: "Scalable charging infrastructure for commercial transit",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=2000&auto=format&fit=crop",
-    challenge: "Converting a logistics fleet to electric vehicles requires charging infrastructure that the local grid often cannot support. Extended charge times threaten delivery SLAs and operational throughput.",
-    solution: "ETS engineers hyper-scalable depot charging solutions. We combine megawatt-scale grid connections, local battery energy storage systems (BESS), and intelligent dispatch software to charge fleets rapidly without incurring crippling peak-demand penalties.",
-    metrics: [
-      { label: "Charge Speed", value: "Up to 350kW DC" },
-      { label: "Integration", value: "Depot Management Systems" },
-      { label: "Optimization", value: "Smart Queuing" }
-    ],
-    features: [
-      { title: "Overhead Pantograph Charging", desc: "Automated top-down charging systems for heavy-duty logistics trucks, maximizing depot floor space and minimizing cable wear." },
-      { title: "Grid-Constrained Buffering", desc: "Utilizing onsite batteries to charge vehicles at 1MW+ speeds even when the local utility connection is capped at 250kW." },
-      { title: "Route-Aware Dispatching", desc: "Software that dynamically allocates charging speeds based on the departure time and energy needs of the next scheduled route." }
-    ],
-    caseStudy: {
-      client: "National Courier Network",
-      result: "100% Fleet Electrification",
-      desc: "Engineered a 10MW microgrid at their primary sorting hub, enabling the simultaneous fast-charging of 50 heavy-duty Class-8 electric trucks without a multi-year utility substation upgrade.",
-      image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=1600&auto=format&fit=crop"
+      client: "Madurai Agri-Tech Farm",
+      result: "Complete Energy Independence",
+      desc: "By installing a 150kW ground-mount solar system, we completely eliminated their daytime irrigation electricity costs, resulting in a full return on investment in just 3.5 years.",
+      image: "/indian_solar_farm.jpg"
     }
   },
   {
     slug: "commercial-real-estate",
     title: "Commercial Real Estate",
     subtitle: "Modernizing building energy profiles",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000&auto=format&fit=crop",
-    challenge: "Large-scale commercial properties face increasing pressure to decarbonize, comply with strict ESG regulations, and manage escalating utility costs, all while maintaining tenant comfort.",
-    solution: "We transform passive buildings into active energy assets. Our solutions integrate rooftop solar, aesthetic carport charging stations, and centralized HVAC optimization platforms to dramatically lower operating expenses and increase asset valuation.",
+    image: "/indian_corporate.jpg",
+    challenge: "Commercial properties face increasing pressure to modernize, attract premium tenants, and manage escalating utility costs, all while complying with evolving sustainability standards.",
+    solution: "We transform commercial buildings into active energy assets. Our solutions integrate rooftop solar, aesthetic EV charging stations, and energy audits to lower operating expenses and increase property valuation.",
     metrics: [
       { label: "Value Add", value: "Premium Tenant Amenities" },
-      { label: "Efficiency", value: "Up to 40% Cost Reduction" },
-      { label: "Compliance", value: "LEED & ESG Ready" }
+      { label: "Efficiency", value: "Data-Driven Audits" },
+      { label: "Infrastructure", value: "AC/DC Charging Hubs" }
     ],
     features: [
-      { title: "Architectural Solar Canopies", desc: "Beautifully designed parking canopies that generate clean energy, provide tenant shade, and house integrated EV charging." },
-      { title: "Building Management System (BMS) Integration", desc: "Seamless communication with existing HVAC systems to pre-cool buildings using cheap morning energy." },
-      { title: "Virtual Power Plant (VPP) Participation", desc: "Monetizing the building's energy flexibility by automatically selling stored power back to the grid during peak pricing events." }
+      { title: "Rooftop Solar Integration", desc: "Maximizing unused roof space to generate clean energy, reducing the building's overall grid dependency." },
+      { title: "Comprehensive Energy Audits", desc: "Identifying hidden inefficiencies in HVAC and lighting systems to immediately reduce monthly overhead." },
+      { title: "EV Charging Revenue", desc: "Deploying scalable AC and DC chargers that serve as an amenity for tenants and an additional revenue stream." }
     ],
     caseStudy: {
-      client: "Class-A Corporate Campus",
-      result: "LEED Platinum Certification",
-      desc: "Transformed a 500,000 sq-ft campus into a net-zero energy asset. The deployment of rooftop solar and 120 EV chargers attracted two Fortune 500 anchor tenants within six months of completion.",
-      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop"
+      client: "Tech Park Madurai",
+      result: "30% OpEx Reduction",
+      desc: "Transformed a major commercial complex with a 500kW rooftop array and 20 EV charging bays, significantly reducing their utility bills and attracting eco-conscious corporate tenants.",
+      image: "/indian_corporate.jpg"
     }
   },
   {
-    slug: "data-centers",
-    title: "Data Centers & Tech",
-    subtitle: "Uninterruptible power for mission-critical infrastructure",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=2000&auto=format&fit=crop",
-    challenge: "Data centers are the most energy-dense facilities on earth. A microsecond of power loss can result in catastrophic data corruption, breached SLAs, and immense financial liability.",
-    solution: "We engineer absolute redundancy. Our data center microgrids utilize a tiered architecture of advanced battery storage and clean generation to guarantee 99.999% uptime, completely isolating critical compute infrastructure from grid disturbances.",
+    slug: "residential",
+    title: "Residential Communities",
+    subtitle: "Clean energy and EV readiness for homes",
+    image: "/indian_solar_farm.jpg",
+    challenge: "Homeowners and housing societies are looking to transition to sustainable energy and prepare for the EV revolution, but often struggle with complex installations and grid paperwork.",
+    solution: "We provide hassle-free, end-to-end solar installations and residential EV charging solutions. From initial site survey to final net-metering approval, we make the transition to clean energy effortless.",
     metrics: [
-      { label: "Reliability", value: "Tier IV Compliant" },
-      { label: "Response", value: "Zero-Millisecond Transfer" },
-      { label: "Sustainability", value: "Reduced PUE Metrics" }
+      { label: "Experience", value: "Turnkey Installations" },
+      { label: "Savings", value: "Massive Bill Reductions" },
+      { label: "Future-Proof", value: "EV Ready Homes" }
     ],
     features: [
-      { title: "Lithium-Ion UPS Replacement", desc: "Replacing outdated lead-acid UPS banks with high-density lithium systems that offer 3x the lifecycle and 50% smaller footprints." },
-      { title: "Diesel-Free Islanding", desc: "Utilizing massive hydrogen fuel cells and long-duration battery storage to provide 48+ hours of backup power without diesel emissions." },
-      { title: "Thermal Energy Storage", desc: "Integrating chilled water storage tanks that run during off-peak hours to provide massively cheaper cooling during the heat of the day." }
+      { title: "Aesthetic Rooftop Solar", desc: "Sleek, efficient solar panel designs that blend seamlessly with residential architecture." },
+      { title: "Home EV Charging", desc: "Safe, rapid AC charging stations installed in personal garages or community parking areas." },
+      { title: "End-to-End Paperwork", desc: "Complete handling of TANGEDCO approvals, subsidies (if applicable), and net-metering setup." }
     ],
     caseStudy: {
-      client: "Hyper-Scale Cloud Provider",
-      result: "Zero-Carbon Backup Power",
-      desc: "Designed the world's first multi-megawatt microgrid completely devoid of diesel generators, relying entirely on advanced flow batteries and localized solar to achieve Tier-IV redundancy standards.",
-      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1600&auto=format&fit=crop"
+      client: "Star Luxor Home, Madurai",
+      result: "Zero Electricity Bills",
+      desc: "Equipped a residential complex with a community-shared rooftop solar system and dedicated AC EV chargers, virtually eliminating monthly electricity bills for residents.",
+      image: "/indian_solar_farm.jpg"
+    }
+  },
+  {
+    slug: "logistics",
+    title: "Logistics & Fleet Operations",
+    subtitle: "Scalable charging infrastructure for commercial transit",
+    image: "/indian_logistics.jpg",
+    challenge: "Converting a logistics fleet to electric vehicles requires robust charging infrastructure. Extended charge times threaten delivery SLAs and operational throughput.",
+    solution: "VHAN engineers hyper-scalable depot charging solutions. We deploy heavy-duty DC fast-charging networks and dynamic load balancing software to charge fleets rapidly without incurring crippling peak-demand penalties.",
+    metrics: [
+      { label: "Charge Speed", value: "Up to 350kW DC" },
+      { label: "Integration", value: "Depot Load Balancing" },
+      { label: "Optimization", value: "Smart Queuing" }
+    ],
+    features: [
+      { title: "DC Fast Charging Hubs", desc: "High-capacity chargers capable of delivering rapid turnarounds for heavy-duty electric trucks and delivery vans." },
+      { title: "Dynamic Load Balancing", desc: "Intelligently distributes available grid power across active chargers to prevent utility demand penalties." },
+      { title: "Fleet Management Integration", desc: "Hardware systems designed to seamlessly interface with existing depot management software." }
+    ],
+    caseStudy: {
+      client: "Regional Courier Network",
+      result: "100% Fleet Electrification",
+      desc: "Deployed a centralized DC fast-charging hub at their primary sorting facility, enabling the rapid charging of 50 delivery vehicles while intelligent load balancing kept peak utility costs in check.",
+      image: "/indian_logistics.jpg"
     }
   }
 ];

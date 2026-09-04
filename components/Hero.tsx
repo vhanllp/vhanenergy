@@ -149,7 +149,7 @@ export function Hero() {
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.8 }}
                 >
-                  ETS designs and delivers integrated energy infrastructure across high-capacity generation, EV mobility, storage and intelligent energy management — engineered specifically around the operational demands of modern enterprise.
+                  VHAN Energy designs and delivers integrated energy infrastructure across high-capacity generation, EV mobility, and intelligent energy management — engineered specifically around the operational demands of the modern Indian enterprise.
                 </motion.p>
 
                 <motion.div 
@@ -175,7 +175,7 @@ export function Hero() {
                 transition={{ duration: 1.5, ease: "easeOut", delay: 0.6 }}
               >
                 <Image 
-                  src="/infrastructure-v2.jpg" 
+                  src="/hero_indian_infra.jpg" 
                   alt="Industrial Energy Infrastructure" 
                   fill 
                   className="object-cover"

@@ -7,7 +7,7 @@ export default function PrivacyPage() {
       <section className="relative w-full h-[40vh] min-h-[400px] flex items-end pb-16 border-b border-[#DCE3E8]">
         <div className="absolute inset-0 bg-white z-0">
           <Image 
-            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=2000&auto=format&fit=crop" 
+            src="/indian_solar_farm.jpg" 
             alt="Privacy Policy" 
             fill 
             className="object-cover opacity-30 mix-blend-luminosity"

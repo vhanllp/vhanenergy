@@ -2,22 +2,22 @@ import Image from "next/image";
 
 const articles = [
   {
-    category: "RESEARCH",
-    title: "Decarbonizing Mission-Critical Data Centers by 2027",
-    desc: "An engineering breakdown of how hyper-scale operators are replacing diesel generators with AI-driven microgrids.",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=800&auto=format&fit=crop"
+    category: "CASE STUDY",
+    title: "100% Offset of Pumping Costs for Agricultural Hubs",
+    desc: "An engineering breakdown of how a Madurai farm eliminated irrigation electricity costs with a 150kW ground-mount solar array.",
+    image: "/indian_solar_farm.jpg"
   },
   {
-    category: "CASE STUDY",
-    title: "The ROI of Fleet Electrification for Logistics Hubs",
-    desc: "How a 2M sq-ft distribution center achieved a 40% reduction in OpEx by integrating onsite solar with DC fast charging.",
-    image: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?q=80&w=800&auto=format&fit=crop"
+    category: "RESEARCH",
+    title: "The ROI of Fleet Electrification in Tamil Nadu",
+    desc: "How regional logistics centers are achieving rapid ROI by integrating scalable DC fast charging and dynamic load balancing.",
+    image: "/indian_logistics.jpg"
   },
   {
     category: "MARKET INSIGHT",
-    title: "Navigating Grid Interconnection Delays",
-    desc: "Strategies for bypassing 3-year utility queues using islanded hybrid power systems and battery energy storage.",
-    image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=800&auto=format&fit=crop"
+    title: "Navigating TANGEDCO Net-Metering Approvals",
+    desc: "A comprehensive guide on streamlining the paperwork and regulatory hurdles for commercial and residential solar installations.",
+    image: "/indian_corporate.jpg"
   }
 ];
 

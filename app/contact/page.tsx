@@ -22,7 +22,7 @@ export default function ContactPage() {
             {/* Architectural Image */}
             <div className="relative w-full aspect-video md:aspect-[4/3] lg:aspect-[16/10] rounded-sm overflow-hidden shadow-lg border border-[#DCE3E8]/50">
               <Image 
-                src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&auto=format&fit=crop" 
+                src="/indian_ev_hub.jpg" 
                 alt="VHAN Enterprises Office" 
                 fill 
                 className="object-cover"
