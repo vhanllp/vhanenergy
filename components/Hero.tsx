@@ -35,7 +35,7 @@ export function Hero() {
   }, [phase]);
 
   return (
-    <div className="relative w-full min-h-[100dvh] bg-ets-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
+    <div className="relative w-full h-[100dvh] min-h-[700px] bg-ets-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
       
       {/* 
         PRELOADER FULLSCREEN TAKEOVER
@@ -120,13 +120,13 @@ export function Hero() {
       <AnimatePresence>
         {phase === 2 && (
           <motion.div 
-            className="relative z-10 w-full max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col h-full mt-8"
+            className="relative z-10 w-full max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col flex-1 min-h-0 mt-8"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.2 }}
           >
             
-            <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 h-full flex-1 min-h-0">
+            <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 flex-1 min-h-0">
               
               {/* Left Column: Typography */}
               <div className="flex flex-col justify-center flex-1 py-4 lg:pr-12">
@@ -169,18 +169,17 @@ export function Hero() {
 
               {/* Right Column: Cinematic Visual */}
               <motion.div 
-                className="flex-1 relative w-full min-h-[40vh] lg:min-h-0 h-full rounded-sm overflow-hidden mt-8 lg:mt-0"
+                className="relative w-full h-[45vh] lg:h-auto lg:flex-1 rounded-sm overflow-hidden mt-4 lg:mt-0"
+                style={{ minHeight: 0 }}
                 initial={{ opacity: 0, scale: 0.98 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 1.5, ease: "easeOut", delay: 0.6 }}
               >
-                <Image 
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img 
                   src="/hero_indian_infra.jpg" 
                   alt="Industrial Energy Infrastructure" 
-                  fill 
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  priority
+                  className="absolute inset-0 w-full h-full object-cover"
                 />
 
                 {/* Dark structural overlay to make edges soft */}

@@ -141,20 +141,6 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
         </div>
       </section>
 
-      {/* 6. Integration & CTA Section */}
-      <section className="py-24 md:py-32 bg-ets-navy text-white text-center relative overflow-hidden border-t border-ets-steel/20">
-        <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col items-center relative z-10">
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tight leading-[1.1] max-w-3xl mb-8">
-            READY TO ENGINEER YOUR NEXT INFRASTRUCTURE PROJECT?
-          </h2>
-          <p className="text-lg text-[#DCE3E8] max-w-xl font-medium leading-relaxed mb-12">
-            Speak directly with our engineering team to architect a custom {data.title.toLowerCase()} solution for your operations.
-          </p>
-          <a href="/contact" className="inline-block bg-ets-accent text-white px-12 py-5 rounded-sm text-sm font-bold tracking-widest uppercase hover:bg-white hover:text-ets-navy transition-colors shadow-lg">
-            Start a Conversation →
-          </a>
-        </div>
-      </section>
     </main>
   );
 }

@@ -10,7 +10,7 @@ const PANELS = [
     title: "ENERGY",
     subtitle: "Solar & Renewable Systems",
     meta: "ON-GRID / OFF-GRID / HYBRID",
-    image: "/indian_smart_grid.jpg"
+    image: "/indian_solar_farm.jpg"
   },
   {
     id: "02",
@@ -24,14 +24,14 @@ const PANELS = [
     title: "INTELLIGENCE",
     subtitle: "Energy Management",
     meta: "MONITOR / ANALYSE / OPTIMISE",
-    image: "/indian_smart_city_infrastructure.jpg"
+    image: "/indian_energy_audit.jpg"
   },
   {
     id: "04",
     title: "INTEGRATION",
     subtitle: "Integrated Energy Systems",
     meta: "DESIGN / INTEGRATE / DEPLOY",
-    image: "/hero_indian_infra.jpg",
+    image: "/indian_smart_city_infrastructure.jpg",
     conclusion: "ONE SYSTEM.\nENGINEERED TO WORK TOGETHER."
   }
 ];
