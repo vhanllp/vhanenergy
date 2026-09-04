@@ -3,7 +3,7 @@ export const solutionsData = [
     slug: "clean-energy",
     title: "Clean Energy Solutions",
     subtitle: "High-yield solar systems for modern demands",
-    image: "/indian_ev_hub.jpg",
+    image: "/indian_solar_farm.jpg",
     challenge: "Relying purely on the traditional grid leaves properties vulnerable to price volatility and outages, while unoptimized installations fail to deliver maximum ROI.",
     solution: "We design, install, and maintain state-of-the-art rooftop and ground-mount solar power systems. From site surveys and panel sizing to handling all TANGEDCO net-metering paperwork, we deliver end-to-end clean energy infrastructure.",
     metrics: [
@@ -20,14 +20,14 @@ export const solutionsData = [
       client: "Regional Agricultural Hub",
       result: "100% Offset of Pumping Costs",
       desc: "By deploying a custom ground-mount solar array for a large-scale farm, we completely offset their heavy irrigation pumping costs and achieved a full ROI in under 4 years.",
-      image: "/indian_solar_farm.jpg"
+      image: "/indian_residential_solar.jpg"
     }
   },
   {
     slug: "ev-future",
     title: "The EV Future",
     subtitle: "Scalable charging infrastructure",
-    image: "/indian_corporate.jpg",
+    image: "/indian_ev_hub.jpg",
     challenge: "As EV adoption accelerates, residential complexes, commercial hubs, and transport fleets face a massive deficit in reliable, high-speed charging infrastructure.",
     solution: "We provide highly scalable EV charging solutions, ranging from efficient AC chargers for everyday residential use to ultra-fast DC charging hubs designed for commercial fleets and transit points.",
     metrics: [
@@ -44,7 +44,7 @@ export const solutionsData = [
       client: "Urban Commercial Plaza",
       result: "New Revenue Stream",
       desc: "Deployed a hybrid AC/DC charging hub that not only attracted high-value EV-driving customers but generated a lucrative secondary revenue stream for the property owners.",
-      image: "/indian_logistics.jpg"
+      image: "/indian_ev_fleet.jpg"
     }
   },
   {

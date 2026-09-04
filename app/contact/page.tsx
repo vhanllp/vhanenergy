@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-ets-bg pt-24 text-ets-navy flex flex-col justify-center">
-      <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full py-12 md:py-24">
+    <main className="min-h-screen bg-ets-bg pt-32 md:pt-40 text-ets-navy flex flex-col justify-center">
+      <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full pb-12 md:pb-24">
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
           
@@ -22,7 +22,7 @@ export default function ContactPage() {
             {/* Architectural Image */}
             <div className="relative w-full aspect-video md:aspect-[4/3] lg:aspect-[16/10] rounded-sm overflow-hidden shadow-lg border border-[#DCE3E8]/50">
               <Image 
-                src="/indian_energy_audit.jpg" 
+                src="/indian_corporate_boardroom.jpg" 
                 alt="ETS Enterprises Office" 
                 fill 
                 className="object-cover"
@@ -81,8 +81,8 @@ export default function ContactPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="flex flex-col gap-2">
                   <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Estimated Budget</label>
-                  <select className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium appearance-none cursor-pointer">
-                    <option value="" disabled selected>Select Budget Range</option>
+                  <select defaultValue="" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium appearance-none cursor-pointer">
+                    <option value="" disabled>Select Budget Range</option>
                     <option value="under-1m">Under $1M</option>
                     <option value="1m-5m">$1M - $5M</option>
                     <option value="5m-15m">$5M - $15M</option>
@@ -91,8 +91,8 @@ export default function ContactPage() {
                 </div>
                 <div className="flex flex-col gap-2">
                   <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Project Timeline</label>
-                  <select className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium appearance-none cursor-pointer">
-                    <option value="" disabled selected>Select Timeline</option>
+                  <select defaultValue="" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium appearance-none cursor-pointer">
+                    <option value="" disabled>Select Timeline</option>
                     <option value="immediate">Immediate / RFP Active</option>
                     <option value="q3-q4">Next 3-6 Months</option>
                     <option value="2027">Planning for 2027+</option>

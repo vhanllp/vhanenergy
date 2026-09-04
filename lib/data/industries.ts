@@ -3,7 +3,7 @@ export const industriesData = [
     slug: "agriculture",
     title: "Agriculture & Farms",
     subtitle: "Sustainable power for high-yield farming",
-    image: "/indian_residential_solar.jpg",
+    image: "/indian_solar_farm.jpg",
     challenge: "Farms rely heavily on electricity for irrigation pumps, processing equipment, and cold storage. Fluctuating grid prices and unexpected outages can severely impact operational costs and crop yields.",
     solution: "We deploy high-efficiency ground-mount and rooftop solar solutions tailored for agricultural lands. By offsetting heavy pumping loads with clean energy, farms can drastically lower their operational expenses while securing a reliable power source.",
     metrics: [
@@ -20,14 +20,14 @@ export const industriesData = [
       client: "Madurai Agri-Tech Farm",
       result: "Complete Energy Independence",
       desc: "By installing a 150kW ground-mount solar system, we completely eliminated their daytime irrigation electricity costs, resulting in a full return on investment in just 3.5 years.",
-      image: "/indian_logistics.jpg"
+      image: "/indian_solar_farm.jpg"
     }
   },
   {
     slug: "commercial-real-estate",
     title: "Commercial Real Estate",
     subtitle: "Modernizing building energy profiles",
-    image: "/indian_ev_hub.jpg",
+    image: "/indian_corporate_tech.jpg",
     challenge: "Commercial properties face increasing pressure to modernize, attract premium tenants, and manage escalating utility costs, all while complying with evolving sustainability standards.",
     solution: "We transform commercial buildings into active energy assets. Our solutions integrate rooftop solar, aesthetic EV charging stations, and energy audits to lower operating expenses and increase property valuation.",
     metrics: [
@@ -44,14 +44,14 @@ export const industriesData = [
       client: "Tech Park Madurai",
       result: "30% OpEx Reduction",
       desc: "Transformed a major commercial complex with a 500kW rooftop array and 20 EV charging bays, significantly reducing their utility bills and attracting eco-conscious corporate tenants.",
-      image: "/indian_corporate_tech.jpg"
+      image: "/indian_battery_storage.jpg"
     }
   },
   {
     slug: "residential",
     title: "Residential Communities",
     subtitle: "Clean energy and EV readiness for homes",
-    image: "/indian_solar_farm.jpg",
+    image: "/indian_residential_solar.jpg",
     challenge: "Homeowners and housing societies are looking to transition to sustainable energy and prepare for the EV revolution, but often struggle with complex installations and grid paperwork.",
     solution: "We provide hassle-free, end-to-end solar installations and residential EV charging solutions. From initial site survey to final net-metering approval, we make the transition to clean energy effortless.",
     metrics: [
@@ -68,14 +68,14 @@ export const industriesData = [
       client: "Star Luxor Home, Madurai",
       result: "Zero Electricity Bills",
       desc: "Equipped a residential complex with a community-shared rooftop solar system and dedicated AC EV chargers, virtually eliminating monthly electricity bills for residents.",
-      image: "/indian_corporate.jpg"
+      image: "/indian_smart_grid.jpg"
     }
   },
   {
     slug: "logistics",
     title: "Logistics & Fleet Operations",
     subtitle: "Scalable charging infrastructure for commercial transit",
-    image: "/indian_smart_grid.jpg",
+    image: "/indian_logistics.jpg",
     challenge: "Converting a logistics fleet to electric vehicles requires robust charging infrastructure. Extended charge times threaten delivery SLAs and operational throughput.",
     solution: "ETS engineers hyper-scalable depot charging solutions. We deploy heavy-duty DC fast-charging networks and dynamic load balancing software to charge fleets rapidly without incurring crippling peak-demand penalties.",
     metrics: [

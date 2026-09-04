@@ -7,8 +7,8 @@ export default function TermsPage() {
       <section className="relative w-full h-[40vh] min-h-[400px] flex items-end pb-16 border-b border-[#DCE3E8]">
         <div className="absolute inset-0 bg-white z-0">
           <Image 
-            src="/indian_solar_farm.jpg" 
-            alt="Terms and Conditions" 
+            src="/indian_corporate_boardroom.jpg" 
+            alt="Terms of Service" 
             fill 
             className="object-cover opacity-30 mix-blend-luminosity"
             unoptimized

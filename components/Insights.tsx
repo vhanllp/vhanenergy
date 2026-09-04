@@ -11,13 +11,13 @@ const articles = [
     category: "RESEARCH",
     title: "The ROI of Fleet Electrification in Tamil Nadu",
     desc: "How regional logistics centers are achieving rapid ROI by integrating scalable DC fast charging and dynamic load balancing.",
-    image: "/indian_battery_storage.jpg"
+    image: "/indian_ev_hub.jpg"
   },
   {
     category: "MARKET INSIGHT",
     title: "Navigating TANGEDCO Net-Metering Approvals",
     desc: "A comprehensive guide on streamlining the paperwork and regulatory hurdles for commercial and residential solar installations.",
-    image: "/hero_indian_infra.jpg"
+    image: "/indian_battery_storage.jpg"
   }
 ];
 

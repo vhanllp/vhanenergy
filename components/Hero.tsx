@@ -169,7 +169,7 @@ export function Hero() {
 
               {/* Right Column: Cinematic Visual */}
               <motion.div 
-                className="flex-1 relative h-full rounded-sm overflow-hidden"
+                className="flex-1 relative w-full min-h-[40vh] lg:min-h-0 h-full rounded-sm overflow-hidden mt-8 lg:mt-0"
                 initial={{ opacity: 0, scale: 0.98 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 1.5, ease: "easeOut", delay: 0.6 }}
@@ -179,6 +179,7 @@ export function Hero() {
                   alt="Industrial Energy Infrastructure" 
                   fill 
                   className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                   priority
                 />
 

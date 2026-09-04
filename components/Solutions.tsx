@@ -10,21 +10,21 @@ const PANELS = [
     title: "ENERGY",
     subtitle: "Solar & Renewable Systems",
     meta: "ON-GRID / OFF-GRID / HYBRID",
-    image: "/indian_residential_solar.jpg"
+    image: "/indian_smart_grid.jpg"
   },
   {
     id: "02",
     title: "MOBILITY",
     subtitle: "EV Charging Infrastructure",
     meta: "AC / DC / FLEET",
-    image: "/indian_battery_storage.jpg"
+    image: "/indian_ev_hub.jpg"
   },
   {
     id: "03",
     title: "INTELLIGENCE",
     subtitle: "Energy Management",
     meta: "MONITOR / ANALYSE / OPTIMISE",
-    image: "/indian_solar_farm.jpg"
+    image: "/indian_smart_city_infrastructure.jpg"
   },
   {
     id: "04",

@@ -4,12 +4,12 @@ import { solutionsData } from "@/lib/data/solutions";
 
 export default function SolutionsPage() {
   return (
-    <main className="min-h-screen bg-ets-bg pt-24 text-ets-navy">
+    <main className="min-h-screen bg-ets-bg text-ets-navy">
       {/* Hero Section */}
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-end pb-24 border-b border-[#DCE3E8]">
         <div className="absolute inset-0 bg-white z-0">
           <Image 
-            src="/hero_indian_infra.jpg" 
+            src="/indian_smart_city_infrastructure.jpg" 
             alt="Solutions Hero" 
             fill 
             className="object-cover opacity-30 mix-blend-luminosity"

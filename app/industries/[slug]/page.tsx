@@ -15,9 +15,9 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
   if (!data) return notFound();
 
   return (
-    <main className="min-h-screen bg-ets-bg pt-24 text-ets-navy">
-      {/* 1. Premium Hero Section */}
-      <section className="bg-ets-navy text-white relative w-full pt-24 pb-32 md:pt-32 md:pb-48 overflow-hidden">
+    <main className="min-h-screen bg-ets-bg text-ets-navy">
+      {/* Dynamic Header Section */}
+      <section className="bg-ets-navy text-white relative w-full pt-32 pb-32 md:pt-40 md:pb-48 overflow-hidden">
         {/* Subtle grid background */}
         <div 
           className="absolute inset-0 pointer-events-none opacity-[0.03] z-0"

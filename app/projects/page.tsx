@@ -6,36 +6,36 @@ const projects = [
     title: "Apex Logistics Hub",
     metric: "12MW Solar + Storage",
     desc: "Complete energy independence for a 2M sq-ft automated distribution center.",
-    image: "/hero_indian_infra.jpg"
+    image: "/indian_corporate_tech.jpg"
   },
   {
     id: "P-02",
     title: "Nexus Data Campus",
     metric: "99.999% Uptime",
     desc: "Mission-critical microgrid integration with advanced real-time failover.",
-    image: "/indian_energy_audit.jpg"
+    image: "/indian_smart_grid.jpg"
   },
   {
     id: "P-03",
     title: "Metro Transit Fleet",
     metric: "400+ Charge Points",
     desc: "Scalable DC fast-charging infrastructure supporting 500+ commercial EVs.",
-    image: "/indian_ev_fleet.jpg"
+    image: "/indian_energy_audit.jpg"
   },
   {
     id: "P-04",
     title: "Silica Manufacturing",
     metric: "Zero Downtime",
     desc: "Ruggedized industrial microgrid designed to absorb massive production load fluctuations.",
-    image: "/indian_logistics.jpg"
+    image: "/indian_ev_fleet.jpg"
   }
 ];
 
 export default function ProjectsPage() {
   return (
-    <main className="min-h-screen bg-ets-bg pt-24 text-ets-navy">
+    <main className="min-h-screen bg-ets-bg text-ets-navy">
       {/* Header */}
-      <section className="py-24 md:py-32 bg-white border-b border-[#DCE3E8]">
+      <section className="pt-32 pb-24 md:pt-40 md:pb-32 bg-white border-b border-[#DCE3E8]">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 text-center">
           <span className="text-sm font-bold tracking-widest text-ets-steel uppercase mb-4 block">Our Work</span>
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] max-w-4xl mx-auto text-ets-navy mb-6">

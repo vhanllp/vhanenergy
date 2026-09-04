@@ -7,7 +7,7 @@ const steps = [
     id: "01",
     title: "CONSULT & ARCHITECT",
     description: "We don't just supply equipment. We analyze your operational requirements and design a custom energy blueprint suited for the Indian landscape.",
-    image: "/indian_corporate.jpg"
+    image: "/indian_battery_storage.jpg"
   },
   {
     id: "02",
@@ -19,7 +19,7 @@ const steps = [
     id: "03",
     title: "DEPLOY & OPTIMISE",
     description: "Turnkey delivery followed by intelligent, data-driven monitoring to ensure maximum ROI and zero downtime.",
-    image: "/indian_smart_grid.jpg"
+    image: "/indian_corporate_tech.jpg"
   }
 ];
 
