@@ -8,7 +8,7 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakart
 
 export const metadata: Metadata = {
   title: "ETS | Energy Tech Solutions",
-  description: "ETS (A VHAN Company) brings energy, technology and engineering together to create smarter infrastructure for the real world.",
+  description: "ETS (A ETS Company) brings energy, technology and engineering together to create smarter infrastructure for the real world.",
 };
 
 export default function RootLayout({
@@ -18,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${jakarta.variable} font-sans antialiased min-h-screen selection:bg-vhan-accent selection:text-white flex flex-col`}>
+      <body className={`${jakarta.variable} font-sans antialiased min-h-screen selection:bg-ets-accent selection:text-white flex flex-col`}>
         <Navbar />
         <main className="flex-1">
           {children}

@@ -36,11 +36,11 @@ export function Industries() {
         
         {/* Intro Header */}
         <div className="mb-20">
-          <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
+          <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-ets-navy tracking-tight leading-[1.1] mb-6">
             ENGINEERED FOR <br />
-            <span className="text-vhan-accent">EVERY APPLICATION.</span>
+            <span className="text-ets-accent">EVERY APPLICATION.</span>
           </h2>
-          <p className="text-base md:text-lg text-vhan-steel font-medium max-w-xl">
+          <p className="text-base md:text-lg text-ets-steel font-medium max-w-xl">
             ETS energy systems are designed to solve the unique operational challenges of the world&apos;s most demanding sectors.
           </p>
         </div>
@@ -59,14 +59,14 @@ export function Industries() {
               />
               
               {/* Gradient Overlay for Text Readability */}
-              <div className="absolute inset-0 bg-gradient-to-t from-vhan-navy/90 via-vhan-navy/30 to-transparent transition-colors duration-700 group-hover:via-vhan-navy/50" />
+              <div className="absolute inset-0 bg-gradient-to-t from-ets-navy/90 via-ets-navy/30 to-transparent transition-colors duration-700 group-hover:via-ets-navy/50" />
               
               {/* Content */}
               <div className="absolute inset-0 p-8 md:p-12 flex flex-col justify-end z-10">
-                <span className="text-xs font-mono tracking-widest text-vhan-steel uppercase mb-3 block opacity-80 group-hover:opacity-100 transition-opacity">
+                <span className="text-xs font-mono tracking-widest text-ets-steel uppercase mb-3 block opacity-80 group-hover:opacity-100 transition-opacity">
                   {ind.id}
                 </span>
-                <h3 className="text-2xl lg:text-4xl font-bold text-white tracking-tight mb-4 group-hover:text-vhan-accent transition-colors duration-300">
+                <h3 className="text-2xl lg:text-4xl font-bold text-white tracking-tight mb-4 group-hover:text-ets-accent transition-colors duration-300">
                   {ind.title}
                 </h3>
                 <p className="text-sm md:text-base text-[#DCE3E8] font-medium max-w-md transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out">

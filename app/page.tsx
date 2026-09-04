@@ -11,7 +11,7 @@ import { HomeCTA } from "../components/HomeCTA";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-vhan-bg selection:bg-vhan-accent selection:text-white">
+    <main className="min-h-screen bg-ets-bg selection:bg-ets-accent selection:text-white">
       <Hero />
       <Partners />
       <Solutions />

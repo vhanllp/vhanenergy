@@ -77,7 +77,7 @@ export const industriesData = [
     subtitle: "Scalable charging infrastructure for commercial transit",
     image: "/indian_logistics.jpg",
     challenge: "Converting a logistics fleet to electric vehicles requires robust charging infrastructure. Extended charge times threaten delivery SLAs and operational throughput.",
-    solution: "VHAN engineers hyper-scalable depot charging solutions. We deploy heavy-duty DC fast-charging networks and dynamic load balancing software to charge fleets rapidly without incurring crippling peak-demand penalties.",
+    solution: "ETS engineers hyper-scalable depot charging solutions. We deploy heavy-duty DC fast-charging networks and dynamic load balancing software to charge fleets rapidly without incurring crippling peak-demand penalties.",
     metrics: [
       { label: "Charge Speed", value: "Up to 350kW DC" },
       { label: "Integration", value: "Depot Load Balancing" },

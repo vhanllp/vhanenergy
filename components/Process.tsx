@@ -25,16 +25,16 @@ const steps = [
 
 export function Process() {
   return (
-    <section className="relative w-full bg-vhan-bg flex flex-col justify-center py-24 md:py-32">
+    <section className="relative w-full bg-ets-bg flex flex-col justify-center py-24 md:py-32">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full">
         
         {/* Header */}
         <div className="mb-20">
-          <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-vhan-navy tracking-tight leading-[1.1] mb-6">
+          <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-ets-navy tracking-tight leading-[1.1] mb-6">
             HOW WE WORK. <br />
-            <span className="text-vhan-steel">THE VHAN ADVANTAGE.</span>
+            <span className="text-ets-steel">THE ETS ADVANTAGE.</span>
           </h2>
-          <p className="text-base md:text-lg text-vhan-steel max-w-2xl leading-relaxed font-medium">
+          <p className="text-base md:text-lg text-ets-steel max-w-2xl leading-relaxed font-medium">
             We believe true energy transformation requires more than just installing hardware. It requires a holistic, engineered approach to how energy is generated, stored, and consumed.
           </p>
         </div>
@@ -52,18 +52,18 @@ export function Process() {
                   className="object-cover transition-transform duration-1000 group-hover:scale-105"
                   unoptimized 
                 />
-                <div className="absolute inset-0 bg-vhan-navy/10 group-hover:bg-transparent transition-colors duration-500" />
+                <div className="absolute inset-0 bg-ets-navy/10 group-hover:bg-transparent transition-colors duration-500" />
               </div>
               
               {/* Content Container */}
               <div className="p-8 md:p-10 flex flex-col flex-1 bg-white">
-                <span className="text-xs font-mono tracking-widest text-vhan-steel mb-4 block">
+                <span className="text-xs font-mono tracking-widest text-ets-steel mb-4 block">
                   {step.id}
                 </span>
-                <h3 className="text-2xl lg:text-3xl font-bold text-vhan-navy tracking-tight leading-[1.1] mb-4 group-hover:text-vhan-accent transition-colors">
+                <h3 className="text-2xl lg:text-3xl font-bold text-ets-navy tracking-tight leading-[1.1] mb-4 group-hover:text-ets-accent transition-colors">
                   {step.title}
                 </h3>
-                <p className="text-sm md:text-base text-vhan-steel leading-relaxed font-medium mt-auto">
+                <p className="text-sm md:text-base text-ets-steel leading-relaxed font-medium mt-auto">
                   {step.description}
                 </p>
               </div>

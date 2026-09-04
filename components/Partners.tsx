@@ -11,7 +11,7 @@ export function Partners() {
   return (
     <section className="w-full bg-white py-8 border-b border-[#DCE3E8] overflow-hidden">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-16">
-        <span className="text-xs font-bold tracking-widest text-vhan-navy uppercase whitespace-nowrap shrink-0">
+        <span className="text-xs font-bold tracking-widest text-ets-navy uppercase whitespace-nowrap shrink-0">
           Trusted Tech Partners
         </span>
         
@@ -31,7 +31,7 @@ export function Partners() {
           >
             {/* Double the array for seamless looping */}
             {[...partners, ...partners].map((partner, index) => (
-              <span key={index} className="text-lg md:text-xl font-bold text-vhan-steel/40 tracking-widest uppercase">
+              <span key={index} className="text-lg md:text-xl font-bold text-ets-steel/40 tracking-widest uppercase">
                 {partner}
               </span>
             ))}

@@ -35,7 +35,7 @@ export function Hero() {
   }, [phase]);
 
   return (
-    <div className="relative w-full min-h-[100dvh] bg-vhan-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
+    <div className="relative w-full min-h-[100dvh] bg-ets-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
       
       {/* 
         PRELOADER FULLSCREEN TAKEOVER
@@ -44,7 +44,7 @@ export function Hero() {
       <AnimatePresence>
         {phase < 2 && (
           <motion.div 
-            className="fixed inset-0 z-[100] bg-vhan-bg"
+            className="fixed inset-0 z-[100] bg-ets-bg"
             exit={{ opacity: 0 }}
             transition={{ duration: 1, ease: "easeInOut" }}
           />
@@ -56,7 +56,7 @@ export function Hero() {
         Starts in the middle, then moves to become the top structural border of the Hero
       */}
       <motion.div 
-        className="fixed left-0 w-full h-px bg-vhan-steel/20 z-[101]"
+        className="fixed left-0 w-full h-px bg-ets-steel/20 z-[101]"
         initial={{ scaleX: 0, originX: 0, top: "50%" }}
         animate={
           phase === 0 ? { scaleX: 0, top: "50%" } : 
@@ -74,7 +74,7 @@ export function Hero() {
       <AnimatePresence>
         {phase < 2 && (
           <motion.div 
-            className="fixed top-[50%] -translate-y-1/2 w-1.5 h-1.5 bg-vhan-accent rounded-full z-[102] shadow-[0_0_8px_rgba(22,119,255,0.6)]"
+            className="fixed top-[50%] -translate-y-1/2 w-1.5 h-1.5 bg-ets-accent rounded-full z-[102] shadow-[0_0_8px_rgba(22,119,255,0.6)]"
             initial={{ left: "0%" }}
             animate={{ left: phase >= 1 ? "100%" : "0%" }}
             transition={{ duration: 2, ease: [0.25, 1, 0.5, 1], delay: 0.2 }}
@@ -83,7 +83,7 @@ export function Hero() {
         )}
       </AnimatePresence>
 
-      {/* Preloader Composition (VHAN Wordmark) */}
+      {/* Preloader Composition (ETS Wordmark) */}
       <AnimatePresence>
         {phase === 1 && (
           <motion.div 
@@ -102,7 +102,7 @@ export function Hero() {
             
             <div className="overflow-hidden mt-6">
               <motion.p 
-                className="text-sm md:text-base text-vhan-steel tracking-[0.3em] font-medium uppercase"
+                className="text-sm md:text-base text-ets-steel tracking-[0.3em] font-medium uppercase"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.8, delay: 1.2 }}
@@ -130,26 +130,26 @@ export function Hero() {
               
               {/* Left Column: Typography */}
               <div className="flex flex-col justify-center flex-1 py-4 lg:pr-12">
-                <span className="text-sm font-bold tracking-widest text-vhan-navy uppercase mb-6 block border-l-2 border-vhan-accent pl-4">Industrial Grade Architecture</span>
+                <span className="text-sm font-bold tracking-widest text-ets-navy uppercase mb-6 block border-l-2 border-ets-accent pl-4">Industrial Grade Architecture</span>
                 
                 <motion.h1 
-                  className="text-5xl md:text-6xl lg:text-[5rem] font-bold text-vhan-navy tracking-tighter leading-[1.05] mb-8"
+                  className="text-5xl md:text-6xl lg:text-[5rem] font-bold text-ets-navy tracking-tighter leading-[1.05] mb-8"
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 1, ease: [0.25, 1, 0.5, 1], delay: 0.4 }}
                 >
                   WE ENGINEER <br />
                   WHAT POWERS <br />
-                  <span className="text-vhan-accent">PROGRESS.</span>
+                  <span className="text-ets-accent">PROGRESS.</span>
                 </motion.h1>
 
                 <motion.p 
-                  className="text-base md:text-lg text-vhan-steel font-medium leading-relaxed max-w-xl mb-10"
+                  className="text-base md:text-lg text-ets-steel font-medium leading-relaxed max-w-xl mb-10"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.8, delay: 0.8 }}
                 >
-                  VHAN Energy designs and delivers integrated energy infrastructure across high-capacity generation, EV mobility, and intelligent energy management — engineered specifically around the operational demands of the modern Indian enterprise.
+                  ETS designs and delivers integrated energy infrastructure across high-capacity generation, EV mobility, and intelligent energy management — engineered specifically around the operational demands of the modern Indian enterprise.
                 </motion.p>
 
                 <motion.div 
@@ -158,10 +158,10 @@ export function Hero() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 1 }}
                 >
-                  <Link href="/solutions" className="px-8 py-4 bg-vhan-navy text-white text-xs md:text-sm font-bold tracking-widest hover:bg-vhan-accent transition-colors duration-300 inline-block text-center shadow-lg uppercase">
+                  <Link href="/solutions" className="px-8 py-4 bg-ets-navy text-white text-xs md:text-sm font-bold tracking-widest hover:bg-ets-accent transition-colors duration-300 inline-block text-center shadow-lg uppercase">
                     Explore Capabilities
                   </Link>
-                  <Link href="/contact" className="px-8 py-4 border-2 border-vhan-navy/10 text-vhan-navy text-xs md:text-sm font-bold tracking-widest hover:border-vhan-navy transition-colors duration-300 inline-block text-center uppercase">
+                  <Link href="/contact" className="px-8 py-4 border-2 border-ets-navy/10 text-ets-navy text-xs md:text-sm font-bold tracking-widest hover:border-ets-navy transition-colors duration-300 inline-block text-center uppercase">
                     Start a Conversation
                   </Link>
                 </motion.div>
@@ -183,7 +183,7 @@ export function Hero() {
                 />
 
                 {/* Dark structural overlay to make edges soft */}
-                <div className="absolute inset-0 bg-gradient-to-t from-vhan-navy/20 via-transparent to-transparent mix-blend-multiply" />
+                <div className="absolute inset-0 bg-gradient-to-t from-ets-navy/20 via-transparent to-transparent mix-blend-multiply" />
 
               </motion.div>
 

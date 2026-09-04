@@ -5,7 +5,7 @@ import { industriesData } from "@/lib/data/industries";
 
 export function Footer() {
   return (
-    <footer className="relative bg-vhan-navy text-white overflow-hidden pt-24 pb-8 border-t border-vhan-steel/20">
+    <footer className="relative bg-ets-navy text-white overflow-hidden pt-24 pb-8 border-t border-ets-steel/20">
       
       {/* Abstract Blueprint Watermark */}
       <div className="absolute right-0 bottom-0 w-full max-w-[800px] h-full pointer-events-none opacity-20">
@@ -35,16 +35,16 @@ export function Footer() {
           <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-white tracking-tight leading-[1.1] max-w-4xl">
             THE FUTURE OF ENERGY <br />
             ISN&apos;T ONE SOLUTION. <br />
-            <span className="text-vhan-steel">IT&apos;S HOW EVERYTHING <br /> WORKS TOGETHER.</span>
+            <span className="text-ets-steel">IT&apos;S HOW EVERYTHING <br /> WORKS TOGETHER.</span>
           </h2>
           
           <div className="flex flex-col gap-6 max-w-sm">
-            <p className="text-vhan-steel text-sm leading-relaxed">
+            <p className="text-ets-steel text-sm leading-relaxed">
               Talk to ETS about engineering smarter energy infrastructure.
             </p>
             <Link 
               href="/contact"
-              className="inline-flex justify-center items-center gap-2 bg-vhan-accent text-white px-8 py-4 rounded-[4px] text-xs font-semibold tracking-widest uppercase hover:bg-[#105ECC] transition-colors"
+              className="inline-flex justify-center items-center gap-2 bg-ets-accent text-white px-8 py-4 rounded-[4px] text-xs font-semibold tracking-widest uppercase hover:bg-[#105ECC] transition-colors"
             >
               START A CONVERSATION →
             </Link>
@@ -59,53 +59,53 @@ export function Footer() {
             <Link href="/" className="mb-4 block">
               <Image src="/logo.png" alt="ETS" width={160} height={40} className="w-auto h-10 object-contain brightness-0 invert" />
             </Link>
-            <p className="text-xs text-vhan-steel font-medium tracking-[0.2em] uppercase">
+            <p className="text-xs text-ets-steel font-medium tracking-[0.2em] uppercase">
               Energy Tech Solutions
             </p>
           </div>
 
           {/* Links Columns */}
           <div className="flex flex-col gap-4">
-            <Link href="/solutions" className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2 hover:text-vhan-accent transition-colors">Solutions</Link>
+            <Link href="/solutions" className="text-xs font-bold tracking-widest text-ets-steel uppercase mb-2 hover:text-ets-accent transition-colors">Solutions</Link>
             {solutionsData.map(solution => (
-              <Link key={solution.slug} href={`/solutions/${solution.slug}`} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{solution.title}</Link>
+              <Link key={solution.slug} href={`/solutions/${solution.slug}`} className="text-sm text-[#DCE3E8] hover:text-ets-accent transition-colors">{solution.title}</Link>
             ))}
           </div>
 
           <div className="flex flex-col gap-4">
-            <Link href="/industries" className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2 hover:text-vhan-accent transition-colors">Industries</Link>
+            <Link href="/industries" className="text-xs font-bold tracking-widest text-ets-steel uppercase mb-2 hover:text-ets-accent transition-colors">Industries</Link>
             {industriesData.map(industry => (
-              <Link key={industry.slug} href={`/industries/${industry.slug}`} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{industry.title}</Link>
+              <Link key={industry.slug} href={`/industries/${industry.slug}`} className="text-sm text-[#DCE3E8] hover:text-ets-accent transition-colors">{industry.title}</Link>
             ))}
           </div>
 
           <div className="flex flex-col gap-4">
-            <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2">Capabilities</h4>
+            <h4 className="text-xs font-bold tracking-widest text-ets-steel uppercase mb-2">Capabilities</h4>
             {[
               { label: "Engineering & Design", href: "/about" },
               { label: "System Integration", href: "/solutions/integration" },
               { label: "Energy Intelligence", href: "/solutions/intelligence" },
               { label: "Project Deployment", href: "/projects" }
             ].map(link => (
-              <Link key={link.label} href={link.href} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link.label}</Link>
+              <Link key={link.label} href={link.href} className="text-sm text-[#DCE3E8] hover:text-ets-accent transition-colors">{link.label}</Link>
             ))}
           </div>
 
           <div className="flex flex-col gap-4">
-            <h4 className="text-xs font-bold tracking-widest text-vhan-steel uppercase mb-2">Company</h4>
+            <h4 className="text-xs font-bold tracking-widest text-ets-steel uppercase mb-2">Company</h4>
             {[
               { label: "About ETS", href: "/about" },
               { label: "Our Work", href: "/projects" },
               { label: "Contact Us", href: "/contact" }
             ].map(link => (
-              <Link key={link.label} href={link.href} className="text-sm text-[#DCE3E8] hover:text-vhan-accent transition-colors">{link.label}</Link>
+              <Link key={link.label} href={link.href} className="text-sm text-[#DCE3E8] hover:text-ets-accent transition-colors">{link.label}</Link>
             ))}
           </div>
 
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-vhan-steel/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium tracking-wide text-vhan-steel">
+        <div className="border-t border-ets-steel/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium tracking-wide text-ets-steel">
           <p>© {new Date().getFullYear()} ETS Energy Tech Solutions</p>
           <div className="flex gap-8">
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>

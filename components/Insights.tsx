@@ -27,10 +27,10 @@ export function Insights() {
       <div className="max-w-[1600px] mx-auto px-6 md:px-12">
         <div className="w-full flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
           <div className="max-w-xl">
-            <span className="text-xs font-bold tracking-widest text-vhan-accent uppercase mb-4 block">Thought Leadership</span>
-            <h2 className="text-4xl md:text-5xl font-bold text-vhan-navy tracking-tight">ENGINEERING INSIGHTS.</h2>
+            <span className="text-xs font-bold tracking-widest text-ets-accent uppercase mb-4 block">Thought Leadership</span>
+            <h2 className="text-4xl md:text-5xl font-bold text-ets-navy tracking-tight">ENGINEERING INSIGHTS.</h2>
           </div>
-          <a href="#" className="text-sm font-bold tracking-widest text-vhan-navy uppercase hover:text-vhan-accent transition-colors shrink-0">
+          <a href="#" className="text-sm font-bold tracking-widest text-ets-navy uppercase hover:text-ets-accent transition-colors shrink-0">
             View All Reports →
           </a>
         </div>
@@ -38,7 +38,7 @@ export function Insights() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {articles.map((article, idx) => (
             <a href="#" key={idx} className="group flex flex-col h-full bg-white border border-[#DCE3E8]/50 rounded-sm overflow-hidden hover:shadow-xl transition-all duration-300">
-              <div className="relative w-full aspect-[16/9] overflow-hidden bg-vhan-bg">
+              <div className="relative w-full aspect-[16/9] overflow-hidden bg-ets-bg">
                 <Image 
                   src={article.image} 
                   alt={article.title} 
@@ -48,14 +48,14 @@ export function Insights() {
                 />
               </div>
               <div className="p-8 flex flex-col flex-1">
-                <span className="text-[10px] font-bold tracking-widest text-vhan-steel uppercase mb-4">{article.category}</span>
-                <h3 className="text-xl font-bold text-vhan-navy mb-4 group-hover:text-vhan-accent transition-colors line-clamp-2">
+                <span className="text-[10px] font-bold tracking-widest text-ets-steel uppercase mb-4">{article.category}</span>
+                <h3 className="text-xl font-bold text-ets-navy mb-4 group-hover:text-ets-accent transition-colors line-clamp-2">
                   {article.title}
                 </h3>
-                <p className="text-sm text-vhan-steel font-medium leading-relaxed line-clamp-3 mb-6 flex-1">
+                <p className="text-sm text-ets-steel font-medium leading-relaxed line-clamp-3 mb-6 flex-1">
                   {article.desc}
                 </p>
-                <div className="mt-auto flex items-center text-xs font-bold tracking-widest text-vhan-navy uppercase group-hover:text-vhan-accent transition-colors">
+                <div className="mt-auto flex items-center text-xs font-bold tracking-widest text-ets-navy uppercase group-hover:text-ets-accent transition-colors">
                   Read Report <span className="ml-2 text-base">→</span>
                 </div>
               </div>
