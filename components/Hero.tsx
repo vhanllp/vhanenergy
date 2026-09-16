@@ -23,7 +23,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.25, 1, 0.5, 1] }}
           >
-            <span className="eyebrow mb-5 border-l-2 border-ets-accent pl-4">Energy infrastructure / 01</span>
+            <div className="mb-5 h-1 w-12 bg-ets-accent" aria-hidden="true" />
             <h1 className="display-heading max-w-3xl text-[clamp(2.65rem,6vw,4.75rem)] font-semibold leading-[0.98] text-ets-navy">
               ENERGY SYSTEMS FOR A WORLD THAT CANNOT <span className="text-ets-accent">SLOW DOWN.</span>
             </h1>

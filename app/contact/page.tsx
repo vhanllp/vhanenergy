@@ -105,7 +105,7 @@ export default function ContactPage() {
                 <textarea className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium resize-none h-24" placeholder="Briefly describe your operational needs or attach RFP link..." />
               </div>
 
-              <button type="button" className="w-full bg-ets-navy text-white font-bold tracking-widest uppercase py-5 mt-4 hover:bg-ets-accent transition-colors rounded-sm text-sm shadow-md shadow-ets-navy/20">
+              <button type="button" className="w-full bg-ets-navy text-white font-bold tracking-[0.14em] uppercase py-4 mt-4 hover:bg-ets-accent transition-colors text-sm">
                 Submit Enterprise Inquiry →
               </button>
               

@@ -36,7 +36,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
               {data.subtitle}
             </p>
           </div>
-          <div className="flex-1 relative w-full aspect-video md:aspect-square lg:aspect-[4/3] rounded-sm overflow-hidden border border-ets-steel/20 shadow-2xl">
+          <div className="image-frame flex-1 relative w-full aspect-video md:aspect-square lg:aspect-[4/3] border-ets-steel/20">
             <Image 
               src={data.image}
               alt={data.title} 
@@ -95,7 +95,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {data.features?.map((feature, i) => (
-              <div key={i} className="p-8 md:p-10 border border-ets-steel/30 bg-[#0B1F33] hover:border-ets-accent transition-colors flex flex-col justify-between rounded-sm">
+              <div key={i} className="p-8 md:p-10 border border-ets-steel/30 bg-[#0B1F33] hover:border-ets-accent transition-colors flex flex-col justify-between">
                 <div>
                   <h4 className="text-xl font-bold mb-4 tracking-tight">{feature.title}</h4>
                   <p className="text-sm text-[#DCE3E8] leading-relaxed font-medium">
@@ -111,7 +111,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
       {/* 5. Specific Case Study (NEW) */}
       <section className="site-section bg-white section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
-          <div className="w-full relative aspect-square md:aspect-[21/9] rounded-sm overflow-hidden group shadow-2xl border border-[#DCE3E8]/50">
+          <div className="image-frame w-full relative aspect-square md:aspect-[21/9] group border-[#DCE3E8]/50">
             <Image 
               src={data.caseStudy?.image || data.image} 
               alt="Case Study" 

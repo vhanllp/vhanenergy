@@ -31,7 +31,7 @@ export default function AboutPage() {
             </motion.div>
 
             <motion.div 
-              className="relative aspect-square md:aspect-[4/3] lg:aspect-auto lg:h-[600px] rounded-sm overflow-hidden shadow-[0_20px_50px_rgba(8,20,33,0.1)] border border-[#DCE3E8]"
+              className="image-frame relative aspect-square md:aspect-[4/3] lg:aspect-auto lg:h-[600px]"
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1.2, delay: 0.2, ease: "easeOut" }}
@@ -122,7 +122,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-8 flex flex-col gap-12">
               <motion.div 
-                className="bg-ets-bg p-12 border-l-4 border-ets-accent rounded-r-sm shadow-sm"
+                className="bg-ets-bg p-10 md:p-12 border-l-4 border-ets-accent"
                 initial={{ opacity: 0, x: 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
@@ -135,7 +135,7 @@ export default function AboutPage() {
               </motion.div>
 
               <motion.div 
-                className="bg-ets-bg p-12 border-l-4 border-ets-accent rounded-r-sm shadow-sm"
+                className="bg-ets-bg p-10 md:p-12 border-l-4 border-ets-accent"
                 initial={{ opacity: 0, x: 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
@@ -148,7 +148,7 @@ export default function AboutPage() {
               </motion.div>
 
               <motion.div 
-                className="bg-ets-bg p-12 border-l-4 border-ets-accent rounded-r-sm shadow-sm"
+                className="bg-ets-bg p-10 md:p-12 border-l-4 border-ets-accent"
                 initial={{ opacity: 0, x: 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
@@ -231,7 +231,7 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-bold text-ets-navy">Reliability</h3>
               </div>
               <p className="text-lg text-ets-steel font-medium leading-relaxed">
-                Our systems are engineered for maximum uptime, supporting the most demanding mission-critical operations globally. We don't compromise on component quality.
+                Our systems are engineered for maximum uptime, supporting the most demanding mission-critical operations globally. We don&apos;t compromise on component quality.
               </p>
             </motion.div>
 
@@ -247,7 +247,7 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-bold text-ets-navy">Operational Scale</h3>
               </div>
               <p className="text-lg text-ets-steel font-medium leading-relaxed">
-                We leverage VHAN Enterprises' massive supply chain and capacity to deploy wide-scale infrastructure projects rapidly, without sacrificing engineering precision.
+                We leverage VHAN Enterprises&apos; massive supply chain and capacity to deploy wide-scale infrastructure projects rapidly, without sacrificing engineering precision.
               </p>
             </motion.div>
 
@@ -296,7 +296,7 @@ export default function AboutPage() {
                 ].map((stat, i) => (
                   <motion.div 
                     key={stat.label}
-                    className="bg-ets-bg border border-[#DCE3E8] p-8 rounded-sm hover:border-ets-accent transition-colors duration-300 shadow-sm"
+                    className="surface-card bg-ets-bg p-8 hover:border-ets-accent transition-colors duration-300"
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}

@@ -38,7 +38,10 @@ const PANELS = [
 
 export function Solutions() {
   const containerRef = useRef<HTMLDivElement>(null);
+  const viewportRef = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
   const [isMobile, setIsMobile] = useState(false);
+  const [trackDistance, setTrackDistance] = useState(0);
 
   useEffect(() => {
     const checkMobile = () => setIsMobile(window.innerWidth < 1024);
@@ -46,6 +49,17 @@ export function Solutions() {
     window.addEventListener("resize", checkMobile);
     return () => window.removeEventListener("resize", checkMobile);
   }, []);
+
+  useEffect(() => {
+    const measureTrack = () => {
+      if (!viewportRef.current || !trackRef.current) return;
+      setTrackDistance(Math.max(0, trackRef.current.scrollWidth - viewportRef.current.clientWidth));
+    };
+
+    measureTrack();
+    window.addEventListener("resize", measureTrack);
+    return () => window.removeEventListener("resize", measureTrack);
+  }, [isMobile]);
 
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -58,8 +72,7 @@ export function Solutions() {
     restDelta: 0.001
   });
 
-  // Track translates from 0% to -75% since we have 4 panels and want to stop at the 4th.
-  const x = useTransform(smoothProgress, [0, 1], ["0%", "-75%"]);
+  const x = useTransform(smoothProgress, [0, 1], [0, -trackDistance]);
   
   const [activeIndex, setActiveIndex] = useState(0);
   
@@ -77,7 +90,7 @@ export function Solutions() {
     return (
       <section className="site-section bg-ets-bg px-6 relative z-40">
         <div className="mb-4">
-          <h2 className="text-4xl font-bold text-ets-navy tracking-tight leading-[1.1] mb-6">
+          <h2 className="section-heading mb-6 text-ets-navy">
             BUILT AROUND<br/>HOW ENERGY<br/>IS USED.
           </h2>
           <p className="text-sm text-ets-navy leading-relaxed max-w-sm">
@@ -85,9 +98,10 @@ export function Solutions() {
           </p>
         </div>
 
-        {PANELS.map((panel) => (
+        <div className="flex flex-col gap-12">
+          {PANELS.map((panel) => (
           <div key={panel.id} className="flex flex-col gap-6">
-            <div className="relative w-full aspect-square rounded-sm overflow-hidden bg-[#DCE3E8]">
+            <div className="image-frame relative w-full aspect-square">
               <Image 
                 src={panel.image} 
                 alt={panel.title} 
@@ -118,7 +132,8 @@ export function Solutions() {
               )}
             </div>
           </div>
-        ))}
+          ))}
+        </div>
       </section>
     );
   }
@@ -141,9 +156,10 @@ export function Solutions() {
         </div>
 
         {/* RIGHT COLUMN (65%) */}
-        <div className="w-[65%] h-full relative overflow-hidden bg-ets-bg">
+        <div ref={viewportRef} className="w-[65%] h-full relative overflow-hidden bg-ets-bg">
           <motion.div 
-            className="flex h-full py-12 pl-12 w-max"
+            ref={trackRef}
+            className="flex h-full gap-8 py-12 pl-12 pr-12 w-max"
             style={{ x }}
           >
             {PANELS.map((panel, index) => {
@@ -151,14 +167,14 @@ export function Solutions() {
               return (
                 <div 
                   key={panel.id} 
-                  className="relative h-full flex flex-col shrink-0 mr-12 transition-opacity duration-700"
+                  className="relative h-full flex flex-col shrink-0 transition-opacity duration-700"
                   style={{ 
-                    width: "48vw", // Takes up about 75% of the 65vw right column
+                    width: "clamp(320px, 48vw, 680px)",
                     opacity: isActive ? 1 : 0.4
                   }}
                 >
                   {/* Image Container */}
-                  <div className="relative flex-1 w-full rounded-sm overflow-hidden bg-[#DCE3E8] mb-8 shadow-xl">
+                  <div className="image-frame relative flex-1 w-full mb-8">
                     <motion.div 
                       className="absolute inset-0 w-full h-full origin-center"
                       initial={{ scale: 1.05 }}
