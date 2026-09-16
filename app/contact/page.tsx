@@ -2,10 +2,10 @@ import Image from "next/image";
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-ets-bg pt-32 md:pt-40 text-ets-navy flex flex-col justify-center">
-      <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full pb-12 md:pb-24">
+    <main className="site-section min-h-screen bg-ets-bg text-ets-navy flex flex-col justify-center">
+      <div className="section-shell w-full">
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           
           {/* Left Side: Info & Image */}
           <div className="flex flex-col gap-12">
@@ -20,7 +20,7 @@ export default function ContactPage() {
             </div>
             
             {/* Architectural Image */}
-            <div className="relative w-full aspect-video md:aspect-[4/3] lg:aspect-[16/10] rounded-sm overflow-hidden shadow-lg border border-[#DCE3E8]/50">
+            <div className="image-frame relative w-full aspect-video md:aspect-[4/3] lg:aspect-[16/10]">
               <Image 
                 src="/indian_corporate_boardroom.jpg" 
                 alt="ETS Enterprises Office" 
@@ -52,7 +52,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right Side: Form */}
-          <div className="bg-white p-8 md:p-16 rounded-sm shadow-xl border border-[#DCE3E8]/50 lg:sticky lg:top-32">
+          <div className="surface-card bg-white p-8 md:p-12 lg:sticky lg:top-28">
             <h3 className="text-3xl font-bold text-ets-navy mb-8 tracking-tight">Send an Inquiry</h3>
             
             <form className="w-full flex flex-col gap-8">

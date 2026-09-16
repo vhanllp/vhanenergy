@@ -4,7 +4,7 @@ export default function TermsPage() {
   return (
     <main className="min-h-screen bg-ets-bg text-ets-navy">
       {/* Hero Section */}
-      <section className="relative w-full h-[40vh] min-h-[400px] flex items-end pb-16 border-b border-[#DCE3E8]">
+      <section className="page-hero relative w-full flex items-end border-b border-ets-line">
         <div className="absolute inset-0 bg-white z-0">
           <Image 
             src="/indian_corporate_boardroom.jpg" 
@@ -24,8 +24,8 @@ export default function TermsPage() {
       </section>
 
       {/* Content Section */}
-      <div className="py-24">
-        <div className="max-w-[800px] mx-auto px-6 md:px-12 bg-white p-12 md:p-16 shadow-lg border border-[#DCE3E8]/50 rounded-sm">
+      <div className="site-section">
+        <div className="surface-card max-w-[800px] mx-auto px-6 md:px-12 py-10 md:py-14">
           <p className="text-sm text-ets-steel font-bold tracking-widest uppercase mb-12">Last Updated: August 2026</p>
         
         <div className="space-y-8 text-ets-steel font-medium leading-relaxed">

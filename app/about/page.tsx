@@ -8,7 +8,7 @@ export default function AboutPage() {
     <main className="min-h-screen bg-ets-bg text-ets-navy overflow-hidden">
       
       {/* SECTION 1: Dynamic Hero (Light Mode, Corporate & Techy) */}
-      <section className="relative w-full min-h-[70vh] flex flex-col justify-center pt-32 pb-24 border-b border-[#DCE3E8] bg-white">
+      <section className="page-hero relative w-full flex flex-col justify-center border-b border-ets-line bg-white">
         {/* Subtle grid background to look techy but clean */}
         <div className="absolute inset-0 opacity-[0.2] pointer-events-none" style={{ backgroundImage: "linear-gradient(#DCE3E8 1px, transparent 1px), linear-gradient(90deg, #DCE3E8 1px, transparent 1px)", backgroundSize: "40px 40px" }} />
         
@@ -51,7 +51,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 2: Corporate Identity (Dedicated, Light Mode) */}
-      <section className="py-24 md:py-32 bg-ets-bg border-b border-[#DCE3E8]">
+      <section className="site-section bg-ets-bg section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           
           <motion.div 
@@ -67,7 +67,7 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <motion.div 
-              className="bg-white p-10 border border-[#DCE3E8] rounded-sm shadow-sm flex flex-col justify-center items-center text-center"
+              className="surface-card p-8 md:p-10 flex flex-col justify-center items-center text-center"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -78,7 +78,7 @@ export default function AboutPage() {
             </motion.div>
 
             <motion.div 
-              className="bg-white p-10 border border-[#DCE3E8] rounded-sm shadow-sm flex flex-col justify-center items-center text-center"
+              className="surface-card p-8 md:p-10 flex flex-col justify-center items-center text-center"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -89,7 +89,7 @@ export default function AboutPage() {
             </motion.div>
 
             <motion.div 
-              className="bg-white p-10 border border-[#DCE3E8] rounded-sm shadow-sm flex flex-col justify-center items-center text-center"
+              className="surface-card p-8 md:p-10 flex flex-col justify-center items-center text-center"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -107,7 +107,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 3: Vision & Mission (Dedicated, Light Mode) */}
-      <section className="py-24 md:py-32 bg-white border-b border-[#DCE3E8]">
+      <section className="site-section bg-white section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
@@ -167,7 +167,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 4: Bento Box Competencies (Light Mode, Corporate) */}
-      <section className="py-24 md:py-32 bg-ets-bg border-b border-[#DCE3E8]">
+      <section className="site-section bg-ets-bg section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           
           <motion.div 
@@ -185,7 +185,7 @@ export default function AboutPage() {
           </motion.div>
 
           {/* Text-driven Competencies Layout */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-24">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16">
             
             <motion.div 
               className="flex flex-col border-t border-[#DCE3E8] pt-8"
@@ -256,7 +256,7 @@ export default function AboutPage() {
       </section>
 
       {/* SECTION 5: Data-Dashboard Pedigree (Light Mode) */}
-      <section className="py-24 md:py-32 bg-white relative overflow-hidden">
+      <section className="site-section bg-white relative overflow-hidden section-transition">
         
         <div className="relative z-10 max-w-[1600px] mx-auto px-6 md:px-12 w-full">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-8">

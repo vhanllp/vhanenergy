@@ -8,7 +8,7 @@ export default function SolutionsPage() {
   return (
     <main className="min-h-screen bg-ets-bg text-ets-navy">
       {/* Hero Section */}
-      <section className="relative w-full h-[60vh] min-h-[500px] flex items-end pb-24 border-b border-[#DCE3E8]">
+      <section className="page-hero relative w-full flex items-end border-b border-ets-line">
         <div className="absolute inset-0 bg-white z-0">
           <Image 
             src="/indian_smart_city_infrastructure.jpg" 
@@ -32,19 +32,19 @@ export default function SolutionsPage() {
       </section>
 
       {/* Content Section */}
-      <section className="py-24 md:py-32 bg-ets-bg">
-        <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col gap-24">
+      <section className="site-section bg-ets-bg section-transition">
+        <div className="section-shell content-stack">
           {solutionsData.map((solution, index) => (
             <motion.div
               key={solution.slug}
-              className={`flex flex-col ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}
+              className={`flex flex-col ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-center gap-10 lg:gap-16`}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7, ease: [0.25, 1, 0.5, 1] }}
             >
               
-              <Link href={`/solutions/${solution.slug}`} className="flex-1 relative w-full aspect-[16/10] md:aspect-[21/9] lg:aspect-[16/10] overflow-hidden rounded-sm group shadow-xl border border-[#DCE3E8]/50 block hover:shadow-2xl transition-shadow duration-500">
+              <Link href={`/solutions/${solution.slug}`} className="image-frame group flex-1 relative w-full aspect-[16/10] md:aspect-[21/9] lg:aspect-[16/10] block">
                 <Image src={solution.image} alt={solution.title} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" unoptimized />
                 <div className="absolute inset-0 bg-ets-navy/20 mix-blend-multiply group-hover:bg-transparent transition-colors duration-500" />
                 {/* Top accent bar */}

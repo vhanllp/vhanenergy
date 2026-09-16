@@ -49,11 +49,11 @@ export default function ProjectsPage() {
       </section>
 
       {/* Grid */}
-      <section className="py-24 md:py-32">
-        <div className="max-w-[1600px] mx-auto px-6 md:px-12">
+      <section className="site-section section-transition">
+        <div className="section-shell">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16">
             {projects.map((project) => (
-              <div key={project.id} className="group flex flex-col bg-white border border-ets-line overflow-hidden hover:border-ets-accent/50 transition-colors">
+              <div key={project.id} className="surface-card group flex flex-col overflow-hidden hover:border-ets-accent/50 transition-colors">
                 <div className="relative w-full aspect-[16/10] overflow-hidden">
                   <Image src={project.image} alt={project.title} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" unoptimized />
                   <div className="absolute inset-0 bg-gradient-to-t from-ets-navy/90 via-ets-navy/20 to-transparent" />

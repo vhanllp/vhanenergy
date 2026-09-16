@@ -49,7 +49,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* 2. The Challenge (High Impact) */}
-      <section className="bg-white py-24 md:py-32 border-b border-[#DCE3E8]">
+      <section className="site-section bg-white section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           <div className="max-w-5xl">
             <span className="text-sm font-bold tracking-widest text-ets-steel uppercase mb-6 block">The Operational Challenge</span>
@@ -61,7 +61,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* 3. The Solution & Capabilities Grid */}
-      <section className="py-24 md:py-32 bg-ets-bg border-b border-[#DCE3E8]">
+      <section className="site-section bg-ets-bg section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           
           <div className="mb-20 max-w-4xl">
@@ -87,7 +87,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* 4. Technical Architecture (NEW) */}
-      <section className="bg-ets-navy text-white py-24 md:py-32 border-b border-ets-steel/20">
+      <section className="site-section bg-ets-navy text-white section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           <div className="max-w-xl mb-16">
             <span className="text-xs font-bold tracking-widest text-ets-accent uppercase mb-4 block">Engineered Features</span>
@@ -109,7 +109,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
       </section>
 
       {/* 5. Specific Case Study (NEW) */}
-      <section className="bg-white py-24 md:py-32">
+      <section className="site-section bg-white section-transition">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           <div className="w-full relative aspect-square md:aspect-[21/9] rounded-sm overflow-hidden group shadow-2xl border border-[#DCE3E8]/50">
             <Image 

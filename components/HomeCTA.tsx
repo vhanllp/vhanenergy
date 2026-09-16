@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function HomeCTA() {
   return (
-    <section className="py-24 md:py-32 bg-ets-navy text-white text-center">
+    <section className="site-section bg-ets-navy text-white text-center section-transition">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col items-center">
         <h2 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight max-w-2xl mb-8">
           READY TO ENGINEER YOUR NEXT INFRASTRUCTURE PROJECT?
