@@ -12,36 +12,36 @@ const proofPoints = [
 
 export function Hero() {
   return (
-      <section className="relative overflow-hidden bg-ets-bg pt-28 md:pt-36">
-        <div className="technical-grid absolute inset-0 opacity-60" />
-        <div className="absolute inset-y-0 right-0 hidden w-[38%] bg-ets-panel/60 lg:block" />
+      <section className="relative flex min-h-[100svh] flex-col overflow-hidden bg-ets-bg pt-24 md:pt-28 lg:pt-24">
+        <div className="technical-grid pointer-events-none absolute inset-0 opacity-60" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[38%] bg-ets-panel/60 lg:block" />
 
-        <div className="relative z-10 mx-auto grid min-h-[calc(100dvh-2rem)] max-w-[1600px] grid-cols-1 gap-12 px-6 pb-8 md:px-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 lg:pb-12">
+        <div className="relative z-10 mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 gap-8 px-6 pb-8 md:px-12 lg:min-h-0 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14 lg:pb-7">
           <motion.div
-            className="flex flex-col justify-center py-10 lg:py-20"
+            className="flex flex-col justify-center py-8 lg:min-h-0 lg:py-8"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.25, 1, 0.5, 1] }}
           >
-            <span className="eyebrow mb-7 border-l-2 border-ets-accent pl-4">Energy infrastructure / 01</span>
-            <h1 className="display-heading max-w-3xl text-5xl font-semibold leading-[0.98] text-ets-navy md:text-7xl lg:text-[5.8rem]">
+            <span className="eyebrow mb-5 border-l-2 border-ets-accent pl-4">Energy infrastructure / 01</span>
+            <h1 className="display-heading max-w-3xl text-[clamp(2.65rem,6vw,4.75rem)] font-semibold leading-[0.98] text-ets-navy">
               ENERGY SYSTEMS FOR A WORLD THAT CANNOT <span className="text-ets-accent">SLOW DOWN.</span>
             </h1>
-            <p className="mt-8 max-w-xl text-base font-medium leading-relaxed text-ets-steel md:text-lg">
+            <p className="mt-6 max-w-xl text-sm font-medium leading-relaxed text-ets-steel md:text-base">
               ETS designs and deploys integrated generation, mobility, storage, and intelligence systems around the operational demands of modern enterprise.
             </p>
-            <div className="mt-10 flex flex-wrap gap-3">
-              <Link href="/solutions" className="shimmer inline-flex items-center bg-ets-navy px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-ets-accent">
+            <div className="mt-7 flex flex-wrap gap-3">
+            <Link href="/solutions" className="shimmer inline-flex items-center bg-ets-navy px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-ets-accent">
                 Explore capabilities <span className="ml-3 text-base">-&gt;</span>
               </Link>
-              <Link href="/projects" className="inline-flex items-center border border-ets-navy/20 px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-ets-navy transition-colors hover:border-ets-navy">
+              <Link href="/projects" className="inline-flex items-center border border-ets-navy/20 px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-ets-navy transition-colors hover:border-ets-navy">
                 View deployments
               </Link>
             </div>
           </motion.div>
 
           <motion.div
-            className="relative min-h-[420px] overflow-hidden border border-ets-navy/10 bg-ets-navy lg:min-h-0"
+            className="image-frame relative min-h-[330px] aspect-[4/3] bg-ets-navy lg:h-full lg:min-h-0 lg:aspect-auto"
             initial={{ opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
@@ -62,8 +62,8 @@ export function Hero() {
         <div className="relative z-10 border-y border-ets-line bg-white/80">
           <div className="mx-auto grid max-w-[1600px] grid-cols-1 divide-y divide-ets-line px-6 md:grid-cols-3 md:divide-x md:divide-y-0 md:px-12">
             {proofPoints.map((point) => (
-              <div key={point.label} className="flex items-baseline gap-3 py-5 md:px-8 md:first:pl-0">
-                <span className="font-mono text-3xl font-medium tracking-[-0.06em] text-ets-navy">{point.value}</span>
+              <div key={point.label} className="flex items-baseline gap-3 py-4 md:px-7 md:first:pl-0">
+                <span className="font-mono text-2xl font-medium tracking-[-0.06em] text-ets-navy">{point.value}</span>
                 <span className="font-mono text-sm font-medium text-ets-accent">{point.unit}</span>
                 <span className="ml-auto text-right text-[10px] font-semibold uppercase tracking-[0.14em] text-ets-steel">{point.label}</span>
               </div>

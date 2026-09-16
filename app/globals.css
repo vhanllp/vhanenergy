@@ -129,6 +129,40 @@
   .display-heading {
     letter-spacing: -0.055em;
   }
+
+  .site-section {
+    position: relative;
+    padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  }
+
+  .section-shell {
+    width: min(100% - 3rem, 1600px);
+    margin-inline: auto;
+  }
+
+  .section-heading {
+    max-width: 52rem;
+    font-size: clamp(2.25rem, 5vw, 4.75rem);
+    font-weight: 600;
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+  }
+
+  .surface-card {
+    border: 1px solid var(--color-ets-line);
+    background: #fff;
+  }
+
+  .image-frame {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--color-ets-navy) 14%, transparent);
+    background: var(--color-ets-panel);
+  }
+
+  .section-transition {
+    border-top: 1px solid var(--color-ets-line);
+  }
 }
 
 @keyframes fadeUp {
