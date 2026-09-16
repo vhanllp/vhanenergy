@@ -1,198 +1,75 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 
+const proofPoints = [
+  { value: "2.4", unit: "GW", label: "clean energy generated" },
+  { value: "850+", unit: "", label: "facilities powered" },
+  { value: "99.99", unit: "%", label: "uptime engineered" },
+];
+
 export function Hero() {
-  const [phase, setPhase] = useState<0 | 1 | 2>(0);
-
-  useEffect(() => {
-    // Phase 0: White screen for a split second, then line appears.
-    const t1 = setTimeout(() => setPhase(1), 500);
-    
-    // Phase 1: Preloader finishes, line extends, transition to Hero (Phase 2)
-    const t2 = setTimeout(() => setPhase(2), 3200);
-
-    return () => {
-      clearTimeout(t1);
-      clearTimeout(t2);
-    };
-  }, []);
-
-  useEffect(() => {
-    // Lock scrolling while preloader is active
-    if (phase < 2) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
-    
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [phase]);
-
   return (
-    <div className="relative w-full h-[100dvh] min-h-[700px] bg-ets-bg flex flex-col pt-8 md:pt-16 pb-6 overflow-hidden">
-      
-      {/* 
-        PRELOADER FULLSCREEN TAKEOVER
-        This completely obscures the Navbar and Footer during Phase 0 & 1
-      */}
-      <AnimatePresence>
-        {phase < 2 && (
-          <motion.div 
-            className="fixed inset-0 z-[100] bg-ets-bg"
-            exit={{ opacity: 0 }}
-            transition={{ duration: 1, ease: "easeInOut" }}
-          />
-        )}
-      </AnimatePresence>
-      
-      {/* 
-        PRELOADER HORIZONTAL LINE 
-        Starts in the middle, then moves to become the top structural border of the Hero
-      */}
-      <motion.div 
-        className="fixed left-0 w-full h-px bg-ets-steel/20 z-[101]"
-        initial={{ scaleX: 0, originX: 0, top: "50%" }}
-        animate={
-          phase === 0 ? { scaleX: 0, top: "50%" } : 
-          phase === 1 ? { scaleX: 1, top: "50%" } : 
-          { scaleX: 1, top: "6rem", opacity: 0 } // Fades out as the actual border of the hero takes over
-        }
-        transition={{ 
-          scaleX: { duration: 1.5, ease: [0.25, 1, 0.5, 1] },
-          top: { duration: 1.2, ease: [0.25, 1, 0.5, 1], delay: 0.2 },
-          opacity: { duration: 0.5, delay: 1.2 }
-        }}
-      />
+      <section className="relative overflow-hidden bg-ets-bg pt-28 md:pt-36">
+        <div className="technical-grid absolute inset-0 opacity-60" />
+        <div className="absolute inset-y-0 right-0 hidden w-[38%] bg-ets-panel/60 lg:block" />
 
-      {/* The Traveling Electric Point (Preloader Only) */}
-      <AnimatePresence>
-        {phase < 2 && (
-          <motion.div 
-            className="fixed top-[50%] -translate-y-1/2 w-1.5 h-1.5 bg-ets-accent rounded-full z-[102] shadow-[0_0_8px_rgba(22,119,255,0.6)]"
-            initial={{ left: "0%" }}
-            animate={{ left: phase >= 1 ? "100%" : "0%" }}
-            transition={{ duration: 2, ease: [0.25, 1, 0.5, 1], delay: 0.2 }}
-            exit={{ opacity: 0 }}
-          />
-        )}
-      </AnimatePresence>
-
-      {/* Preloader Composition (ETS Wordmark) */}
-      <AnimatePresence>
-        {phase === 1 && (
-          <motion.div 
-            className="fixed inset-0 flex flex-col items-center justify-center z-[101] pointer-events-none mt-[-5%]"
-            exit={{ opacity: 0, y: -20, transition: { duration: 0.8, ease: "easeOut" } }}
+        <div className="relative z-10 mx-auto grid min-h-[calc(100dvh-2rem)] max-w-[1600px] grid-cols-1 gap-12 px-6 pb-8 md:px-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 lg:pb-12">
+          <motion.div
+            className="flex flex-col justify-center py-10 lg:py-20"
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: [0.25, 1, 0.5, 1] }}
           >
-            <div className="overflow-hidden pb-4">
-              <motion.div 
-                initial={{ y: "100%" }}
-                animate={{ y: "0%" }}
-                transition={{ duration: 1, ease: [0.25, 1, 0.5, 1], delay: 0.7 }}
-              >
-                <Image src="/logo.png" alt="ETS" width={400} height={120} className="w-auto h-20 md:h-32 object-contain" priority />
-              </motion.div>
-            </div>
-            
-            <div className="overflow-hidden mt-6">
-              <motion.p 
-                className="text-sm md:text-base text-ets-steel tracking-[0.3em] font-medium uppercase"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.8, delay: 1.2 }}
-              >
-                Energy Tech Solutions
-              </motion.p>
+            <span className="eyebrow mb-7 border-l-2 border-ets-accent pl-4">Energy infrastructure / 01</span>
+            <h1 className="display-heading max-w-3xl text-5xl font-semibold leading-[0.98] text-ets-navy md:text-7xl lg:text-[5.8rem]">
+              ENERGY SYSTEMS FOR A WORLD THAT CANNOT <span className="text-ets-accent">SLOW DOWN.</span>
+            </h1>
+            <p className="mt-8 max-w-xl text-base font-medium leading-relaxed text-ets-steel md:text-lg">
+              ETS designs and deploys integrated generation, mobility, storage, and intelligence systems around the operational demands of modern enterprise.
+            </p>
+            <div className="mt-10 flex flex-wrap gap-3">
+              <Link href="/solutions" className="shimmer inline-flex items-center bg-ets-navy px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-ets-accent">
+                Explore capabilities <span className="ml-3 text-base">-&gt;</span>
+              </Link>
+              <Link href="/projects" className="inline-flex items-center border border-ets-navy/20 px-7 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-ets-navy transition-colors hover:border-ets-navy">
+                View deployments
+              </Link>
             </div>
           </motion.div>
-        )}
-      </AnimatePresence>
 
-      {/* 
-        HERO COMPOSITION (Phase 2) 
-      */}
-      <AnimatePresence>
-        {phase === 2 && (
-          <motion.div 
-            className="relative z-10 w-full max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col flex-1 min-h-0 mt-8"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.2 }}
+          <motion.div
+            className="relative min-h-[420px] overflow-hidden border border-ets-navy/10 bg-ets-navy lg:min-h-0"
+            initial={{ opacity: 0, scale: 0.98 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
           >
-            
-            <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 flex-1 min-h-0">
-              
-              {/* Left Column: Typography */}
-              <div className="flex flex-col justify-center flex-1 py-4 lg:pr-12">
-                <span className="text-sm font-bold tracking-widest text-ets-navy uppercase mb-6 block border-l-2 border-ets-accent pl-4">Industrial Grade Architecture</span>
-                
-                <motion.h1 
-                  className="text-5xl md:text-6xl lg:text-[5rem] font-bold text-ets-navy tracking-tighter leading-[1.05] mb-8"
-                  initial={{ opacity: 0, y: 30 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 1, ease: [0.25, 1, 0.5, 1], delay: 0.4 }}
-                >
-                  WE ENGINEER <br />
-                  WHAT POWERS <br />
-                  <span className="text-ets-accent">PROGRESS.</span>
-                </motion.h1>
+            <Image src="/hero_indian_infra.jpg" alt="Industrial energy infrastructure" fill priority sizes="(max-width: 1024px) 100vw, 55vw" className="object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-ets-navy/85 via-ets-navy/10 to-transparent" />
+            <div className="absolute left-6 top-6 flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.18em] text-white/70 md:left-8 md:top-8">
+              <span className="h-2 w-2 rounded-full bg-ets-signal" />
+              System status / operational
+            </div>
+            <div className="absolute bottom-7 left-6 right-6 border-t border-white/25 pt-5 md:bottom-9 md:left-8 md:right-8">
+              <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/60">Integrated energy architecture</p>
+              <p className="mt-2 max-w-md text-xl font-medium leading-tight text-white md:text-2xl">Generation, storage, mobility, and intelligence in one operating system.</p>
+            </div>
+          </motion.div>
+        </div>
 
-                <motion.p 
-                  className="text-base md:text-lg text-ets-steel font-medium leading-relaxed max-w-xl mb-10"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ duration: 0.8, delay: 0.8 }}
-                >
-                  ETS designs and delivers integrated energy infrastructure across high-capacity generation, EV mobility, and intelligent energy management — engineered specifically around the operational demands of the modern Indian enterprise.
-                </motion.p>
-
-                <motion.div 
-                  className="flex flex-wrap gap-4"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.8, delay: 1 }}
-                >
-                  <Link href="/solutions" className="px-8 py-4 bg-ets-navy text-white text-xs md:text-sm font-bold tracking-widest hover:bg-ets-accent transition-colors duration-300 inline-block text-center shadow-lg uppercase">
-                    Explore Capabilities
-                  </Link>
-                  <Link href="/contact" className="px-8 py-4 border-2 border-ets-navy/10 text-ets-navy text-xs md:text-sm font-bold tracking-widest hover:border-ets-navy transition-colors duration-300 inline-block text-center uppercase">
-                    Start a Conversation
-                  </Link>
-                </motion.div>
+        <div className="relative z-10 border-y border-ets-line bg-white/80">
+          <div className="mx-auto grid max-w-[1600px] grid-cols-1 divide-y divide-ets-line px-6 md:grid-cols-3 md:divide-x md:divide-y-0 md:px-12">
+            {proofPoints.map((point) => (
+              <div key={point.label} className="flex items-baseline gap-3 py-5 md:px-8 md:first:pl-0">
+                <span className="font-mono text-3xl font-medium tracking-[-0.06em] text-ets-navy">{point.value}</span>
+                <span className="font-mono text-sm font-medium text-ets-accent">{point.unit}</span>
+                <span className="ml-auto text-right text-[10px] font-semibold uppercase tracking-[0.14em] text-ets-steel">{point.label}</span>
               </div>
-
-              {/* Right Column: Cinematic Visual */}
-              <motion.div 
-                className="relative w-full h-[45vh] lg:h-auto lg:flex-1 rounded-sm overflow-hidden mt-4 lg:mt-0"
-                style={{ minHeight: 0 }}
-                initial={{ opacity: 0, scale: 0.98 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 1.5, ease: "easeOut", delay: 0.6 }}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img 
-                  src="/hero_indian_infra.jpg" 
-                  alt="Industrial Energy Infrastructure" 
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
-
-                {/* Dark structural overlay to make edges soft */}
-                <div className="absolute inset-0 bg-gradient-to-t from-ets-navy/20 via-transparent to-transparent mix-blend-multiply" />
-
-              </motion.div>
-
-            </div>
-
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-    </div>
-  );
-}
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }

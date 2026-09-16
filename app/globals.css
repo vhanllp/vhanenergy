@@ -1,12 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ets-bg: #FCFDFD;
-  --color-ets-navy: #081421;
-  --color-ets-steel: #334C66;
-  --color-ets-accent: #0F5BE8;
+  --color-ets-bg: #F4F7F7;
+  --color-ets-navy: #07151D;
+  --color-ets-steel: #49616A;
+  --color-ets-accent: #126BFF;
+  --color-ets-line: #D7E1E3;
+  --color-ets-panel: #E9F0F0;
+  --color-ets-signal: #B9D83A;
   
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-dm-mono), ui-monospace, monospace;
 }
 
 @layer base {
@@ -20,6 +24,19 @@
   body {
     background-color: var(--color-ets-bg);
     color: var(--color-ets-navy);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ets-accent);
+    outline-offset: 4px;
   }
 
   /* Custom thin scrollbar */
@@ -92,6 +109,25 @@
   /* Number counter glow */
   .stat-glow {
     text-shadow: 0 0 40px rgba(15, 91, 232, 0.2);
+  }
+
+  .technical-grid {
+    background-image: linear-gradient(rgba(73, 97, 106, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(73, 97, 106, 0.1) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .eyebrow {
+    color: var(--color-ets-accent);
+    font-family: var(--font-dm-mono), ui-monospace, monospace;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+
+  .display-heading {
+    letter-spacing: -0.055em;
   }
 }
 

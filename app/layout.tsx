@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { DM_Mono, Sora } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta" });
+const sora = Sora({ subsets: ["latin"], variable: "--font-sora" });
+const dmMono = DM_Mono({ subsets: ["latin"], variable: "--font-dm-mono", weight: ["400", "500"] });
 
 export const metadata: Metadata = {
   title: "ETS | Energy Tech Solutions",
@@ -18,7 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${jakarta.variable} font-sans antialiased min-h-screen selection:bg-ets-accent selection:text-white flex flex-col`}>
+      <body className={`${sora.variable} ${dmMono.variable} font-sans antialiased min-h-screen selection:bg-ets-accent selection:text-white flex flex-col`}>
         <Navbar />
         <main className="flex-1">
           {children}

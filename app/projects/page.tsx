@@ -35,9 +35,9 @@ export default function ProjectsPage() {
   return (
     <main className="min-h-screen bg-ets-bg text-ets-navy">
       {/* Header */}
-      <section className="pt-32 pb-24 md:pt-40 md:pb-32 bg-white border-b border-[#DCE3E8]">
+      <section className="technical-grid pt-32 pb-24 md:pt-40 md:pb-32 bg-white border-b border-ets-line">
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 text-center">
-          <span className="text-sm font-bold tracking-widest text-ets-steel uppercase mb-4 block">Our Work</span>
+          <span className="eyebrow mb-4 block">Deployments / 04</span>
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] max-w-4xl mx-auto text-ets-navy mb-6">
             PROVEN AT <br />
             <span className="text-ets-accent">SCALE.</span>
@@ -53,7 +53,7 @@ export default function ProjectsPage() {
         <div className="max-w-[1600px] mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16">
             {projects.map((project) => (
-              <div key={project.id} className="group flex flex-col bg-white rounded-sm shadow-xl border border-[#DCE3E8]/50 overflow-hidden hover:border-ets-accent/50 transition-colors">
+              <div key={project.id} className="group flex flex-col bg-white border border-ets-line overflow-hidden hover:border-ets-accent/50 transition-colors">
                 <div className="relative w-full aspect-[16/10] overflow-hidden">
                   <Image src={project.image} alt={project.title} fill className="object-cover transition-transform duration-1000 group-hover:scale-105" unoptimized />
                   <div className="absolute inset-0 bg-gradient-to-t from-ets-navy/90 via-ets-navy/20 to-transparent" />
@@ -69,7 +69,7 @@ export default function ProjectsPage() {
                     {project.desc}
                   </p>
                   
-                  <div className="mt-auto pt-6 border-t border-[#DCE3E8]/50 flex justify-between items-center">
+                  <div className="mt-auto pt-6 border-t border-ets-line flex justify-between items-center">
                     <div>
                       <span className="text-[10px] font-bold tracking-widest text-ets-steel uppercase block mb-1">KEY METRIC</span>
                       <span className="text-xl font-bold text-ets-navy">{project.metric}</span>

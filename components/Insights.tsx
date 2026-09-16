@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const articles = [
   {
@@ -30,14 +31,14 @@ export function Insights() {
             <span className="text-xs font-bold tracking-widest text-ets-accent uppercase mb-4 block">Thought Leadership</span>
             <h2 className="text-4xl md:text-5xl font-bold text-ets-navy tracking-tight">ENGINEERING INSIGHTS.</h2>
           </div>
-          <a href="#" className="text-sm font-bold tracking-widest text-ets-navy uppercase hover:text-ets-accent transition-colors shrink-0">
+          <Link href="/projects" className="text-sm font-bold tracking-widest text-ets-navy uppercase hover:text-ets-accent transition-colors shrink-0">
             View All Reports →
-          </a>
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {articles.map((article, idx) => (
-            <a href="#" key={idx} className="group flex flex-col h-full bg-white border border-[#DCE3E8]/50 rounded-sm overflow-hidden hover:shadow-xl transition-all duration-300">
+            <Link href="/projects" key={idx} className="group flex flex-col h-full bg-white border border-ets-line overflow-hidden hover:border-ets-accent/50 transition-all duration-300">
               <div className="relative w-full aspect-[16/9] overflow-hidden bg-ets-bg">
                 <Image 
                   src={article.image} 
@@ -59,7 +60,7 @@ export function Insights() {
                   Read Report <span className="ml-2 text-base">→</span>
                 </div>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
       </div>

@@ -94,11 +94,11 @@ export function Industries() {
                   <h3 className="text-2xl lg:text-4xl font-bold text-white tracking-tight mb-4 group-hover:text-white transition-colors duration-300">
                     {ind.title}
                   </h3>
-                  <p className="text-sm md:text-base text-[#DCE3E8] font-medium max-w-md transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out">
+                  <p className="text-sm md:text-base text-[#DCE3E8] font-medium max-w-md">
                     {ind.desc}
                   </p>
                   {/* Arrow appear on hover */}
-                  <div className="flex items-center gap-2 mt-4 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-400">
+                  <div className="flex items-center gap-2 mt-4">
                     <span className="text-xs font-bold tracking-widest text-ets-accent uppercase">View Sector</span>
                     <span className="text-ets-accent text-sm">→</span>
                   </div>

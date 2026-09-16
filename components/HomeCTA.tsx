@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export function HomeCTA() {
   return (
     <section className="py-24 md:py-32 bg-ets-navy text-white text-center">
@@ -5,12 +7,12 @@ export function HomeCTA() {
         <h2 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight max-w-2xl mb-8">
           READY TO ENGINEER YOUR NEXT INFRASTRUCTURE PROJECT?
         </h2>
-        <p className="text-lg text-ets-steel max-w-xl font-medium leading-relaxed mb-12">
+        <p className="text-lg text-[#C5D3D6] max-w-xl font-medium leading-relaxed mb-12">
           Speak directly with our engineering team to architect a custom energy solution for your operations.
         </p>
-        <a href="/contact" className="inline-block bg-ets-accent text-white px-10 py-5 rounded-sm text-sm font-bold tracking-widest uppercase hover:bg-white hover:text-ets-navy transition-colors shadow-lg">
+        <Link href="/contact" className="inline-block bg-ets-accent text-white px-10 py-5 text-sm font-bold tracking-[0.14em] uppercase hover:bg-white hover:text-ets-navy transition-colors">
           Start a Conversation →
-        </a>
+        </Link>
       </div>
     </section>
   );

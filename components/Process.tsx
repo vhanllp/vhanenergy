@@ -51,7 +51,7 @@ export function Process() {
           {steps.map((step, idx) => (
             <motion.div
               key={step.id}
-              className="group relative rounded-sm overflow-hidden bg-white shadow-xl border border-[#DCE3E8]/50 flex flex-col h-full hover:shadow-2xl hover:-translate-y-1 transition-all duration-500"
+              className="group relative overflow-hidden bg-white border border-ets-line flex flex-col h-full hover:border-ets-accent transition-colors duration-300"
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

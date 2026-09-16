@@ -40,7 +40,7 @@ export function Testimonials() {
           {testimonials.map((testimonial, idx) => (
             <motion.div
               key={idx}
-              className="group bg-white p-8 md:p-12 shadow-md border border-[#DCE3E8]/50 rounded-sm flex flex-col h-full hover:shadow-xl hover:-translate-y-1 hover:border-ets-accent/40 transition-all duration-500"
+              className="group bg-white p-8 md:p-12 border-t-2 border-ets-line flex flex-col h-full hover:border-ets-accent transition-colors duration-300"
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

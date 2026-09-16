@@ -125,11 +125,11 @@ export function Solutions() {
 
   // DESKTOP SPLIT-SCREEN
   return (
-    <section ref={containerRef} className="relative w-full h-[400vh] bg-ets-bg z-40">
+    <section ref={containerRef} className="relative w-full h-[300vh] bg-ets-bg z-40">
       <div className="sticky top-0 w-full h-[100dvh] flex overflow-hidden">
         
         {/* LEFT COLUMN (35%) */}
-        <div className="w-[35%] h-full flex flex-col justify-center py-24 pl-12 pr-16 shrink-0 relative z-20 bg-ets-bg shadow-[30px_0_40px_rgba(247,249,250,0.8)] border-r border-[#DCE3E8]/50">
+        <div className="w-[35%] h-full flex flex-col justify-center py-24 pl-12 pr-16 shrink-0 relative z-20 bg-ets-bg border-r border-ets-line">
           <div>
             <h2 className="text-5xl 2xl:text-[4.5rem] font-bold text-ets-navy tracking-tight leading-[1.1] mb-8">
               BUILT AROUND<br/>HOW ENERGY<br/>IS USED.

@@ -27,7 +27,7 @@ export function Navbar() {
           scrolled || activeDropdown
             ? "bg-ets-bg/95 backdrop-blur-md border-b border-[#DCE3E8] py-4"
             : "bg-transparent py-6"
-        }`}
+          }`}
         onMouseLeave={() => setActiveDropdown(null)}
       >
         <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex justify-between items-center relative">
@@ -35,7 +35,7 @@ export function Navbar() {
           {/* Logo */}
           <Link href="/" className="z-50 relative flex items-center gap-3">
             <Image src="/logo.png" alt="ETS" width={120} height={32} className="w-auto h-8 md:h-10 object-contain" />
-            <span className="text-ets-navy font-bold text-lg md:text-xl tracking-tighter">Energy Tech Solutions</span>
+            <span className="hidden text-ets-navy font-semibold text-sm tracking-[0.08em] uppercase md:block">Energy Tech Solutions</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -73,7 +73,7 @@ export function Navbar() {
           <div className="flex items-center gap-6 z-50 relative">
             <Link 
               href="/contact"
-              className="shimmer hidden lg:inline-flex items-center gap-2 bg-ets-accent text-white px-6 py-3 rounded-[4px] text-xs font-semibold tracking-widest uppercase hover:bg-[#105ECC] transition-colors"
+              className="shimmer hidden lg:inline-flex items-center gap-2 bg-ets-navy text-white px-6 py-3 text-xs font-semibold tracking-[0.14em] uppercase hover:bg-ets-accent transition-colors"
             >
               Start a Conversation →
             </Link>
@@ -81,6 +81,8 @@ export function Navbar() {
             <button 
               className="lg:hidden text-ets-navy focus:outline-none"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-expanded={mobileMenuOpen}
+              aria-label={mobileMenuOpen ? "Close navigation" : "Open navigation"}
             >
               <span className="text-sm font-semibold tracking-widest uppercase">
                 {mobileMenuOpen ? "×" : "Menu"}

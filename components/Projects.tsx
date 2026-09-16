@@ -8,6 +8,8 @@ const projects = [
     id: "P-01",
     title: "Apex Logistics Hub",
     metric: "12MW Solar + Storage",
+    location: "Chennai / Logistics",
+    year: "2025",
     desc: "Complete energy independence for a 2M sq-ft automated distribution center.",
     image: "/hero_indian_infra.jpg",
     size: "large"
@@ -16,6 +18,8 @@ const projects = [
     id: "P-02",
     title: "Nexus Data Campus",
     metric: "99.999% Uptime",
+    location: "Bengaluru / Data",
+    year: "2024",
     desc: "Mission-critical microgrid integration with advanced real-time failover.",
     image: "/indian_corporate.jpg",
     size: "small"
@@ -25,6 +29,8 @@ const projects = [
     title: "Metro Transit Fleet",
     desc: "Scalable DC fast-charging infrastructure supporting 500+ commercial EVs.",
     metric: "400+ Charge Points",
+    location: "Tamil Nadu / Mobility",
+    year: "2025",
     image: "/indian_battery_storage.jpg",
     size: "small"
   }
@@ -88,6 +94,7 @@ export function Projects() {
                 <span className="text-xs font-mono tracking-widest text-ets-steel mb-4 block">{projects[0].id}</span>
                 <h4 className="text-4xl md:text-5xl font-bold text-white tracking-tight mb-4">{projects[0].title}</h4>
                 <p className="text-base text-[#DCE3E8] font-medium max-w-md">{projects[0].desc}</p>
+                <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/60">{projects[0].location} / {projects[0].year}</p>
               </div>
               <div className="md:text-right">
                 <span className="text-[10px] font-bold tracking-widest text-[#DCE3E8] uppercase block mb-1">KEY METRIC</span>
@@ -107,6 +114,7 @@ export function Projects() {
                   <span className="text-xs font-mono tracking-widest text-ets-steel mb-2 block">{project.id}</span>
                   <h4 className="text-2xl md:text-3xl font-bold text-white tracking-tight mb-3">{project.title}</h4>
                   <p className="text-sm text-[#DCE3E8] font-medium mb-6 line-clamp-2">{project.desc}</p>
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/60">{project.location} / {project.year}</p>
                   
                   <div className="mt-auto pt-4 border-t border-white/20">
                     <span className="text-[10px] font-bold tracking-widest text-[#DCE3E8] uppercase block mb-1">KEY METRIC</span>
