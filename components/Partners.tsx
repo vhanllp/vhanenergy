@@ -9,7 +9,7 @@ const partners = [
 
 export function Partners() {
   return (
-    <section className="w-full bg-white py-8 border-b border-[#DCE3E8] overflow-hidden">
+    <section className="w-full bg-white py-6 border-y border-ets-line overflow-hidden">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-16">
         <span className="text-xs font-bold tracking-widest text-ets-navy uppercase whitespace-nowrap shrink-0">
           Trusted Tech Partners

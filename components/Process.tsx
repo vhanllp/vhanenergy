@@ -26,7 +26,7 @@ const steps = [
 
 export function Process() {
   return (
-    <section className="relative w-full bg-ets-bg flex flex-col justify-center py-24 md:py-32 overflow-hidden">
+    <section className="site-section relative w-full bg-ets-bg flex flex-col justify-center overflow-hidden section-transition">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 w-full">
         
         {/* Header */}
@@ -37,7 +37,7 @@ export function Process() {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-ets-navy tracking-tight leading-[1.1] mb-6">
+          <h2 className="section-heading mb-6 text-ets-navy">
             HOW WE WORK. <br />
             <span className="text-ets-steel">THE ETS ADVANTAGE.</span>
           </h2>

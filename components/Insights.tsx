@@ -24,7 +24,7 @@ const articles = [
 
 export function Insights() {
   return (
-    <section className="bg-white py-24 md:py-32 border-t border-[#DCE3E8]">
+    <section className="site-section bg-white section-transition">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12">
         <div className="w-full flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
           <div className="max-w-xl">

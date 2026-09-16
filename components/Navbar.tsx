@@ -26,7 +26,7 @@ export function Navbar() {
         className={`fixed top-0 w-full z-50 transition-all duration-500 ${
           scrolled || activeDropdown
             ? "bg-ets-bg/95 backdrop-blur-md border-b border-[#DCE3E8] py-4"
-            : "bg-transparent py-6"
+            : "bg-ets-bg/90 backdrop-blur-md border-b border-ets-line py-4"
           }`}
         onMouseLeave={() => setActiveDropdown(null)}
       >

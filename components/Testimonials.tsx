@@ -22,7 +22,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-24 md:py-32 bg-ets-bg border-t border-[#DCE3E8] overflow-hidden">
+    <section className="site-section bg-ets-bg section-transition overflow-hidden">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12">
         
         <motion.div

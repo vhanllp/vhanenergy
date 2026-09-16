@@ -163,6 +163,18 @@
   .section-transition {
     border-top: 1px solid var(--color-ets-line);
   }
+
+  .page-hero {
+    min-height: clamp(28rem, 56svh, 42rem);
+    padding-top: 8rem;
+    padding-bottom: clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .content-stack {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(4rem, 8vw, 7.5rem);
+  }
 }
 
 @keyframes fadeUp {

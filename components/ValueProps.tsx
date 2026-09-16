@@ -23,7 +23,7 @@ export function ValueProps() {
   ];
 
   return (
-    <section className="bg-ets-navy text-white py-24 md:py-32 overflow-hidden">
+    <section className="site-section bg-ets-navy text-white overflow-hidden section-transition">
       <div className="max-w-[1600px] mx-auto px-6 md:px-12">
         <motion.div
           className="mb-16 md:mb-24 flex flex-col md:flex-row justify-between items-end gap-8 border-b border-ets-steel/20 pb-12"
@@ -34,7 +34,7 @@ export function ValueProps() {
         >
           <div className="max-w-2xl">
             <span className="text-xs font-bold tracking-widest text-ets-accent uppercase mb-4 block">Enterprise Value</span>
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">ENGINEERED FOR ROI.</h2>
+            <h2 className="section-heading text-white">ENGINEERED FOR ROI.</h2>
           </div>
           <p className="text-lg text-[#DCE3E8] max-w-lg font-medium leading-relaxed">
             We understand that energy infrastructure is a capital asset. Our solutions are designed to deliver verifiable financial and operational returns.

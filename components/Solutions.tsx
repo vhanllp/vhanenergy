@@ -75,7 +75,7 @@ export function Solutions() {
   // MOBILE FALLBACK
   if (isMobile) {
     return (
-      <section className="bg-ets-bg py-24 px-6 flex flex-col gap-16 relative z-40">
+      <section className="site-section bg-ets-bg px-6 relative z-40">
         <div className="mb-4">
           <h2 className="text-4xl font-bold text-ets-navy tracking-tight leading-[1.1] mb-6">
             BUILT AROUND<br/>HOW ENERGY<br/>IS USED.
@@ -125,11 +125,11 @@ export function Solutions() {
 
   // DESKTOP SPLIT-SCREEN
   return (
-    <section ref={containerRef} className="relative w-full h-[300vh] bg-ets-bg z-40">
+    <section ref={containerRef} className="relative w-full h-[240vh] bg-ets-bg z-40 section-transition">
       <div className="sticky top-0 w-full h-[100dvh] flex overflow-hidden">
         
         {/* LEFT COLUMN (35%) */}
-        <div className="w-[35%] h-full flex flex-col justify-center py-24 pl-12 pr-16 shrink-0 relative z-20 bg-ets-bg border-r border-ets-line">
+        <div className="w-[35%] h-full flex flex-col justify-center py-16 pl-12 pr-16 shrink-0 relative z-20 bg-ets-bg border-r border-ets-line">
           <div>
             <h2 className="text-5xl 2xl:text-[4.5rem] font-bold text-ets-navy tracking-tight leading-[1.1] mb-8">
               BUILT AROUND<br/>HOW ENERGY<br/>IS USED.
