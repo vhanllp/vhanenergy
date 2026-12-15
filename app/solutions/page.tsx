@@ -59,9 +59,20 @@ export default function SolutionsPage() {
                 <h2 className="text-4xl md:text-5xl font-bold text-ets-navy tracking-tight leading-[1.1] mb-6">
                   {solution.title}
                 </h2>
-                <p className="text-lg text-ets-steel leading-relaxed font-medium mb-8">
+                <p className="text-lg text-ets-steel leading-relaxed font-medium mb-6">
                   {solution.challenge}
                 </p>
+
+                <div className="flex flex-wrap gap-2 mb-8">
+                  {solution.architecture.configurations.map((config) => (
+                    <span
+                      key={config.name}
+                      className="font-mono text-[11px] tracking-wider uppercase px-3 py-1.5 border border-ets-line bg-white text-ets-navy"
+                    >
+                      {config.name}
+                    </span>
+                  ))}
+                </div>
                 
                 <Link href={`/solutions/${solution.slug}`} className="group/link inline-flex items-center gap-3 text-sm font-bold tracking-widest text-ets-navy uppercase hover:text-ets-accent transition-colors underline-grow">
                   Explore Solution <span className="text-xl group-hover/link:translate-x-1 transition-transform inline-block">→</span>
