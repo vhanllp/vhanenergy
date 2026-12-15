@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { ContactForm } from "@/components/ContactForm";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export default function ContactPage() {
   return (
@@ -44,8 +46,18 @@ export default function ContactPage() {
                   <a href="mailto:cs@vhanenergy.com" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors">cs@vhanenergy.com</a>
                 </div>
                 <div>
-                  <span className="text-xs font-bold tracking-widest text-ets-steel uppercase block mb-2">Phone</span>
-                  <a href="tel:+919403892697" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors">+91 94038 92697</a>
+                  <span className="text-xs font-bold tracking-widest text-ets-steel uppercase block mb-2">Phone / WhatsApp</span>
+                  <div className="flex flex-col gap-1.5">
+                    <a href="tel:+919403892697" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors w-fit">+91 94038 92697</a>
+                    <a
+                      href={getWhatsAppUrl("Hi ETS, I would like to discuss an energy project.")}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs font-bold tracking-widest text-ets-accent uppercase hover:underline w-fit"
+                    >
+                      Chat on WhatsApp →
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -54,65 +66,7 @@ export default function ContactPage() {
           {/* Right Side: Form */}
           <div className="surface-card bg-white p-8 md:p-12 lg:sticky lg:top-28">
             <h3 className="text-3xl font-bold text-ets-navy mb-8 tracking-tight">Send an Inquiry</h3>
-            
-            <form className="w-full flex flex-col gap-8">
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="flex flex-col gap-2">
-                  <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">First Name</label>
-                  <input type="text" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium" placeholder="Jane" />
-                </div>
-                <div className="flex flex-col gap-2">
-                  <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Last Name</label>
-                  <input type="text" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium" placeholder="Doe" />
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Email Address</label>
-                <input type="email" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium" placeholder="jane.doe@company.com" />
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Company / Organization</label>
-                <input type="text" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium" placeholder="ACME Industries" />
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="flex flex-col gap-2">
-                  <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Estimated Budget</label>
-                  <select defaultValue="" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium appearance-none cursor-pointer">
-                    <option value="" disabled>Select Budget Range</option>
-                    <option value="under-1m">Under $1M</option>
-                    <option value="1m-5m">$1M - $5M</option>
-                    <option value="5m-15m">$5M - $15M</option>
-                    <option value="15m-plus">$15M+</option>
-                  </select>
-                </div>
-                <div className="flex flex-col gap-2">
-                  <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Project Timeline</label>
-                  <select defaultValue="" className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium appearance-none cursor-pointer">
-                    <option value="" disabled>Select Timeline</option>
-                    <option value="immediate">Immediate / RFP Active</option>
-                    <option value="q3-q4">Next 3-6 Months</option>
-                    <option value="2027">Planning for 2027+</option>
-                  </select>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label className="text-xs font-bold tracking-widest text-ets-steel uppercase">Project Scope / Technical Requirements</label>
-                <textarea className="w-full border-b-2 border-[#DCE3E8] py-3 px-0 focus:outline-none focus:border-ets-accent bg-transparent text-ets-navy text-base transition-colors font-medium resize-none h-24" placeholder="Briefly describe your operational needs or attach RFP link..." />
-              </div>
-
-              <button type="button" className="w-full bg-ets-navy text-white font-bold tracking-[0.14em] uppercase py-4 mt-4 hover:bg-ets-accent transition-colors text-sm">
-                Submit Enterprise Inquiry →
-              </button>
-              
-              <p className="text-xs text-ets-steel font-medium text-center mt-2">
-                A member of our engineering team will respond within 24 hours.
-              </p>
-            </form>
+            <ContactForm />
           </div>
 
         </div>

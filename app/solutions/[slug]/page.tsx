@@ -1,8 +1,8 @@
 import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { solutionsData } from "@/lib/data/solutions";
 import { SolutionFAQ } from "@/components/SolutionFAQ";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export function generateStaticParams() {
   return solutionsData.map((solution) => ({
@@ -44,12 +44,14 @@ export default async function SolutionPage({
               {data.heroSubtitle}
             </p>
             <div className="flex flex-wrap items-center gap-4">
-              <Link
-                href="/contact"
+              <a
+                href={getWhatsAppUrl(`Hi ETS, I would like to request an engineering assessment for ${data.title}.`)}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="shimmer inline-flex items-center gap-3 bg-ets-accent text-white px-7 py-3.5 text-xs font-semibold tracking-[0.14em] uppercase hover:bg-white hover:text-ets-navy transition-colors"
               >
                 Request Engineering Assessment <span>→</span>
-              </Link>
+              </a>
               <a
                 href="#architecture"
                 className="inline-flex items-center gap-2 border border-white/25 text-white px-6 py-3.5 text-xs font-semibold tracking-[0.14em] uppercase hover:border-ets-accent hover:text-ets-accent transition-colors"
@@ -143,12 +145,14 @@ export default async function SolutionPage({
                   <span className="font-mono text-[11px] font-medium tracking-wider text-ets-steel uppercase">
                     {config.badge}
                   </span>
-                  <Link
+                  <a
                     href={config.ctaHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="shimmer inline-flex items-center justify-center gap-2 bg-ets-navy text-white px-5 py-3 text-xs font-semibold tracking-[0.12em] uppercase hover:bg-ets-accent transition-colors shrink-0"
                   >
                     {config.ctaLabel} <span>→</span>
-                  </Link>
+                  </a>
                 </div>
               </div>
             ))}
@@ -274,12 +278,14 @@ export default async function SolutionPage({
               <p className="text-base text-ets-steel font-medium leading-relaxed mb-8">
                 {data.faq.description}
               </p>
-              <Link
-                href="/contact"
+              <a
+                href={getWhatsAppUrl(`Hi ETS, I have questions about ${data.title} and would like to speak with an engineer.`)}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.14em] text-ets-navy uppercase hover:text-ets-accent transition-colors underline-grow"
               >
                 Still have questions? Talk to an Engineer →
-              </Link>
+              </a>
             </div>
             <div className="lg:col-span-8">
               <SolutionFAQ items={data.faq.items} />
@@ -321,12 +327,14 @@ export default async function SolutionPage({
                     {data.caseStudy.result}
                   </span>
                 </div>
-                <Link
-                  href="/contact"
+                <a
+                  href={getWhatsAppUrl(`Hi ETS, I'd like to start a ${data.title} project.`)}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="shimmer inline-flex items-center gap-3 bg-white text-ets-navy px-6 py-3.5 text-xs font-semibold tracking-[0.14em] uppercase hover:bg-ets-accent hover:text-white transition-colors"
                 >
                   Start Your Project <span>→</span>
-                </Link>
+                </a>
               </div>
             </div>
           </div>
