@@ -41,11 +41,11 @@ export default function ContactPage() {
               <div className="flex flex-col gap-6">
                 <div>
                   <span className="text-xs font-bold tracking-widest text-ets-steel uppercase block mb-2">Email</span>
-                  <a href="mailto:ets@vhanllp.com" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors">ets@vhanllp.com</a>
+                  <a href="mailto:cs@vhanenergy.com" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors">cs@vhanenergy.com</a>
                 </div>
                 <div>
                   <span className="text-xs font-bold tracking-widest text-ets-steel uppercase block mb-2">Phone</span>
-                  <p className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors cursor-pointer">08069645443</p>
+                  <a href="tel:+919403892697" className="text-base font-bold text-ets-navy hover:text-ets-accent transition-colors">+91 94038 92697</a>
                 </div>
               </div>
             </div>

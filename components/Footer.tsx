@@ -66,8 +66,8 @@ export function Footer() {
               <p>Plot No. 203, Star Luxor Home,</p>
               <p>Ammapatti, Kalikappan,</p>
               <p>Madurai - 625 020</p>
-              <p className="mt-2 text-ets-accent">08069645443</p>
-              <p className="text-ets-accent">ets@vhanllp.com</p>
+              <a href="tel:+919403892697" className="mt-2 text-ets-accent hover:underline w-fit">+91 94038 92697</a>
+              <a href="mailto:cs@vhanenergy.com" className="text-ets-accent hover:underline w-fit">cs@vhanenergy.com</a>
             </div>
           </div>
 
